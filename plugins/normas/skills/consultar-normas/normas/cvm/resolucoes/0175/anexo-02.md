@@ -496,13 +496,29 @@ Em acréscimo às obrigações previstas na parte geral da Resolução e neste A
 
 I - sem prejuízo da observância dos procedimentos relativos às demonstrações contábeis, manter, separadamente, registros com informações completas sobre toda e qualquer modalidade de negociação realizada entre o administrador, gestor, custodiante, entidade registradora, consultoria especializada e respectivas partes relacionadas, de um lado; e a classe de cotas, de outro;
 
-II - encaminhar ao Sistema de Informações de Créditos do Banco Central do Brasil - SCR documento composto pelos dados individualizados de risco de crédito referentes a cada operação de crédito, conforme modelos disponíveis na página do Banco Central do Brasil na rede mundial de computadores;
+II - encaminhar, mensalmente, em até nove dias úteis após o encerramento do mês a que se referirem, informações relativas às operações de crédito ao Sistema de Informações de Créditos do Banco Central do Brasil – SCR, conforme modelos disponíveis na página do Banco Central do Brasil na rede mundial de computadores; e
 
-III - obter autorização específica do devedor, passível de comprovação, para fins de consulta às informações constantes do SCR; e
+III - (Revogado)
 
 IV - no que se refere às classes que adquiram os precatórios federais previstos no inciso II do § 1º do art. 2º deste Anexo Normativo II, monitorar e informar, imediatamente, via comunicado ao mercado ou fato relevante, a depender da relevância, sobre quaisquer eventos de reavaliação do ativo.
 
-Parágrafo único. O documento referido no inciso II deve ser encaminhado mensalmente, em até 10 (dez) dias úteis após o encerramento do mês a que se referirem.
+Parágrafo único. O administrador deve, adicionalmente:
+
+I - registrar-se no Sistema de Informações sobre Instituições de Interesse do Banco Central – Unicad;
+
+II - registrar no Unicad o nome e o contato do responsável pelas informações a serem remetidas ao SCR e do responsável técnico apto a dirimir dúvidas relacionadas à essa remessa e às informações nela contidas;
+
+III - zelar pela qualidade das informações encaminhadas ao SCR;
+
+IV - comunicar aos contratantes das operações de crédito que as informações a elas relativas serão enviadas ao SCR, caso não tenha havido comunicação anterior;
+
+V - guardar a autorização concedida pelo titular das informações para a realização de consultas junto ao SCR pelo prazo mínimo de cinco anos, contado a partir do vencimento ou da liquidação ou baixa da operação;
+
+VI - observar o sigilo das informações acessadas no SCR, conforme previsto na legislação que dispõe sobre o sigilo das operações de instituições financeiras;
+
+VII - observar as demais regras previstas na regulamentação do Conselho Monetário Nacional e do Banco Central do Brasil sobre o SCR como condição para acesso às informações contidas no SCR; e
+
+VIII - adotar as providências cabíveis de ocultação de dados de clientes no SCR em atendimento a determinações judiciais.
 
 Seção II - Gestão
 
@@ -586,7 +602,11 @@ V - estabelecer hipóteses de liquidação antecipada que devem constar do regul
 
 ## Art. 34
 
-No âmbito das diligências relacionadas à aquisição de direitos creditórios, o gestor deve verificar a possibilidade de ineficácia da cessão à classe em virtude de riscos de natureza fiscal, alcançando direitos creditórios que tenham representatividade no patrimônio da classe, assim como dar ciência do risco, caso existente, no termo de adesão e no material de divulgação.
+No âmbito das diligências relacionadas à aquisição e gestão de direitos creditórios, o gestor:
+
+I - deve verificar a possibilidade de ineficácia da cessão à classe em virtude de riscos de natureza fiscal, alcançando direitos creditórios que tenham representatividade no patrimônio da classe, assim como dar ciência do risco, caso existente, no termo de adesão e no material de divulgação; e
+
+II - pode consultar as informações sobre operações de crédito disponibilizadas no SCR, desde que observadas as demais regras previstas na regulamentação do Conselho Monetário Nacional e do Banco Central do Brasil sobre o SCR, assim como a legislação que dispõe sobre o sigilo das operações de instituições financeiras.
 
 ## Art. 35
 
@@ -807,6 +827,10 @@ I - a não observância aos limites de concentração, composição e exposiçã
 II - a aplicação de recursos na aquisição de direitos creditórios e ativos financeiros no exterior; e
 
 III - a não disponibilização da lâmina, se aplicável, conforme previsto neste Anexo Normativo II.
+
+## Art. 56-A
+
+Sem prejuízo do disposto no art. 11 da Lei nº 6.385, de 1976, o administrador está sujeito à multa diária prevista na norma específica que trata de multas cominatórias, em virtude do não atendimento dos prazos para entrega de informações periódicas ao SCR.
 
 CAPÍTULO XIV - DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
