@@ -641,7 +641,8 @@
    "revogada": "",
    "alteradoras": [
     162,
-    226
+    226,
+    252
    ],
    "consolidado": {
     "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol017consolid.pdf",
@@ -1976,7 +1977,8 @@
     204,
     207,
     226,
-    231
+    231,
+    252
    ],
    "consolidado": {
     "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol080consolid.pdf",
@@ -2098,7 +2100,8 @@
    "situacao": "vigente",
    "revogada": "",
    "alteradoras": [
-    221
+    221,
+    252
    ],
    "consolidado": {
     "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol086consolid.pdf",
@@ -3455,7 +3458,8 @@
     180,
     183,
     208,
-    226
+    226,
+    252
    ],
    "consolidado": {
     "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol160consolid.pdf",
@@ -5230,6 +5234,25 @@
     "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.docx"
    },
    "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+  },
+  {
+   "numero": 252,
+   "titulo": "Resolução CVM 252",
+   "data": "2026-11-27",
+   "dou": "2026-12-01",
+   "ementa": "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022.",
+   "no_estoque": false,
+   "situacao": "so-alteradora",
+   "revogada": "",
+   "alteradoras": [],
+   "consolidado": {},
+   "consolidado_em_partes": 0,
+   "ato": {
+    "htm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol252.htm",
+    "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol252.pdf",
+    "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol252.docx"
+   },
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol252.html"
   },
   {
    "numero": 251,
