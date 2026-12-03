@@ -122965,5 +122965,53 @@
   "data": "2026-11-03",
   "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3649.html",
   "plugin": "julgados-colegiado-2016-2026"
+ },
+ {
+  "id": "cvm-col-20260630-d3561",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.008474/2025-95",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3561.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3558",
+  "tipo": "decisao-colegiado",
+  "classe": "registro",
+  "processo": "19957.008782/2026-00",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3558.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3560",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.015319/2025-25",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3560.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3567",
+  "tipo": "decisao-colegiado",
+  "classe": "outros",
+  "processo": "19957.007380/2026-80",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3567.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3584",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.010124/2025-99",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3584.html"
+ },
+ {
+  "id": "cvm-col-20261027-d3584",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.010124/2025-99",
+  "data": "2026-10-27",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261027_R1/20261027_D3584.html"
  }
 ]

@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 355 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -18,9 +18,9 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 7º | 80 |
 | art. 8º | 93 |
 | art. 9º | 99 |
-| art. 10 | 250 |
-| art. 35 | 261 |
-| Citada sem dispositivo identificado | 267 |
+| art. 10 | 251 |
+| art. 35 | 262 |
+| Citada sem dispositivo identificado | 268 |
 
 ## art. 1º
 
@@ -131,6 +131,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 9º | decisao-colegiado | 19957.000695/2021-91 | 2023-01-10 | nao-provido | cvm-col-20230110-d2418 | fichas/colegiado/2023-01.md |
 | art. 9º | termo-compromisso | 19957.007321/2022-88 | 2023-08-15 | aceito | cvm-col-20230815-d2874 | fichas/tc/2023-05.md |
 | art. 9º | decisao-colegiado | 19957.001764/2018-89 | 2023-08-29 | conhecimento | cvm-col-20230829-d2578 | fichas/colegiado/2023-09.md |
+| art. 9º | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-02.md |
 | art. 9º | pas | RJ2001/1826 | 2003-08-14 | parcial | cvm-pas-rj2001-1826 | fichas/pas/2003-04.md |
 | art. 9º | pas | 07/2002 | 2004-11-22 | parcial | cvm-pas-07-2002 | fichas/pas/2004-14.md |
 | art. 9º | pas | 01/2002 | 2005-03-31 | parcial | cvm-pas-01-2002 | fichas/pas/2005-05.md |

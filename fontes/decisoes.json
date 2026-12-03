@@ -1789,5 +1789,50 @@
   "data": "2026-11-04",
   "url": "https://colaboragov.sei.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=71468749&id_orgao_publicacao=7",
   "classe": "J"
+ },
+ {
+  "id": "crsfn-18600-111945-2025-19",
+  "fonte": "crsfn",
+  "decisao": "fora-do-perimetro",
+  "motivo": "órgão de origem BCB (prefixo NUP 18600)",
+  "data": "2026-12-03",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/servicos/busca-de-ata-pautas-distribuicoes-e-decisoes/acordaos-e-decisoes-monocraticas/2026/508a-a-sessao-de-julgamento/processo-18600-111945-2025-19",
+  "classe": "J"
+ },
+ {
+  "id": "crsfn-18600-112008-2025-81",
+  "fonte": "crsfn",
+  "decisao": "fora-do-perimetro",
+  "motivo": "órgão de origem BCB (prefixo NUP 18600)",
+  "data": "2026-12-03",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/servicos/busca-de-ata-pautas-distribuicoes-e-decisoes/acordaos-e-decisoes-monocraticas/2026/508a-a-sessao-de-julgamento/processo-18600-112008-2025-81",
+  "classe": "J"
+ },
+ {
+  "id": "bcb-in-791",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2026-12-03",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=791",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5347",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2026-12-03",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5347",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5351",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2026-12-03",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5351",
+  "classe": "H-novo"
  }
 ]

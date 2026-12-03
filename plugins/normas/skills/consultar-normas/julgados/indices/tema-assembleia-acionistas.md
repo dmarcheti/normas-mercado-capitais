@@ -7,44 +7,46 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 591 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 593 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 43 |
-| 2025 | 51 |
-| 2024 | 73 |
-| 2023 | 93 |
-| 2022 | 114 |
-| 2021 | 132 |
-| 2020 | 136 |
-| 2019 | 159 |
-| 2018 | 177 |
-| 2017 | 211 |
-| 2016 | 241 |
-| 2015 | 254 |
-| 2014 | 275 |
-| 2013 | 301 |
-| 2012 | 315 |
-| 2011 | 341 |
-| 2010 | 357 |
-| 2009 | 375 |
-| 2008 | 396 |
-| 2007 | 418 |
-| 2006 | 439 |
-| 2005 | 466 |
-| 2004 | 494 |
-| 2003 | 532 |
-| 2002 | 557 |
-| 1997 | 589 |
+| 2025 | 53 |
+| 2024 | 75 |
+| 2023 | 95 |
+| 2022 | 116 |
+| 2021 | 134 |
+| 2020 | 138 |
+| 2019 | 161 |
+| 2018 | 179 |
+| 2017 | 213 |
+| 2016 | 243 |
+| 2015 | 256 |
+| 2014 | 277 |
+| 2013 | 303 |
+| 2012 | 317 |
+| 2011 | 343 |
+| 2010 | 359 |
+| 2009 | 377 |
+| 2008 | 398 |
+| 2007 | 420 |
+| 2006 | 441 |
+| 2005 | 468 |
+| 2004 | 496 |
+| 2003 | 534 |
+| 2002 | 559 |
+| 1997 | 591 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 19957.015856/2026-56 | 2026-11-03 | indeferido | O Colegiado indeferiu pedidos de interrupção do prazo de convocação e de adiamento da AGE do Grupo Toky S.A. - Em Recuperação Judicial… | cvm-col-20261103-d3649 | fichas/colegiado/2026-03.md |
-| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | O Colegiado, acompanhando a SEP, indeferiu, por unanimidade, pedidos intempestivos de acionistas de interrupção e adiamento do prazo de… | cvm-col-20260918-d3619 | fichas/colegiado/2026-03.md |
-| decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | Acompanhando a SEP, o Colegiado, por unanimidade, indeferiu pedidos de interrupção do prazo de convocação e de novo adiamento da AGE da… | cvm-col-20260911-d3611 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.015856/2026-56 | 2026-11-03 | indeferido | O Colegiado indeferiu pedidos de interrupção do prazo de convocação e de adiamento da AGE do Grupo Toky S.A. - Em Recuperação Judicial… | cvm-col-20261103-d3649 | fichas/colegiado/2026-04.md |
+| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | O Colegiado, acompanhando a SEP, indeferiu, por unanimidade, pedidos intempestivos de acionistas de interrupção e adiamento do prazo de… | cvm-col-20260918-d3619 | fichas/colegiado/2026-04.md |
+| decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | Acompanhando a SEP, o Colegiado, por unanimidade, indeferiu pedidos de interrupção do prazo de convocação e de novo adiamento da AGE da… | cvm-col-20260911-d3611 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.012499/2026-74 | 2026-07-28 | deferido | Acompanhando a SEP, o Colegiado, por unanimidade, deferiu o adiamento da AGE da EMAE, convocada para 30.07.2026, por 30 dias após a entrega… | cvm-col-20260728-d3586 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | O Colegiado, por unanimidade, acompanhando a SEP, indeferiu pedidos de interrupção e de adiamento do prazo de convocação da AGE da Toky… | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.007380/2026-80 | 2026-07-14 | — | O Colegiado examinou recurso contra a negativa da companhia de fornecer certidão do livro de ações nominativas (art. 100, § 1º, da Lei… | cvm-col-20260714-d3567 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.008782/2026-00 | 2026-07-14 | indeferido | O Colegiado indeferiu, por unanimidade, pedido da companhia para realizar assembleia extraordinária com quórum reduzido (art. 136, § 2º, da… | cvm-col-20260714-d3558 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.006217/2026-08 | 2026-04-28 | indeferido | Pedido de adiamento de assembleia geral ordinária e extraordinária. Proc. 19957.006217/2026-08. | cvm-col-20260428-d3526 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.006296/2026-49 | 2026-04-20 | indeferido | O Colegiado, por maioria, conheceu e indeferiu pedido de adiamento da AGE do BRB - Banco de Brasília, marcada para 22.04.2026. Pelo voto… | cvm-col-20260420-d3523 | fichas/colegiado/2026-02.md |
 | acordao-crsfn | 19957.008183/2024-16 | 2026-02-10 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. PROCESSO ADMINISTRATIVO SANCIONADOR (PAS). NÃO FORNECIMENTO DA RELAÇÃO DE ENDEREÇOS DE… | crsfn-19957-008183-2024-16 | fichas/crsfn/2026-01.md |

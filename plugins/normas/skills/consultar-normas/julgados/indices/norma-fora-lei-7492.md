@@ -9,27 +9,27 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 374 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 376 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 34 |
-| art. 2º | 54 |
-| art. 4º | 60 |
-| art. 5º | 117 |
-| art. 6º | 129 |
-| art. 7º | 162 |
-| art. 9º | 227 |
-| art. 10 | 238 |
-| art. 16 | 249 |
-| art. 17 | 261 |
-| art. 21 | 277 |
-| art. 22 | 283 |
-| art. 25 | 292 |
-| art. 26 | 300 |
-| art. 27-E | 311 |
-| art. 28 | 318 |
-| Citada sem dispositivo identificado | 330 |
+| art. 2º | 55 |
+| art. 4º | 61 |
+| art. 5º | 119 |
+| art. 6º | 131 |
+| art. 7º | 164 |
+| art. 9º | 229 |
+| art. 10 | 240 |
+| art. 16 | 251 |
+| art. 17 | 263 |
+| art. 21 | 279 |
+| art. 22 | 285 |
+| art. 25 | 294 |
+| art. 26 | 302 |
+| art. 27-E | 313 |
+| art. 28 | 320 |
+| Citada sem dispositivo identificado | 332 |
 
 ## art. 1º
 
@@ -40,6 +40,7 @@ Este subíndice tem 374 linhas e uma leitura única é cortada em silêncio pert
 | art. 1º | decisao-colegiado | 19957.000695/2021-91 | 2021-12-14 | nao-provido | cvm-col-20211214-d2418 | fichas/colegiado/2021-22.md |
 | art. 1º | decisao-colegiado | 19957.000695/2021-91 | 2023-01-10 | nao-provido | cvm-col-20230110-d2418 | fichas/colegiado/2023-01.md |
 | art. 1º | termo-compromisso | 19957.008119/2023-54 | 2024-03-12 | rejeitado | cvm-col-20240312-d3031 | fichas/tc/2024-01.md |
+| art. 1º | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
 | art. 1º | pas | 06/2002 | 2005-11-16 | parcial | cvm-pas-06-2002 | fichas/pas/2005-16.md |
 | art. 1º | pas | 05/2004 | 2007-04-24 | absolvicao | cvm-pas-05-2004 | fichas/pas/2007-05.md |
 | art. 1º | pas | RJ2007/1079 | 2007-07-10 | parcial | cvm-pas-rj2007-1079 | fichas/pas/2007-09.md |
@@ -85,6 +86,7 @@ Este subíndice tem 374 linhas e uma leitura única é cortada em silêncio pert
 | art. 4º | termo-compromisso | 19957.007592/2025-86 | 2026-05-12 | aceito | cvm-col-20260512-d3528 | fichas/tc/2026-01.md |
 | art. 4º | termo-compromisso | 19957.011239/2025-09 | 2026-05-19 | rejeitado | cvm-col-20260519-d3531 | fichas/tc/2026-01.md |
 | art. 4º | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
 | art. 4º | pas | SP2007/0117 | 2008-02-26 | condenacao | cvm-pas-sp2007-0117 | fichas/pas/2008-02.md |
 | art. 4º | pas | 11/2002 | 2013-02-26 | parcial | cvm-pas-11-2002 | fichas/pas/2013-01.md |
 | art. 4º | pas | 02/2014; 19957.010256/2019-72 | 2019-12-17 | parcial | cvm-pas-19957-010256-2019-72 | fichas/pas/2019-24.md |

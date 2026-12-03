@@ -778,7 +778,7 @@ icvm-684 (4514); icvm-697 (4522); icvm-718 (4530); icvm-849 (4538); icvm-897 (45
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | cvm-col-20260918-d3619 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | cvm-col-20260918-d3619 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.003070/2025-13 | 2025-04-04 | indeferido | cvm-col-20250404-d3254 | fichas/colegiado/2025-03.md |
 | pas | 19957.009206/2018-61 | 2023-04-11 | parcial | cvm-pas-19957-009206-2018-61 | fichas/pas/2023-03.md |
 | pas | 29/2000 | 2013-12-17 | parcial | cvm-pas-29-2000 | fichas/pas/2013-14.md |

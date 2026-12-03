@@ -10,7 +10,7 @@ Norma: fora do acervo. Cada norma desta família citada por menos de 10 julgados
 
 ## Sumário
 
-Este subíndice tem 2250 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2256 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 res-cvm-0 (61); res-cvm-1-1997 (87); res-cvm-1-2001 (96); res-cvm-1-2003 (104); res-cvm-1-2016 (112)
 res-cvm-4 (120); res-cvm-5 (146); res-cvm-6-1999 (163); res-cvm-6-2017 (172); res-cvm-7 (180)
@@ -19,44 +19,44 @@ res-cvm-23-2011 (235); res-cvm-23-2012 (249); res-cvm-25-1967 (257); res-cvm-26 
 res-cvm-30-2004 (282); res-cvm-31-2025 (290); res-cvm-40 (299); res-cvm-41 (308); res-cvm-43-2001 (323)
 res-cvm-45-2019 (331); res-cvm-46-2001 (345); res-cvm-49-1995 (353); res-cvm-50-1993 (361); res-cvm-58 (370)
 res-cvm-59 (378); res-cvm-61 (390); res-cvm-62-2002 (399); res-cvm-62-2024 (407); res-cvm-63 (415)
-res-cvm-64 (424); res-cvm-65 (432); res-cvm-66 (440); res-cvm-69 (449); res-cvm-79 (458)
-res-cvm-80-2020 (467); res-cvm-81-2002 (475); res-cvm-83 (484); res-cvm-87 (493); res-cvm-88-1968 (501)
-res-cvm-88-2002 (509); res-cvm-91-2001 (517); res-cvm-98 (525); res-cvm-101-1999 (533); res-cvm-115-2010 (541)
-res-cvm-117 (549); res-cvm-118 (557); res-cvm-124 (566); res-cvm-129-1979 (574); res-cvm-134 (597)
-res-cvm-137 (605); res-cvm-138 (613); res-cvm-150-1980 (621); res-cvm-152 (629); res-cvm-154 (637)
-res-cvm-158 (645); res-cvm-160-2024 (653); res-cvm-162 (661); res-cvm-167 (669); res-cvm-168 (677)
-res-cvm-169 (690); res-cvm-170 (699); res-cvm-171 (707); res-cvm-172-1982 (715); res-cvm-173 (723)
-res-cvm-174 (731); res-cvm-178-2021 (739); res-cvm-179 (747); res-cvm-180 (760); res-cvm-181 (777)
-res-cvm-183 (789); res-cvm-184 (800); res-cvm-185 (808); res-cvm-186 (823); res-cvm-187 (831)
-res-cvm-192 (840); res-cvm-194 (848); res-cvm-195 (859); res-cvm-196 (868); res-cvm-198 (877)
-res-cvm-200 (885); res-cvm-201 (893); res-cvm-202 (901); res-cvm-203 (917); res-cvm-204 (926)
-res-cvm-206 (941); res-cvm-207 (949); res-cvm-208 (957); res-cvm-209 (965); res-cvm-211-2001 (973)
-res-cvm-214 (981); res-cvm-215-2022 (990); res-cvm-216 (998); res-cvm-219 (1006); res-cvm-220 (1026)
-res-cvm-221 (1036); res-cvm-222 (1044); res-cvm-224 (1052); res-cvm-226 (1060); res-cvm-227 (1068)
-res-cvm-228 (1077); res-cvm-229 (1085); res-cvm-231 (1093); res-cvm-233 (1101); res-cvm-235 (1109)
-res-cvm-238-1994 (1119); res-cvm-238-2001 (1133); res-cvm-239 (1141); res-cvm-241 (1149)
-res-cvm-242-2001 (1159); res-cvm-243 (1167); res-cvm-259 (1175); res-cvm-269 (1183); res-cvm-276 (1191)
-res-cvm-279 (1211); res-cvm-282 (1219); res-cvm-290 (1227); res-cvm-293 (1236); res-cvm-294 (1244)
-res-cvm-296 (1252); res-cvm-297 (1260); res-cvm-300 (1268); res-cvm-303 (1276); res-cvm-306 (1305)
-res-cvm-308 (1320); res-cvm-318 (1334); res-cvm-320 (1342); res-cvm-344 (1351); res-cvm-356 (1359)
-res-cvm-358 (1367); res-cvm-367 (1376); res-cvm-381 (1384); res-cvm-385 (1396); res-cvm-394 (1404)
-res-cvm-395 (1418); res-cvm-400 (1426); res-cvm-401 (1458); res-cvm-402 (1473); res-cvm-427 (1481)
-res-cvm-436 (1489); res-cvm-441 (1502); res-cvm-442 (1528); res-cvm-444 (1536); res-cvm-457 (1551)
-res-cvm-458 (1559); res-cvm-460 (1568); res-cvm-461 (1577); res-cvm-480 (1585); res-cvm-481 (1593)
-res-cvm-519 (1602); res-cvm-527 (1610); res-cvm-550 (1619); res-cvm-560 (1634); res-cvm-607 (1642)
-res-cvm-669 (1650); res-cvm-680 (1658); res-cvm-700 (1666); res-cvm-723 (1677); res-cvm-737 (1685)
-res-cvm-750 (1694); res-cvm-752 (1716); res-cvm-755 (1724); res-cvm-790 (1735); res-cvm-820 (1743)
-res-cvm-821 (1755); res-cvm-830 (1763); res-cvm-836 (1773); res-cvm-839 (1781); res-cvm-851 (1789)
-res-cvm-854 (1797); res-cvm-856 (1805); res-cvm-859 (1813); res-cvm-893 (1821); res-cvm-910 (1829)
-res-cvm-953 (1837); res-cvm-961 (1851); res-cvm-989 (1860); res-cvm-1022 (1871); res-cvm-1289 (1880)
-res-cvm-1321 (1888); res-cvm-1621 (1896); res-cvm-1656 (1904); res-cvm-1657 (1919); res-cvm-1660 (1928)
-res-cvm-1752 (1936); res-cvm-1755 (1944); res-cvm-1877 (1952); res-cvm-2157 (1960); res-cvm-2689 (1968)
-res-cvm-2690 (1996); res-cvm-2785 (2019); res-cvm-3121 (2027); res-cvm-3132 (2035); res-cvm-3922 (2043)
-res-cvm-3954 (2051); res-cvm-4263 (2059); res-cvm-4415 (2067); res-cvm-4422 (2075); res-cvm-4510 (2083)
-res-cvm-4512 (2097); res-cvm-4517 (2105); res-cvm-4518 (2113); res-cvm-4522 (2127); res-cvm-4530 (2147)
-res-cvm-4538 (2155); res-cvm-4544 (2169); res-cvm-4549 (2177); res-cvm-5118 (2185); res-cvm-8524 (2193)
-res-cvm-8554 (2201); res-cvm-8559 (2209); res-cvm-13514 (2217); res-cvm-17517 (2226); res-cvm-19135 (2234)
-res-cvm-21511 (2242)
+res-cvm-64 (424); res-cvm-65 (432); res-cvm-66 (440); res-cvm-69 (449); res-cvm-79 (464)
+res-cvm-80-2020 (473); res-cvm-81-2002 (481); res-cvm-83 (490); res-cvm-87 (499); res-cvm-88-1968 (507)
+res-cvm-88-2002 (515); res-cvm-91-2001 (523); res-cvm-98 (531); res-cvm-101-1999 (539); res-cvm-115-2010 (547)
+res-cvm-117 (555); res-cvm-118 (563); res-cvm-124 (572); res-cvm-129-1979 (580); res-cvm-134 (603)
+res-cvm-137 (611); res-cvm-138 (619); res-cvm-150-1980 (627); res-cvm-152 (635); res-cvm-154 (643)
+res-cvm-158 (651); res-cvm-160-2024 (659); res-cvm-162 (667); res-cvm-167 (675); res-cvm-168 (683)
+res-cvm-169 (696); res-cvm-170 (705); res-cvm-171 (713); res-cvm-172-1982 (721); res-cvm-173 (729)
+res-cvm-174 (737); res-cvm-178-2021 (745); res-cvm-179 (753); res-cvm-180 (766); res-cvm-181 (783)
+res-cvm-183 (795); res-cvm-184 (806); res-cvm-185 (814); res-cvm-186 (829); res-cvm-187 (837)
+res-cvm-192 (846); res-cvm-194 (854); res-cvm-195 (865); res-cvm-196 (874); res-cvm-198 (883)
+res-cvm-200 (891); res-cvm-201 (899); res-cvm-202 (907); res-cvm-203 (923); res-cvm-204 (932)
+res-cvm-206 (947); res-cvm-207 (955); res-cvm-208 (963); res-cvm-209 (971); res-cvm-211-2001 (979)
+res-cvm-214 (987); res-cvm-215-2022 (996); res-cvm-216 (1004); res-cvm-219 (1012); res-cvm-220 (1032)
+res-cvm-221 (1042); res-cvm-222 (1050); res-cvm-224 (1058); res-cvm-226 (1066); res-cvm-227 (1074)
+res-cvm-228 (1083); res-cvm-229 (1091); res-cvm-231 (1099); res-cvm-233 (1107); res-cvm-235 (1115)
+res-cvm-238-1994 (1125); res-cvm-238-2001 (1139); res-cvm-239 (1147); res-cvm-241 (1155)
+res-cvm-242-2001 (1165); res-cvm-243 (1173); res-cvm-259 (1181); res-cvm-269 (1189); res-cvm-276 (1197)
+res-cvm-279 (1217); res-cvm-282 (1225); res-cvm-290 (1233); res-cvm-293 (1242); res-cvm-294 (1250)
+res-cvm-296 (1258); res-cvm-297 (1266); res-cvm-300 (1274); res-cvm-303 (1282); res-cvm-306 (1311)
+res-cvm-308 (1326); res-cvm-318 (1340); res-cvm-320 (1348); res-cvm-344 (1357); res-cvm-356 (1365)
+res-cvm-358 (1373); res-cvm-367 (1382); res-cvm-381 (1390); res-cvm-385 (1402); res-cvm-394 (1410)
+res-cvm-395 (1424); res-cvm-400 (1432); res-cvm-401 (1464); res-cvm-402 (1479); res-cvm-427 (1487)
+res-cvm-436 (1495); res-cvm-441 (1508); res-cvm-442 (1534); res-cvm-444 (1542); res-cvm-457 (1557)
+res-cvm-458 (1565); res-cvm-460 (1574); res-cvm-461 (1583); res-cvm-480 (1591); res-cvm-481 (1599)
+res-cvm-519 (1608); res-cvm-527 (1616); res-cvm-550 (1625); res-cvm-560 (1640); res-cvm-607 (1648)
+res-cvm-669 (1656); res-cvm-680 (1664); res-cvm-700 (1672); res-cvm-723 (1683); res-cvm-737 (1691)
+res-cvm-750 (1700); res-cvm-752 (1722); res-cvm-755 (1730); res-cvm-790 (1741); res-cvm-820 (1749)
+res-cvm-821 (1761); res-cvm-830 (1769); res-cvm-836 (1779); res-cvm-839 (1787); res-cvm-851 (1795)
+res-cvm-854 (1803); res-cvm-856 (1811); res-cvm-859 (1819); res-cvm-893 (1827); res-cvm-910 (1835)
+res-cvm-953 (1843); res-cvm-961 (1857); res-cvm-989 (1866); res-cvm-1022 (1877); res-cvm-1289 (1886)
+res-cvm-1321 (1894); res-cvm-1621 (1902); res-cvm-1656 (1910); res-cvm-1657 (1925); res-cvm-1660 (1934)
+res-cvm-1752 (1942); res-cvm-1755 (1950); res-cvm-1877 (1958); res-cvm-2157 (1966); res-cvm-2689 (1974)
+res-cvm-2690 (2002); res-cvm-2785 (2025); res-cvm-3121 (2033); res-cvm-3132 (2041); res-cvm-3922 (2049)
+res-cvm-3954 (2057); res-cvm-4263 (2065); res-cvm-4415 (2073); res-cvm-4422 (2081); res-cvm-4510 (2089)
+res-cvm-4512 (2103); res-cvm-4517 (2111); res-cvm-4518 (2119); res-cvm-4522 (2133); res-cvm-4530 (2153)
+res-cvm-4538 (2161); res-cvm-4544 (2175); res-cvm-4549 (2183); res-cvm-5118 (2191); res-cvm-8524 (2199)
+res-cvm-8554 (2207); res-cvm-8559 (2215); res-cvm-13514 (2223); res-cvm-17517 (2232); res-cvm-19135 (2240)
+res-cvm-21511 (2248)
 
 ## res-cvm-0
 
@@ -447,6 +447,12 @@ res-cvm-21511 (2242)
 | decisao-colegiado | 19957.000144/2022-17 | 2022-02-22 | outro | cvm-col-20220222-d2083 | fichas/colegiado/2022-02.md |
 
 ## res-cvm-69
+
+### art. 19
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 19, inciso I | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-02.md |
 
 ### Citada sem dispositivo identificado
 

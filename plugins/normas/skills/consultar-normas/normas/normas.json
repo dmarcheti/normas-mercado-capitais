@@ -2296,6 +2296,15 @@
     "caminho": "cvm/oficios-circulares/sep/oc-sep-0824.md"
   },
   {
+    "id": "cvm-oc-sep-0826",
+    "tipo": "oficio-circular",
+    "titulo": "Ofício Circular CVM/SEP 08/26",
+    "ementa": "Grupo de Trabalho de Tokenização da CVM - 3º Encontro com o Mercado.",
+    "situacao": "nao-informada",
+    "vigente_ate_ato": "",
+    "caminho": "cvm/oficios-circulares/sep/oc-sep-0826.md"
+  },
+  {
     "id": "cvm-oc-sin-0122",
     "tipo": "oficio-circular",
     "titulo": "Ofício Circular CVM/SIN 01/22",
@@ -4251,7 +4260,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "cmn/resolucoes/4966.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2026-12-03"
   },
   {
     "id": "cmn-res-4993",
@@ -4461,7 +4470,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "bcb/resolucoes/0055.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2026-12-03"
   },
   {
     "id": "bcb-res-102",
@@ -5061,7 +5070,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "bcb/instrucoes-normativas/0506.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2026-12-03"
   },
   {
     "id": "bcb-in-520",

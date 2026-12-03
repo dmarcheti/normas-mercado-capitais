@@ -185,9 +185,9 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 36/2021](norma-cvm-res-36.md) | 2 |
 | [Resolução CVM nº 42/2021](norma-cvm-res-42.md) | 5 |
 | [Resolução CVM nº 43/2021](norma-cvm-res-43.md) | 2 |
-| [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 164 |
-| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 828 |
-| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 206 |
+| [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 165 |
+| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 831 |
+| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 209 |
 | [Resolução CVM nº 47/2021](norma-cvm-res-47.md) | 114 |
 | [Resolução CVM nº 48/2021](norma-cvm-res-48.md) | 26 |
 | [Resolução CVM nº 49/2021](norma-cvm-res-49.md) | 3 |
@@ -199,8 +199,8 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 56/2021](norma-cvm-res-56.md) | 1 |
 | [Resolução CVM nº 57/2021](norma-cvm-res-57.md) | 1 |
 | [Resolução CVM nº 6/2020](norma-cvm-res-6.md) | 6 |
-| [Resolução CVM nº 60/2021](norma-cvm-res-60.md) | 22 |
-| [Resolução CVM nº 62/2022](norma-cvm-res-62.md) | 121 |
+| [Resolução CVM nº 60/2021](norma-cvm-res-60.md) | 23 |
+| [Resolução CVM nº 62/2022](norma-cvm-res-62.md) | 123 |
 | [Resolução CVM nº 67/2022](norma-cvm-res-67.md) | 85 |
 | [Resolução CVM nº 68/2022](norma-cvm-res-68.md) | 1 |
 | [Resolução CVM nº 70/2022](norma-cvm-res-70.md) | 6 |
@@ -208,7 +208,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 77/2022](norma-cvm-res-77.md) | 14 |
 | [Resolução CVM nº 78/2022](norma-cvm-res-78.md) | 5 |
 | [Resolução CVM nº 8/2020](norma-cvm-res-8.md) | 7 |
-| [Resolução CVM nº 80/2022](norma-cvm-res-80.md) | 127 |
+| [Resolução CVM nº 80/2022](norma-cvm-res-80.md) | 129 |
 | [Resolução CVM nº 81/2022](norma-cvm-res-81.md) | 67 |
 | [Resolução CVM nº 82/2022](norma-cvm-res-82.md) | 1 |
 | [Resolução CVM nº 84/2022](norma-cvm-res-84.md) | 2 |
@@ -237,14 +237,14 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 13.506/2017](norma-lei-13506.md) | 826 |
 | [Lei nº 13.986/2020](norma-lei-13986.md) | 3 |
 | [Lei nº 14.286/2021](norma-lei-14286.md) | 1 |
-| [Lei nº 14.430/2022](norma-lei-14430.md) | 19 |
+| [Lei nº 14.430/2022](norma-lei-14430.md) | 20 |
 | [Lei nº 14.478/2022](norma-lei-14478.md) | 4 |
 | [Lei nº 14.711/2023](norma-lei-14711.md) | 7 |
 | [Lei nº 14.754/2023](norma-lei-14754.md) | 1 |
 | [Lei nº 4.595/1964](norma-lei-4595.md) | 70 |
 | [Lei nº 4.728/1965](norma-lei-4728.md) | 45 |
-| [Lei nº 6.385/1976](norma-lei-6385.md) | 5627 |
-| [Lei nº 6.404/1976](norma-lei-6404.md) | 4106 |
+| [Lei nº 6.385/1976](norma-lei-6385.md) | 5629 |
+| [Lei nº 6.404/1976](norma-lei-6404.md) | 4109 |
 | [Lei nº 7.913/1989](norma-lei-7913.md) | 10 |
 | [Lei nº 8.668/1993](norma-lei-8668.md) | 50 |
 | [Lei nº 8.929/1994](norma-lei-8929.md) | 14 |
@@ -518,7 +518,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-92](norma-fora-icvm-92.md) | 43 |
 | [in-480](norma-fora-in-480.md) | 23 |
 | [lcp-101](norma-fora-lcp-101.md) | 25 |
-| [lcp-105](norma-fora-lcp-105.md) | 263 |
+| [lcp-105](norma-fora-lcp-105.md) | 264 |
 | [lcp-109](norma-fora-lcp-109.md) | 26 |
 | [lcp-95](norma-fora-lcp-95.md) | 11 |
 | [lei-1](norma-fora-lei-1.md) | 33 |
@@ -565,7 +565,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [lei-6835](norma-fora-lei-6835.md) | 30 |
 | [lei-6838](norma-fora-lei-6838.md) | 18 |
 | [lei-7347](norma-fora-lei-7347.md) | 14 |
-| [lei-7492](norma-fora-lei-7492.md) | 189 |
+| [lei-7492](norma-fora-lei-7492.md) | 190 |
 | [lei-7940](norma-fora-lei-7940.md) | 352 |
 | [lei-7958](norma-fora-lei-7958.md) | 12 |
 | [lei-8078](norma-fora-lei-8078.md) | 17 |
@@ -669,6 +669,6 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Fora do acervo, família po-cvm: 13 normas com menos de 10 julgados cada](norma-fora-outras-po-cvm.md) | 11 |
 | [Fora do acervo, família res-bcb: 22 normas com menos de 10 julgados cada](norma-fora-outras-res-bcb.md) | 27 |
 | [Fora do acervo, família res-cmn: 249 normas com menos de 10 julgados cada](norma-fora-outras-res-cmn.md) | 327 |
-| [Fora do acervo, família res-cvm: 220 normas com menos de 10 julgados cada](norma-fora-outras-res-cvm.md) | 319 |
+| [Fora do acervo, família res-cvm: 220 normas com menos de 10 julgados cada](norma-fora-outras-res-cvm.md) | 320 |
 
 Fim do subíndice.
