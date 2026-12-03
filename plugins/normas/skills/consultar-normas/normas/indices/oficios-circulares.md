@@ -22,6 +22,7 @@ Por pasta da CVM (superintendência), do mais recente ao mais antigo. A CVM não
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício Circular CVM/SEP 08/26 | 2026-11-25 | Grupo de Trabalho de Tokenização da CVM - 3º Encontro com o Mercado. | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0826.md |
 | Ofício Circular CVM/SEP 06/26 | 2026-09-02 | Novo quadro 6.1/2 (Controle e grupo econômico - Posição acionária) do Formulário de Referência (FRE). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0626.md |
 | Ofício Circular CVM/SEP 05/26 | 2026-08-19 | Alterações nos Formulários de Informações Trimestrais (ITR) e de Demonstrações Financeiras Padronizadas (DFP). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0526.md |
 | Ofício Circular CVM/SEP 04/26 | 2026-07-10 | Orientações às entidades administradoras de mercados organizados para pedidos de migração de registro de companhia aberta registrada para a condição de companhias de menor porte (CMP). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0426.md |

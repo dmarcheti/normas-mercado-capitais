@@ -9,32 +9,32 @@ Norma: [cvm/resolucoes/0044.md](../../normas/cvm/resolucoes/0044.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 533 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 534 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 2º | 39 |
 | art. 3º | 90 |
-| art. 4º | 148 |
-| art. 5º | 164 |
-| art. 6º | 173 |
-| art. 8º | 231 |
-| art. 11 | 248 |
-| art. 12 | 269 |
-| art. 13 | 291 |
-| art. 14 | 358 |
-| art. 15 | 404 |
-| art. 16 | 410 |
-| art. 18 | 421 |
-| art. 19 | 427 |
-| art. 27 | 448 |
-| art. 28 | 454 |
-| art. 44 | 461 |
-| art. 45 | 467 |
-| art. 49 | 473 |
-| art. 66 | 479 |
-| art. 83 | 485 |
-| Citada sem dispositivo identificado | 498 |
+| art. 4º | 149 |
+| art. 5º | 165 |
+| art. 6º | 174 |
+| art. 8º | 232 |
+| art. 11 | 249 |
+| art. 12 | 270 |
+| art. 13 | 292 |
+| art. 14 | 359 |
+| art. 15 | 405 |
+| art. 16 | 411 |
+| art. 18 | 422 |
+| art. 19 | 428 |
+| art. 27 | 449 |
+| art. 28 | 455 |
+| art. 44 | 462 |
+| art. 45 | 468 |
+| art. 49 | 474 |
+| art. 66 | 480 |
+| art. 83 | 486 |
+| Citada sem dispositivo identificado | 499 |
 
 ## art. 2º
 
@@ -127,6 +127,7 @@ Este subíndice tem 533 linhas e uma leitura única é cortada em silêncio pert
 | art. 3º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
 | art. 3º | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
 | art. 3º | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 3º | decisao-colegiado | 19957.007380/2026-80 | 2026-07-14 | — | cvm-col-20260714-d3567 | fichas/colegiado/2026-03.md |
 | art. 3º | pas | 19957.005390/2017-90 | 2023-10-31 | parcial | cvm-pas-19957-005390-2017-90 | fichas/pas/2023-13.md |
 | art. 3º | pas | 19957.009010/2021-72 | 2023-08-15 | condenacao | cvm-pas-19957-009010-2021-72 | fichas/pas/2023-09.md |
 | art. 3º | pas | 19957.003980/2023-26 | 2024-12-03 | parcial | cvm-pas-19957-003980-2023-26 | fichas/pas/2024-20.md |

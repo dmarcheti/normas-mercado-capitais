@@ -49,6 +49,12 @@ Norma: [leis/lei-14430.md](../../normas/leis/lei-14430.md) (texto vigente hoje; 
 |---|---|---|---|---|---|---|
 | art. 26, § 1º | decisao-colegiado | 19957.017962/2024-11 | 2024-12-10 | indeferido | cvm-col-20241210-d3190 | fichas/colegiado/2024-14.md |
 
+## art. 27
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 27 | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-02.md |
+
 ## art. 28
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |

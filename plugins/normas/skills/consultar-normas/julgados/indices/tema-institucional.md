@@ -7,39 +7,40 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 491 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 492 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 42 |
-| 2025 | 58 |
-| 2024 | 81 |
-| 2023 | 107 |
-| 2022 | 132 |
-| 2021 | 160 |
-| 2020 | 190 |
-| 2019 | 216 |
-| 2018 | 238 |
-| 2017 | 258 |
-| 2016 | 276 |
-| 2015 | 310 |
-| 2014 | 329 |
-| 2013 | 346 |
-| 2012 | 366 |
-| 2011 | 381 |
-| 2010 | 391 |
-| 2009 | 414 |
-| 2008 | 426 |
-| 2007 | 441 |
-| 2006 | 452 |
-| 2005 | 464 |
-| 2004 | 473 |
-| 2003 | 475 |
-| 2002 | 483 |
+| 2025 | 59 |
+| 2024 | 82 |
+| 2023 | 108 |
+| 2022 | 133 |
+| 2021 | 161 |
+| 2020 | 191 |
+| 2019 | 217 |
+| 2018 | 239 |
+| 2017 | 259 |
+| 2016 | 277 |
+| 2015 | 311 |
+| 2014 | 330 |
+| 2013 | 347 |
+| 2012 | 367 |
+| 2011 | 382 |
+| 2010 | 392 |
+| 2009 | 415 |
+| 2008 | 427 |
+| 2007 | 442 |
+| 2006 | 453 |
+| 2005 | 465 |
+| 2004 | 474 |
+| 2003 | 476 |
+| 2002 | 484 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
 | decisao-colegiado | 19957.018303/2025-74 | 2026-08-07 | outro | O Colegiado tomou conhecimento da atualização apresentada pela SEP e pela STI sobre a transferência do Sistema Empresas.Net da B3 para a… | cvm-col-20260807-d3449 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.015319/2025-25 | 2026-07-14 | outro | O Colegiado aprovou, por unanimidade, a celebração de acordo de cooperação técnica entre a CVM e a União, por intermédio da Receita… | cvm-col-20260714-d3560 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.009170/2026-26 | 2026-07-03 | outro | O Colegiado aprovou, por unanimidade, a celebração de Acordo de Cooperação Técnica entre a CVM e a ANBIMA para manutenção evolutiva do… | cvm-col-20260703-d3565 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | — | 2026-06-23 | outro | O Colegiado aprovou, por unanimidade e em reunião reservada, a realização de auditoria, no contexto da alteração do Plano Anual de… | cvm-col-20260623-d5821 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.005079/2019-11 | 2026-06-23 | — | Proposta de transferência da responsabilidade pelo Laboratório de Inovação Financeira (LAB) da SOI para a SDM, relatada pelo titular da… | cvm-col-20260623-d1898 | fichas/colegiado/2026-03.md |
