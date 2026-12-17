@@ -9,25 +9,25 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 5309 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 5314 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (32); art. 2º (47); art. 3º (98); art. 4º (110); art. 5º (126); art. 6º (141); art. 7º (151)
-art. 8º (161); art. 9º (167); art. 10 (173); art. 13 (187); art. 14 (317); art. 15 (458); art. 16 (472)
-art. 17 (486); art. 18 (504); art. 19 (512); art. 20 (526); art. 21 (536); art. 21-A (1908); art. 22 (1914)
-art. 23 (1942); art. 24 (2272); art. 24-A (2498); art. 25 (2504); art. 26 (2702); art. 27 (2789)
-art. 28 (2804); art. 29 (2929); art. 29-A (3365); art. 30 (3387); art. 31 (3447); art. 32 (3459)
-art. 34 (3466); art. 36 (3475); art. 37 (3514); art. 38 (3536); art. 39 (3552); art. 40 (3566); art. 41 (3577)
-art. 43 (3585); art. 44 (3592); art. 45 (3648); art. 46 (3784); art. 47 (3809); art. 48 (3834); art. 49 (3872)
-art. 50 (3880); art. 51 (3900); art. 52 (3907); art. 53 (3970); art. 54 (3985); art. 55 (4030); art. 56 (4056)
-art. 57 (4155); art. 58 (4161); art. 59 (4579); art. 60 (4592); art. 62 (4631); art. 64 (4638); art. 65 (4646)
-art. 124 (4751); art. 131 (4757); art. 133 (4763); art. 141 (4769); art. 144 (4777); art. 147 (4783)
-art. 148 (4789); art. 155 (4796); art. 171 (4802); art. 172 (4809); art. 177 (4816); art. 178 (4823)
-art. 179 (4829); art. 181 (4835); art. 203 (4841); art. 212 (4847); art. 216 (4853); art. 242 (4861)
-art. 244 (4867); art. 245 (4873); art. 247 (4882); art. 249 (4888); art. 263 (4894); art. 265 (4901)
-art. 266 (4907); art. 292 (4914); art. 293 (4920); art. 294 (4926); art. 296 (4933); art. 297 (4939)
-art. 306 (4946); art. 307 (4953); art. 365 (4960); art. 376 (4966); art. 449 (4972); art. 451 (4978)
-art. 453 (4984); art. 521 (4992); Anexo III, art. 1º (4999); Anexo XXXIII, art. 1º (5005)
-Citada sem dispositivo identificado (5012)
+art. 8º (161); art. 9º (167); art. 10 (173); art. 13 (187); art. 14 (317); art. 15 (459); art. 16 (473)
+art. 17 (487); art. 18 (505); art. 19 (513); art. 20 (527); art. 21 (537); art. 21-A (1909); art. 22 (1915)
+art. 23 (1943); art. 24 (2273); art. 24-A (2500); art. 25 (2506); art. 26 (2704); art. 27 (2791)
+art. 28 (2806); art. 29 (2931); art. 29-A (3367); art. 30 (3389); art. 31 (3449); art. 32 (3461)
+art. 34 (3468); art. 36 (3477); art. 37 (3516); art. 38 (3538); art. 39 (3554); art. 40 (3568); art. 41 (3579)
+art. 43 (3587); art. 44 (3594); art. 45 (3650); art. 46 (3787); art. 47 (3812); art. 48 (3837); art. 49 (3875)
+art. 50 (3883); art. 51 (3903); art. 52 (3910); art. 53 (3973); art. 54 (3988); art. 55 (4033); art. 56 (4059)
+art. 57 (4158); art. 58 (4164); art. 59 (4582); art. 60 (4595); art. 62 (4635); art. 64 (4642); art. 65 (4650)
+art. 124 (4755); art. 131 (4761); art. 133 (4767); art. 141 (4773); art. 144 (4781); art. 147 (4787)
+art. 148 (4793); art. 155 (4800); art. 171 (4806); art. 172 (4813); art. 177 (4820); art. 178 (4827)
+art. 179 (4833); art. 181 (4839); art. 203 (4845); art. 212 (4851); art. 216 (4857); art. 242 (4865)
+art. 244 (4871); art. 245 (4877); art. 247 (4886); art. 249 (4892); art. 263 (4898); art. 265 (4905)
+art. 266 (4911); art. 292 (4918); art. 293 (4924); art. 294 (4930); art. 296 (4937); art. 297 (4943)
+art. 306 (4950); art. 307 (4957); art. 365 (4964); art. 376 (4970); art. 449 (4976); art. 451 (4982)
+art. 453 (4988); art. 521 (4996); Anexo III, art. 1º (5003); Anexo XXXIII, art. 1º (5009)
+Citada sem dispositivo identificado (5016)
 
 ## art. 1º
 
@@ -402,6 +402,7 @@ Citada sem dispositivo identificado (5012)
 | art. 14 | termo-compromisso | 19957.004207/2021-15 | 2024-04-30 | rejeitado | cvm-col-20240430-d3056 | fichas/tc/2024-02.md |
 | art. 14 | termo-compromisso | 19957.014281/2023-10 | 2024-11-26 | aceito | cvm-col-20241126-d3054 | fichas/tc/2024-06.md |
 | art. 14 | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
+| art. 14 | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 14 | pas | RJ2012/10128 | 2013-09-10 | condenacao | cvm-pas-rj2012-10128 | fichas/pas/2013-09.md |
 | art. 14 | pas | RJ2012/1670 | 2014-07-29 | absolvicao | cvm-pas-rj2012-1670 | fichas/pas/2014-06.md |
 | art. 14 | pas | RJ2013/9463 | 2014-07-22 | condenacao | cvm-pas-rj2013-9463 | fichas/pas/2014-05.md |
@@ -2337,6 +2338,7 @@ Citada sem dispositivo identificado (5012)
 | art. 24 | decisao-colegiado | 19957.007457/2018-10 | 2020-12-08 | parcial | cvm-col-20201208-d1361 | fichas/colegiado/2020-21.md |
 | art. 24 | termo-compromisso | 19957.003795/2018-74 | 2021-06-15 | rejeitado | cvm-col-20210615-d1950 | fichas/tc/2021-04.md |
 | art. 24 | termo-compromisso | 19957.004559/2020-90 | 2021-07-20 | aceito | cvm-col-20210720-d2244 | fichas/tc/2021-05.md |
+| art. 24 | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 24 | pas | RJ2010/12042 | 2013-12-10 | parcial | cvm-pas-rj2010-12042 | fichas/pas/2013-12.md |
 | art. 24 | pas | RJ2011/7941 | 2013-12-10 | parcial | cvm-pas-rj2011-7941 | fichas/pas/2013-13.md |
 | art. 24 | pas | RJ2011/9885 | 2013-12-10 | parcial | cvm-pas-rj2011-9885 | fichas/pas/2013-13.md |
@@ -3720,6 +3722,7 @@ Citada sem dispositivo identificado (5012)
 | art. 45 | termo-compromisso | 19957.009424/2021-00; 19957.000441/2022-54 | 2022-12-20 | aceito | cvm-col-20221220-d2746 | fichas/tc/2022-06.md |
 | art. 45 | termo-compromisso | 19957.004286/2022-45 | 2023-07-25 | rejeitado | cvm-col-20230725-d2901 | fichas/tc/2023-05.md |
 | art. 45 | termo-compromisso | 19957.004207/2021-15 | 2024-04-30 | rejeitado | cvm-col-20240430-d3056 | fichas/tc/2024-02.md |
+| art. 45 | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 45 | pas | RJ2011/7939 | 2012-12-06 | condenacao | cvm-pas-rj2011-7939 | fichas/pas/2012-06.md |
 | art. 45 | pas | RJ2010/12042 | 2013-12-10 | parcial | cvm-pas-rj2010-12042 | fichas/pas/2013-12.md |
 | art. 45 | pas | RJ2010/12043 | 2013-04-02 | condenacao | cvm-pas-rj2010-12043 | fichas/pas/2013-03.md |
@@ -4607,6 +4610,7 @@ Citada sem dispositivo identificado (5012)
 | art. 60, inciso I | decisao-colegiado | 19957.006030/2016-24 | 2016-11-01 | provido | cvm-col-20161101-d0368 | fichas/colegiado/2016-21.md |
 | art. 60, inciso I | decisao-colegiado | 19957.010497/2018-31 | 2018-12-04 | nao-provido | cvm-col-20181204-d1236 | fichas/colegiado/2018-20.md |
 | art. 60, inciso I | termo-compromisso | 19957.010559/2018-12 | 2019-10-01 | aceito | cvm-col-20191001-d1558 | fichas/tc/2019-05.md |
+| art. 60, inciso I | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 60, inciso II | acordao-crsfn | RJ-2010-12042 | 2017-06-28 | parcial | crsfn-13936 | fichas/crsfn/2017-10.md |
 | art. 60, inciso II | acordao-crsfn | RJ-2014-8793 | 2017-04-19 | condenacao | crsfn-14363 | fichas/crsfn/2017-07.md |
 | art. 60, inciso II | acordao-crsfn | 19957.003594/2021-72; RJ2021/02257 | 2022-10-11 | parcial | crsfn-10372-100096-2022-54 | fichas/crsfn/2022-07.md |
@@ -5014,6 +5018,7 @@ Citada sem dispositivo identificado (5012)
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | pas | 19957.011363/2024-85 | 2026-07-14 | parcial | cvm-pas-19957-011363-2024-85 | fichas/pas/2026-02.md |
 | acordao-crsfn | 19957.016074/2024-72 | 2026-02-10 | parcial | crsfn-19957-016074-2024-72 | fichas/crsfn/2026-01.md |
 | decisao-colegiado | 19957.001127/2025-31 | 2025-12-09 | nao-provido | cvm-col-20251209-d3360 | fichas/colegiado/2025-12.md |

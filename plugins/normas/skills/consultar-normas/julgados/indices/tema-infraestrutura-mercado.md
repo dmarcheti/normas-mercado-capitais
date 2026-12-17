@@ -7,40 +7,41 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 387 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 388 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 43 |
-| 2025 | 45 |
-| 2024 | 62 |
-| 2023 | 75 |
-| 2022 | 90 |
-| 2021 | 104 |
-| 2020 | 125 |
-| 2019 | 144 |
-| 2018 | 154 |
-| 2017 | 160 |
-| 2016 | 172 |
-| 2015 | 187 |
-| 2014 | 215 |
-| 2013 | 221 |
-| 2012 | 234 |
-| 2011 | 238 |
-| 2010 | 247 |
-| 2009 | 256 |
-| 2008 | 269 |
-| 2007 | 279 |
-| 2006 | 296 |
-| 2005 | 316 |
-| 2004 | 333 |
-| 2003 | 358 |
-| 2002 | 375 |
-| 2000 | 385 |
+| 2025 | 46 |
+| 2024 | 63 |
+| 2023 | 76 |
+| 2022 | 91 |
+| 2021 | 105 |
+| 2020 | 126 |
+| 2019 | 145 |
+| 2018 | 155 |
+| 2017 | 161 |
+| 2016 | 173 |
+| 2015 | 188 |
+| 2014 | 216 |
+| 2013 | 222 |
+| 2012 | 235 |
+| 2011 | 239 |
+| 2010 | 248 |
+| 2009 | 257 |
+| 2008 | 270 |
+| 2007 | 280 |
+| 2006 | 297 |
+| 2005 | 317 |
+| 2004 | 334 |
+| 2003 | 359 |
+| 2002 | 376 |
+| 2000 | 386 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | O Colegiado, acompanhando a SMI, deferiu, por 12 meses, dispensas da RCVM 135 pedidas pela Balcão Agrícola do Brasil S.A.: independência do… | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | O Colegiado, acompanhando a SMI, deferiu, por 12 meses, dispensas da RCVM 135 pedidas pela Balcão Agrícola do Brasil S.A.: independência do… | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
+| termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | O Colegiado aceitou proposta conjunta de termo de compromisso da instituição custodiante e de dois diretores estatutários, previamente a… | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | decisao-colegiado | 19957.002560/2026-75 | 2026-05-06 | parcial | O Colegiado, por maioria, deferiu parcialmente pedido da Inter & Co para descontinuar BDR Nível II Patrocinado: admitiu conversão em BDR… | cvm-col-20260506-d3508 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.008271/2023-37 | 2025-12-02 | deferido | O Colegiado concedeu à CERC S.A. autorização para funcionar como entidade administradora de mercado de balcão organizado, condicionada à… | cvm-col-20251202-d3333 | fichas/colegiado/2025-11.md |
 | decisao-colegiado | 19957.015727/2022-34 | 2025-12-02 | deferido | O Colegiado, por unanimidade, acompanhando as conclusões da área técnica, concedeu à CERC S.A. autorização para prestar serviços de… | cvm-col-20251202-d3332 | fichas/colegiado/2025-11.md |

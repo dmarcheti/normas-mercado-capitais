@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 935 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 936 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -86,6 +86,7 @@ Este subíndice tem 935 linhas e uma leitura única é cortada em silêncio pert
 | pas | 19957.005363/2021-01 | 2026-09-08 | absolvicao | cvm-pas-19957-005363-2021-01 | fichas/pas/2026-04.md |
 | acordao-crsfn | 19957.002026/2019-30 | 2026-08-11 | condenacao | crsfn-10372-000035-2024-50 | fichas/crsfn/2026-03.md |
 | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | acordao-crsfn | 14/2010 | 2026-07-15 | condenacao | crsfn-10372-100071-2021-70-3 | fichas/crsfn/2026-03.md |
 | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |
 | pas | 19957.001524/2020-07 | 2026-05-27 | — | cvm-pas-19957-001524-2020-07 | fichas/pas/2026-01.md |

@@ -9,7 +9,7 @@ Norma: [cvm/resolucoes/0023.md](../../normas/cvm/resolucoes/0023.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 419 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -27,24 +27,24 @@ Este subíndice tem 419 linhas e uma leitura única é cortada em silêncio pert
 | art. 17 | 160 |
 | art. 18 | 168 |
 | art. 19 | 187 |
-| art. 20 | 194 |
-| art. 22 | 214 |
-| art. 23 | 220 |
-| art. 25 | 230 |
-| art. 30 | 244 |
-| art. 31 | 252 |
-| art. 31-A | 265 |
-| art. 31-B | 282 |
-| art. 31-C | 292 |
-| art. 31-D | 298 |
-| art. 32 | 307 |
-| art. 33 | 315 |
-| art. 34 | 322 |
-| art. 37 | 342 |
-| art. 38 | 359 |
-| art. 415 | 369 |
-| art. 736 | 375 |
-| Citada sem dispositivo identificado | 381 |
+| art. 20 | 195 |
+| art. 22 | 216 |
+| art. 23 | 222 |
+| art. 25 | 232 |
+| art. 30 | 246 |
+| art. 31 | 254 |
+| art. 31-A | 267 |
+| art. 31-B | 284 |
+| art. 31-C | 294 |
+| art. 31-D | 300 |
+| art. 32 | 309 |
+| art. 33 | 317 |
+| art. 34 | 324 |
+| art. 37 | 344 |
+| art. 38 | 361 |
+| art. 415 | 371 |
+| art. 736 | 377 |
+| Citada sem dispositivo identificado | 383 |
 
 ## art. 1º
 
@@ -188,6 +188,7 @@ Este subíndice tem 419 linhas e uma leitura única é cortada em silêncio pert
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 19 | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 19 | pas | 19957.006547/2019-66 | 2022-02-01 | parcial | cvm-pas-19957-006547-2019-66 | fichas/pas/2022-01.md |
 | art. 19 | pas | 19957.000690/2024-10 | 2025-12-09 | outro | cvm-pas-19957-000690-2024-10 | fichas/pas/2025-10.md |
 
@@ -201,6 +202,7 @@ Este subíndice tem 419 linhas e uma leitura única é cortada em silêncio pert
 | art. 20 | termo-compromisso | 19957.012433/2022-51 | 2023-04-11 | aceito | cvm-col-20230411-d2836 | fichas/tc/2023-03.md |
 | art. 20 | termo-compromisso | 19957.014229/2023-55 | 2025-05-13 | aceito | cvm-col-20250513-d3272 | fichas/tc/2025-02.md |
 | art. 20 | termo-compromisso | 19957.004339/2023-17 | 2025-05-20 | aceito | cvm-col-20250520-d3274 | fichas/tc/2025-03.md |
+| art. 20 | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 20 | pas | 19957.002475/2023-64 | 2024-09-03 | absolvicao | cvm-pas-19957-002475-2023-64 | fichas/pas/2024-13.md |
 | art. 20 | pas | 19957.015125/2022-87 | 2024-12-10 | parcial | cvm-pas-19957-015125-2022-87 | fichas/pas/2024-21.md |
 | art. 20 | pas | 19957.000690/2024-10 | 2025-12-09 | outro | cvm-pas-19957-000690-2024-10 | fichas/pas/2025-10.md |

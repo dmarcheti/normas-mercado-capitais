@@ -7,44 +7,49 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 476 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 481 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 54 |
-| 2024 | 74 |
-| 2023 | 94 |
-| 2022 | 100 |
-| 2021 | 120 |
-| 2020 | 133 |
-| 2019 | 147 |
-| 2018 | 165 |
-| 2017 | 188 |
-| 2016 | 209 |
-| 2015 | 245 |
-| 2014 | 262 |
-| 2013 | 275 |
-| 2012 | 292 |
-| 2011 | 313 |
-| 2010 | 331 |
-| 2009 | 354 |
-| 2008 | 366 |
-| 2007 | 391 |
-| 2006 | 414 |
-| 2005 | 431 |
-| 2004 | 449 |
-| 2003 | 456 |
-| 2002 | 459 |
-| 2001 | 463 |
-| 2000 | 464 |
-| 1999 | 465 |
-| 1998 | 468 |
-| 1997 | 473 |
+| 2025 | 59 |
+| 2024 | 79 |
+| 2023 | 99 |
+| 2022 | 105 |
+| 2021 | 125 |
+| 2020 | 138 |
+| 2019 | 152 |
+| 2018 | 170 |
+| 2017 | 193 |
+| 2016 | 214 |
+| 2015 | 250 |
+| 2014 | 267 |
+| 2013 | 280 |
+| 2012 | 297 |
+| 2011 | 318 |
+| 2010 | 336 |
+| 2009 | 359 |
+| 2008 | 371 |
+| 2007 | 396 |
+| 2006 | 419 |
+| 2005 | 436 |
+| 2004 | 454 |
+| 2003 | 461 |
+| 2002 | 464 |
+| 2001 | 468 |
+| 2000 | 469 |
+| 1999 | 470 |
+| 1998 | 473 |
+| 1997 | 478 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | O Colegiado negou provimento a recurso contra indeferimento de credenciamento de administrador de carteiras por notório saber, acompanhando… | cvm-col-20261103-d3650 | fichas/colegiado/2026-04.md |
 | pas | 19957.005017/2025-49 | 2026-08-26 | — | PAS sobre desenquadramento da carteira do OABPrev-RJ Multimercado Previdência FI (arts. 92, I, e 104, §2º, da Instrução CVM 555/2014). A… | cvm-pas-19957-005017-2025-49 | fichas/pas/2026-04.md |
+| decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso de administradora de carteiras contra cancelamento do credenciamento, acompanhando a SIN. Registro… | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso contra cancelamento do credenciamento de administrador de carteiras, acompanhando a SIN. Fundamento… | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso contra cancelamento do credenciamento de administrador de carteiras, acompanhando a SIN. Fundamento… | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | O Colegiado aceitou, por unanimidade, proposta de termo de compromisso da Pátria Investimentos LTDA. e de seu diretor de administração de… | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | pas | 19957.005514/2025-47 | 2026-06-02 | condenacao | Apurar o suposto exercício irregular da atividade de administração de carteira de valores mobiliários, em infração ao art. 2º da Resolução… | cvm-pas-19957-005514-2025-47 | fichas/pas/2026-01.md |
 | pas | 19957.007774/2025-57 | 2026-05-26 | condenacao | Apurar o suposto exercício irregular da atividade de administração de carteira de valores mobiliários, em infração ao art. 2º da Resolução… | cvm-pas-19957-007774-2025-57 | fichas/pas/2026-01.md |
 | termo-compromisso | 19957.004558/2025-50 | 2026-04-07 | outro | O Colegiado, por unanimidade, devolveu o processo ao Comitê de Termo de Compromisso, para diligências junto à SIN sobre suposto ganho… | cvm-col-20260407-d3472 | fichas/tc/2026-01.md |

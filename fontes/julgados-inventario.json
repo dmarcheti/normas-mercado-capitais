@@ -122965,5 +122965,133 @@
   "data": "2026-11-03",
   "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3649.html",
   "plugin": "julgados-colegiado-2016-2026"
+ },
+ {
+  "id": "cvm-col-20260630-d3101",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.000492/2015-57",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3101.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3503",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "19957.011018/2025-22",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3503.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3544",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.009090/2025-90",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3544.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3546",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.008954/2025-56",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3546.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3547",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.009408/2025-32",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3547.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3564",
+  "tipo": "decisao-colegiado",
+  "classe": "normativo",
+  "processo": "50/2021; 19957.009606/2026-87",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3564.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3565",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.009170/2026-26",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3565.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3051",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.003748/2021-26",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3051.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3541",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.000598/2026-11",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3541.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3542",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.000599/2026-58",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3542.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3548",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.011257/2025-82",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3548.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3574",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.015128/2025-63",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3574.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3621",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.015353/2025-08",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3621.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3632",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "175/2022; 19957.001563/2026-91",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3632.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3650",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.014802/2026-73",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3650.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3651",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.006870/2026-69",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3651.html"
  }
 ]

@@ -10,7 +10,7 @@ Norma: fora do acervo. Cada norma desta família citada por menos de 10 julgados
 
 ## Sumário
 
-Este subíndice tem 1856 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1857 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 decreto-6 (52); decreto-7 (60); decreto-58 (68); decreto-70 (76); decreto-101 (84); decreto-104 (107)
 decreto-164 (115); decreto-177 (123); decreto-332 (133); decreto-423 (141); decreto-452 (149)
@@ -38,16 +38,16 @@ decreto-9194 (1176); decreto-9405 (1190); decreto-9580 (1198); decreto-9727 (120
 decreto-9888 (1222); decreto-9889 (1230); decreto-9916 (1258); decreto-10046 (1266); decreto-10153 (1281)
 decreto-10178 (1289); decreto-10217 (1323); decreto-10543 (1331); decreto-10596 (1351); decreto-10620 (1361)
 decreto-10829 (1369); decreto-10835 (1383); decreto-10907 (1392); decreto-11048 (1400); decreto-11102 (1409)
-decreto-11129 (1417); decreto-11234 (1425); decreto-11492 (1440); decreto-11594 (1448); decreto-12018 (1456)
-decreto-12787 (1464); decreto-13609 (1473); decreto-17981 (1481); decreto-19398 (1490); decreto-20254 (1499)
-decreto-21526 (1507); decreto-21536 (1516); decreto-22626 (1526); decreto-23258 (1542); decreto-24643 (1559)
-decreto-31794 (1567); decreto-35848 (1575); decreto-39259 (1584); decreto-39381 (1592); decreto-39529 (1600)
-decreto-40395 (1608); decreto-41628 (1616); decreto-41724 (1624); decreto-42100 (1632); decreto-42101 (1640)
-decreto-46619 (1648); decreto-46993 (1656); decreto-51960 (1664); decreto-53094 (1672); decreto-55870 (1680)
-decreto-57690 (1688); decreto-59566 (1697); decreto-60488 (1711); decreto-61125 (1719); decreto-65056 (1727)
-decreto-76975 (1735); decreto-81668 (1743); decreto-83309 (1751); decreto-83937 (1759); decreto-84451 (1772)
-decreto-86009 (1781); decreto-86715 (1789); decreto-88988 (1797); decreto-90922 (1805); decreto-91152 (1816)
-decreto-92181 (1832); decreto-93240 (1840); decreto-99244 (1848)
+decreto-11129 (1417); decreto-11234 (1425); decreto-11492 (1441); decreto-11594 (1449); decreto-12018 (1457)
+decreto-12787 (1465); decreto-13609 (1474); decreto-17981 (1482); decreto-19398 (1491); decreto-20254 (1500)
+decreto-21526 (1508); decreto-21536 (1517); decreto-22626 (1527); decreto-23258 (1543); decreto-24643 (1560)
+decreto-31794 (1568); decreto-35848 (1576); decreto-39259 (1585); decreto-39381 (1593); decreto-39529 (1601)
+decreto-40395 (1609); decreto-41628 (1617); decreto-41724 (1625); decreto-42100 (1633); decreto-42101 (1641)
+decreto-46619 (1649); decreto-46993 (1657); decreto-51960 (1665); decreto-53094 (1673); decreto-55870 (1681)
+decreto-57690 (1689); decreto-59566 (1698); decreto-60488 (1712); decreto-61125 (1720); decreto-65056 (1728)
+decreto-76975 (1736); decreto-81668 (1744); decreto-83309 (1752); decreto-83937 (1760); decreto-84451 (1773)
+decreto-86009 (1782); decreto-86715 (1790); decreto-88988 (1798); decreto-90922 (1806); decreto-91152 (1817)
+decreto-92181 (1833); decreto-93240 (1841); decreto-99244 (1849)
 
 ## decreto-6
 
@@ -1428,6 +1428,7 @@ decreto-92181 (1832); decreto-93240 (1840); decreto-99244 (1848)
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.000492/2015-57 | 2026-06-30 | outro | cvm-col-20260630-d3101 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 24/2021; 19957.009053/2026-62 | 2026-05-20 | outro | cvm-col-20260520-d3537 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.000492/2015-57 | 2026-05-12 | outro | cvm-col-20260512-d3101 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 24/2021; 19957.009163/2025-43 | 2026-01-08 | outro | cvm-col-20260108-d3458 | fichas/colegiado/2026-01.md |

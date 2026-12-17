@@ -9,27 +9,27 @@ Norma: [cvm/resolucoes/0046.md](../../normas/cvm/resolucoes/0046.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 469 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 2º | 34 |
-| art. 3º | 94 |
-| art. 4º | 102 |
-| art. 5º | 150 |
-| art. 6º | 162 |
-| art. 7º | 187 |
-| art. 8º | 201 |
-| art. 9º | 207 |
-| art. 10 | 215 |
-| art. 11 | 252 |
-| art. 12 | 274 |
-| art. 13 | 284 |
-| art. 14 | 293 |
-| art. 15 | 299 |
-| art. 16 | 358 |
-| art. 18 | 403 |
-| Citada sem dispositivo identificado | 409 |
+| art. 3º | 97 |
+| art. 4º | 105 |
+| art. 5º | 155 |
+| art. 6º | 167 |
+| art. 7º | 192 |
+| art. 8º | 206 |
+| art. 9º | 212 |
+| art. 10 | 220 |
+| art. 11 | 257 |
+| art. 12 | 279 |
+| art. 13 | 289 |
+| art. 14 | 298 |
+| art. 15 | 304 |
+| art. 16 | 363 |
+| art. 18 | 409 |
+| Citada sem dispositivo identificado | 415 |
 
 ## art. 2º
 
@@ -85,6 +85,9 @@ Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio pert
 | art. 2º | decisao-colegiado | 19957.003343/2025-11 | 2026-03-24 | parcial | cvm-col-20260324-d3438 | fichas/colegiado/2026-01.md |
 | art. 2º | decisao-colegiado | 19957.005195/2025-70 | 2026-05-06 | nao-provido | cvm-col-20260506-d3436 | fichas/colegiado/2026-02.md |
 | art. 2º | decisao-colegiado | 19957.005195/2025-70 | 2026-06-24 | nao-provido | cvm-col-20260624-d4-d3436 | fichas/colegiado/2026-03.md |
+| art. 2º | decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| art. 2º | decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
+| art. 2º | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 | art. 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
 | art. 2º, parágrafo único | decisao-colegiado | 19957.006485/2021-15 | 2021-10-05 | deferido | cvm-col-20211005-d2333 | fichas/colegiado/2021-16.md |
 | art. 2º, parágrafo único | decisao-colegiado | 19957.008006/2023-59 | 2023-11-21 | nao-provido | cvm-col-20231121-d2962 | fichas/colegiado/2023-12.md |
@@ -118,6 +121,8 @@ Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio pert
 | art. 4º | decisao-colegiado | 19957.000702/2026-60 | 2026-03-17 | nao-provido | cvm-col-20260317-d3486 | fichas/colegiado/2026-01.md |
 | art. 4º | decisao-colegiado | 19957.000700/2026-71 | 2026-03-17 | nao-provido | cvm-col-20260317-d3487 | fichas/colegiado/2026-01.md |
 | art. 4º | decisao-colegiado | 19957.003100/2023-11 | 2026-05-06 | nao-provido | cvm-col-20260506-d3443 | fichas/colegiado/2026-02.md |
+| art. 4º | decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| art. 4º | decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
 | art. 4º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
 | art. 4º, parágrafo único | decisao-colegiado | 19957.000355/2022-41 | 2022-03-08 | nao-provido | cvm-col-20220308-d2490 | fichas/colegiado/2022-03.md |
 | art. 4º, parágrafo único | decisao-colegiado | 19957.010126/2021-54 | 2022-03-29 | deferido | cvm-col-20220329-d2541 | fichas/colegiado/2022-05.md |
@@ -396,9 +401,10 @@ Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio pert
 | art. 16 | decisao-colegiado | 19957.008271/2023-37 | 2025-11-25 | — | cvm-col-20251125-d3333 | fichas/colegiado/2025-11.md |
 | art. 16 | decisao-colegiado | 19957.015727/2022-34 | 2025-12-02 | deferido | cvm-col-20251202-d3332 | fichas/colegiado/2025-11.md |
 | art. 16 | decisao-colegiado | 19957.008271/2023-37 | 2025-12-02 | deferido | cvm-col-20251202-d3333 | fichas/colegiado/2025-11.md |
+| art. 16 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 16 | decisao-colegiado | 19957.012499/2026-74 | 2026-07-28 | deferido | cvm-col-20260728-d3586 | fichas/colegiado/2026-03.md |
 | art. 16 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
-| art. 16 | decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | cvm-col-20260911-d3611 | fichas/colegiado/2026-03.md |
+| art. 16 | decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | cvm-col-20260911-d3611 | fichas/colegiado/2026-04.md |
 
 ## art. 18
 
@@ -410,6 +416,7 @@ Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | cvm-col-20261103-d3650 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.006744/2025-23 | 2025-09-23 | nao-provido | cvm-col-20250923-d3371 | fichas/colegiado/2025-10.md |
 | decisao-colegiado | 19957.003081/2025-95 | 2025-06-03 | nao-provido | cvm-col-20250603-d3288 | fichas/colegiado/2025-05.md |
 | decisao-colegiado | 19957.001630/2025-97 | 2025-05-27 | provido | cvm-col-20250527-d3282 | fichas/colegiado/2025-05.md |

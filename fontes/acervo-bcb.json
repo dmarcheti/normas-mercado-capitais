@@ -17315,15 +17315,28 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=304",
    "dou": "2023-03-21",
-   "versao": 2.0,
+   "versao": 3.0,
    "formato": "html",
-   "palavras": 30285,
-   "bytes_html": 556541,
-   "tachado": 1,
+   "palavras": 32075,
+   "bytes_html": 459825,
+   "tachado": 22,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
-    "Resolução BCB nº 469/2025 - Alteração do anexo - Nova redação: art. 140, caput."
+    "Resolução BCB nº 469/2025 - Alteração do anexo - Nova redação: art. 140, caput.",
+    "Resolução BCB nº 613/2026 - Alteração a partir da data de publicação."
+   ],
+   "dou_texto": "Publicada no DOU de 21/3/2023, Seção 1, p. 133-147, retificada no DOU de 28/3/2023, Seção 1, p. 108.",
+   "referencias": [
+    "Lei nº 10.214/2001, arts. 2º, parágrafo único, 5º, 6º, 7º e 10.",
+    "Lei nº 12.810/2013, arts. 22, inciso II, 26, §4º, e 28, inciso II.",
+    "Resolução CMN nº 4.952/2021, arts. 2º, incisos I, IV e V, e 12.",
+    "Cita Leis ns. 6.404/1976, 9.613/1998 e 13.260/2016.",
+    "Cita Medida Provisória nº 2.192-70/2001.",
+    "Cita Resolução CMN nº 4.088/2012.",
+    "Revoga, a partir de 2/5/2023, Circulares BCB ns. 3.057/2001, 3.116/2002, 3.437/2009, 3.439/2009, 3.469/2009, 3.539/2011, 3.695/2013, 3.709/2014, 3.743/2015, 3.772/2015, 3.773/2015, 3.838/2017, 3.912/2018, 3.968/2019, 3.980/2020 e 4.038/2020.",
+    "Revoga, a partir de 2/5/2023, Resoluções BCB ns. 73/2021, 94/2021, 106/2021, 174/2021 e 267/2022.",
+    "Revoga, a partir de 2/5/2023, Carta Circular BCB nº 3.229/2006."
    ]
   },
   {

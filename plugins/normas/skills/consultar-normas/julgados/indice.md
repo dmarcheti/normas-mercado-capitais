@@ -43,7 +43,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Processos Administrativos Sancionadores (PAS) | [2001](indices/pas-2001.md) | 37 |
 | Processos Administrativos Sancionadores (PAS) | [2000](indices/pas-2000.md) | 19 |
 | Processos Administrativos Sancionadores (PAS) | [1999](indices/pas-1999.md) | 1 |
-| Termos de compromisso | [2026](indices/termo-compromisso-2026.md) | 17 |
+| Termos de compromisso | [2026](indices/termo-compromisso-2026.md) | 23 |
 | Termos de compromisso | [2025](indices/termo-compromisso-2025.md) | 57 |
 | Termos de compromisso | [2024](indices/termo-compromisso-2024.md) | 72 |
 | Termos de compromisso | [2023](indices/termo-compromisso-2023.md) | 82 |
@@ -71,7 +71,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Termos de compromisso | [2000](indices/termo-compromisso-2000.md) | 1 |
 | Termos de compromisso | [1999](indices/termo-compromisso-1999.md) | 1 |
 | Termos de compromisso | [1998](indices/termo-compromisso-1998.md) | 3 |
-| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 48 |
+| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 58 |
 | Decisões do Colegiado | [2025](indices/decisao-colegiado-2025.md) | 168 |
 | Decisões do Colegiado | [2024](indices/decisao-colegiado-2024.md) | 198 |
 | Decisões do Colegiado | [2023](indices/decisao-colegiado-2023.md) | 206 |
@@ -168,30 +168,30 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1997](indices/acordao-crsfn-1997.md) | 16 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1996](indices/acordao-crsfn-1996.md) | 22 |
 
-Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromisso, 1714; Decisões do Colegiado, 10502; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1332.
+Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromisso, 1720; Decisões do Colegiado, 10512; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1332.
 
 ## Por tema
 
 | Tema (subíndice) | Julgados |
 |---|---|
-| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 428 |
+| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 433 |
 | [analistas-rating](indices/tema-analistas-rating.md) | 61 |
-| [assembleia-acionistas](indices/tema-assembleia-acionistas.md) | 547 |
+| [assembleia-acionistas](indices/tema-assembleia-acionistas.md) | 548 |
 | [auditoria-independente](indices/tema-auditoria-independente.md) | 489 |
 | [contabil-demonstracoes](indices/tema-contabil-demonstracoes.md) | 397 |
 | [criptoativos](indices/tema-criptoativos.md) | 20 |
 | [crowdfunding](indices/tema-crowdfunding.md) | 26 |
-| [deveres-administradores](indices/tema-deveres-administradores.md) | 629 |
-| [divulgacao-informacoes](indices/tema-divulgacao-informacoes.md) | 1184 |
+| [deveres-administradores](indices/tema-deveres-administradores.md) | 630 |
+| [divulgacao-informacoes](indices/tema-divulgacao-informacoes.md) | 1186 |
 | [exercicio-irregular](indices/tema-exercicio-irregular.md) | 371 |
-| [fundos-investimento](indices/tema-fundos-investimento.md) | 807 |
+| [fundos-investimento](indices/tema-fundos-investimento.md) | 809 |
 | [informacao-privilegiada](indices/tema-informacao-privilegiada.md) | 371 |
-| [infraestrutura-mercado](indices/tema-infraestrutura-mercado.md) | 343 |
-| [institucional](indices/tema-institucional.md) | 448 |
+| [infraestrutura-mercado](indices/tema-infraestrutura-mercado.md) | 344 |
+| [institucional](indices/tema-institucional.md) | 451 |
 | [intermediacao](indices/tema-intermediacao.md) | 926 |
 | [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 555 |
 | [multa-cominatoria-taxa](indices/tema-multa-cominatoria-taxa.md) | 3477 |
-| [normativo](indices/tema-normativo.md) | 1026 |
+| [normativo](indices/tema-normativo.md) | 1027 |
 | [ofertas-publicas](indices/tema-ofertas-publicas.md) | 690 |
 | [opa](indices/tema-opa.md) | 357 |
 | [outros](indices/tema-outros.md) | 629 |
@@ -204,10 +204,10 @@ Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromiss
 
 Número do processo -> julgados (PAS, termo de compromisso e acórdão do CRSFN do mesmo processo). O arquivo é o do ano do número (NUP, antigo ou curto) e traz as formas do julgado e o número normalizado.
 
-[1987](indices/processo-1987.md) [1988](indices/processo-1988.md) [1989](indices/processo-1989.md) [1990](indices/processo-1990.md) [1991](indices/processo-1991.md) [1992](indices/processo-1992.md) [1993](indices/processo-1993.md) [1994](indices/processo-1994.md) [1995](indices/processo-1995.md) [1996](indices/processo-1996.md) [1997](indices/processo-1997.md) [1998](indices/processo-1998.md) [1999](indices/processo-1999.md) [2000](indices/processo-2000.md) [2001](indices/processo-2001.md) [2002](indices/processo-2002.md) [2003](indices/processo-2003.md) [2004](indices/processo-2004.md) [2005](indices/processo-2005.md) [2006](indices/processo-2006.md) [2007](indices/processo-2007.md) [2008](indices/processo-2008.md) [2009](indices/processo-2009.md) [2010](indices/processo-2010.md) [2011](indices/processo-2011.md) [2012](indices/processo-2012.md) [2013](indices/processo-2013.md) [2014](indices/processo-2014.md) [2015](indices/processo-2015.md) [2016](indices/processo-2016.md) [2017](indices/processo-2017.md) [2018](indices/processo-2018.md) [2019](indices/processo-2019.md) [2020](indices/processo-2020.md) [2021](indices/processo-2021.md) [2022](indices/processo-2022.md) [2023](indices/processo-2023.md) [2024](indices/processo-2024.md) [2025](indices/processo-2025.md) [2031](indices/processo-2031.md) [2032](indices/processo-2032.md) [2034](indices/processo-2034.md) [2039](indices/processo-2039.md) [2201](indices/processo-2201.md) [2203](indices/processo-2203.md) [8091](indices/processo-8091.md)
+[1987](indices/processo-1987.md) [1988](indices/processo-1988.md) [1989](indices/processo-1989.md) [1990](indices/processo-1990.md) [1991](indices/processo-1991.md) [1992](indices/processo-1992.md) [1993](indices/processo-1993.md) [1994](indices/processo-1994.md) [1995](indices/processo-1995.md) [1996](indices/processo-1996.md) [1997](indices/processo-1997.md) [1998](indices/processo-1998.md) [1999](indices/processo-1999.md) [2000](indices/processo-2000.md) [2001](indices/processo-2001.md) [2002](indices/processo-2002.md) [2003](indices/processo-2003.md) [2004](indices/processo-2004.md) [2005](indices/processo-2005.md) [2006](indices/processo-2006.md) [2007](indices/processo-2007.md) [2008](indices/processo-2008.md) [2009](indices/processo-2009.md) [2010](indices/processo-2010.md) [2011](indices/processo-2011.md) [2012](indices/processo-2012.md) [2013](indices/processo-2013.md) [2014](indices/processo-2014.md) [2015](indices/processo-2015.md) [2016](indices/processo-2016.md) [2017](indices/processo-2017.md) [2018](indices/processo-2018.md) [2019](indices/processo-2019.md) [2020](indices/processo-2020.md) [2021](indices/processo-2021.md) [2022](indices/processo-2022.md) [2023](indices/processo-2023.md) [2024](indices/processo-2024.md) [2025](indices/processo-2025.md) [2026](indices/processo-2026.md) [2031](indices/processo-2031.md) [2032](indices/processo-2032.md) [2034](indices/processo-2034.md) [2039](indices/processo-2039.md) [2201](indices/processo-2201.md) [2203](indices/processo-2203.md) [8091](indices/processo-8091.md)
 
 Processo sem número reconhecível: [processo-outros](indices/processo-outros.md) (164).
 
 ## Por norma citada
 
-Dispositivo citado -> julgados (índice reverso), uma linha por norma, no subíndice [indices/normas-citadas.md](indices/normas-citadas.md) (2939 normas citadas).
+Dispositivo citado -> julgados (índice reverso), uma linha por norma, no subíndice [indices/normas-citadas.md](indices/normas-citadas.md) (2940 normas citadas).
