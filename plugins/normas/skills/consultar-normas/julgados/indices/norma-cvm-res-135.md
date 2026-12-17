@@ -183,7 +183,7 @@ Anexo II, art. 7º (1025); Anexo II, art. 9º (1031); Citada sem dispositivo ide
 | art. 29 | decisao-colegiado | 19957.012698/2023-30 | 2025-07-08 | deferido | cvm-col-20250708-d3211 | fichas/colegiado/2025-06.md |
 | art. 29 | decisao-colegiado | 19957.008271/2023-37 | 2025-11-25 | — | cvm-col-20251125-d3333 | fichas/colegiado/2025-11.md |
 | art. 29 | decisao-colegiado | 19957.008271/2023-37 | 2025-12-02 | deferido | cvm-col-20251202-d3333 | fichas/colegiado/2025-11.md |
-| art. 29 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 29 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 30
 
@@ -221,14 +221,14 @@ Anexo II, art. 7º (1025); Anexo II, art. 9º (1031); Citada sem dispositivo ide
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 35 | decisao-colegiado | 19957.009328/2023-15 | 2024-08-06 | deferido | cvm-col-20240806-d3112 | fichas/colegiado/2024-08.md |
-| art. 35 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 35 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 36
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 36 | decisao-colegiado | 19957.009328/2023-15 | 2024-08-06 | deferido | cvm-col-20240806-d3112 | fichas/colegiado/2024-08.md |
-| art. 36 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 36 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 37
 
@@ -239,7 +239,7 @@ Anexo II, art. 7º (1025); Anexo II, art. 9º (1031); Citada sem dispositivo ide
 | art. 37 | decisao-colegiado | 19957.012698/2023-30 | 2025-07-08 | deferido | cvm-col-20250708-d3211 | fichas/colegiado/2025-06.md |
 | art. 37 | decisao-colegiado | 19957.008271/2023-37 | 2025-11-25 | — | cvm-col-20251125-d3333 | fichas/colegiado/2025-11.md |
 | art. 37 | decisao-colegiado | 19957.008271/2023-37 | 2025-12-02 | deferido | cvm-col-20251202-d3333 | fichas/colegiado/2025-11.md |
-| art. 37 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 37 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 39
 
@@ -340,7 +340,7 @@ Anexo II, art. 7º (1025); Anexo II, art. 9º (1031); Citada sem dispositivo ide
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 50 | decisao-colegiado | 19957.009328/2023-15 | 2024-08-06 | deferido | cvm-col-20240806-d3112 | fichas/colegiado/2024-08.md |
-| art. 50, inciso I | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 50, inciso I | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 51
 
@@ -456,7 +456,7 @@ Anexo II, art. 7º (1025); Anexo II, art. 9º (1031); Citada sem dispositivo ide
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 67 | decisao-colegiado | 19957.009328/2023-15 | 2024-08-06 | deferido | cvm-col-20240806-d3112 | fichas/colegiado/2024-08.md |
-| art. 67 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-03.md |
+| art. 67 | decisao-colegiado | 19957.002624/2026-38 | 2026-09-01 | deferido | cvm-col-20260901-d3607 | fichas/colegiado/2026-04.md |
 
 ## art. 68
 

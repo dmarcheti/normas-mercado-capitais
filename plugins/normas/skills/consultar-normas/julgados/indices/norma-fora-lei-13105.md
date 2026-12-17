@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 2887 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2888 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 6º (50); art. 8º (57); art. 9º (64); art. 10 (71); art. 11 (78); art. 12 (84); art. 13 (91); art. 14 (99)
 art. 15 (110); art. 17 (133); art. 20 (140); art. 25 (146); art. 41 (152); art. 42 (158); art. 45 (167)
@@ -2174,6 +2174,7 @@ Citada sem dispositivo identificado (2169)
 | pas | 19957.004207/2021-15 | 2026-08-26 | — | cvm-pas-19957-004207-2021-15 | fichas/pas/2026-03.md |
 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | acordao-crsfn | 19957.003685/2023-70 | 2026-06-10 | condenacao | crsfn-19957-003685-2023-70 | fichas/crsfn/2026-02.md |
 | acordao-crsfn | 19957.004416/2016-00 | 2026-02-11 | parcial | crsfn-10372-100118-2023-67 | fichas/crsfn/2026-01.md |
 | pas | 19957.021470/2024-11 | 2025-12-16 | absolvicao | cvm-pas-19957-021470-2024-11 | fichas/pas/2025-11.md |

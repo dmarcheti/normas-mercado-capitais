@@ -9,31 +9,31 @@ Norma: [cvm/resolucoes/0021.md](../../normas/cvm/resolucoes/0021.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 364 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 38 |
 | art. 2º | 62 |
 | art. 3º | 108 |
-| art. 4º | 154 |
-| art. 6º | 184 |
-| art. 7º | 192 |
-| art. 9º | 199 |
-| art. 10 | 206 |
-| art. 11 | 213 |
-| art. 16 | 229 |
-| art. 17 | 235 |
-| art. 18 | 243 |
-| art. 20 | 252 |
-| art. 22 | 260 |
-| art. 23 | 273 |
-| art. 26 | 279 |
-| art. 28 | 286 |
-| art. 33 | 292 |
-| art. 35 | 298 |
-| Anexo A, art. 3º | 327 |
-| Citada sem dispositivo identificado | 334 |
+| art. 4º | 157 |
+| art. 6º | 188 |
+| art. 7º | 196 |
+| art. 9º | 203 |
+| art. 10 | 210 |
+| art. 11 | 218 |
+| art. 16 | 238 |
+| art. 17 | 244 |
+| art. 18 | 253 |
+| art. 20 | 262 |
+| art. 22 | 270 |
+| art. 23 | 283 |
+| art. 26 | 289 |
+| art. 28 | 296 |
+| art. 33 | 302 |
+| art. 35 | 308 |
+| Anexo A, art. 3º | 337 |
+| Citada sem dispositivo identificado | 344 |
 
 ## art. 1º
 
@@ -133,6 +133,8 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 3º, inciso III | decisao-colegiado | 19957.021687/2024-21 | 2025-04-08 | nao-provido | cvm-col-20250408-d3248 | fichas/colegiado/2025-03.md |
 | art. 3º, inciso III | decisao-colegiado | 19957.001695/2025-32 | 2025-05-13 | nao-provido | cvm-col-20250513-d3276 | fichas/colegiado/2025-04.md |
 | art. 3º, inciso IV | decisao-colegiado | 19957.016807/2024-79 | 2025-01-28 | nao-provido | cvm-col-20250128-d3214 | fichas/colegiado/2025-01.md |
+| art. 3º, inciso VII | decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| art. 3º, inciso VII | decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
 | art. 3º, inciso XI | decisao-colegiado | 19957.001695/2025-32 | 2025-05-13 | nao-provido | cvm-col-20250513-d3276 | fichas/colegiado/2025-04.md |
 | art. 3º, § 1º | decisao-colegiado | 19957.021687/2024-21 | 2025-04-08 | nao-provido | cvm-col-20250408-d3248 | fichas/colegiado/2025-03.md |
 | art. 3º, § 1º, inciso I | decisao-colegiado | 19957.000497/2022-17 | 2022-04-12 | nao-provido | cvm-col-20220412-d2557 | fichas/colegiado/2022-06.md |
@@ -149,6 +151,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 3º, § 1º, inciso II | decisao-colegiado | 19957.010354/2021-24 | 2022-02-08 | nao-provido | cvm-col-20220208-d2471 | fichas/colegiado/2022-01.md |
 | art. 3º, § 1º, inciso II | decisao-colegiado | 19957.001991/2022-91 | 2022-06-28 | nao-provido | cvm-col-20220628-d2631 | fichas/colegiado/2022-10.md |
 | art. 3º, § 1º, inciso II | decisao-colegiado | 19957.008709/2024-68 | 2024-10-29 | nao-provido | cvm-col-20241029-d3165 | fichas/colegiado/2024-12.md |
+| art. 3º, § 1º, inciso II | decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | cvm-col-20261103-d3650 | fichas/colegiado/2026-04.md |
 | art. 3º, § 4º | decisao-colegiado | 19957.001695/2025-32 | 2025-05-13 | nao-provido | cvm-col-20250513-d3276 | fichas/colegiado/2025-04.md |
 
 ## art. 4º
@@ -175,6 +178,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 4º, inciso VII | decisao-colegiado | 19957.004920/2021-69 | 2021-10-26 | nao-provido | cvm-col-20211026-d2336 | fichas/colegiado/2021-18.md |
 | art. 4º, inciso VII | decisao-colegiado | 19957.013547/2024-80 | 2025-01-21 | nao-provido | cvm-col-20250121-d3209 | fichas/colegiado/2025-01.md |
 | art. 4º, inciso VII | decisao-colegiado | 19957.016025/2024-30 | 2025-01-28 | nao-provido | cvm-col-20250128-d3210 | fichas/colegiado/2025-01.md |
+| art. 4º, inciso VII | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 | art. 4º, § 2º | decisao-colegiado | 19957.016025/2024-30 | 2025-01-28 | nao-provido | cvm-col-20250128-d3210 | fichas/colegiado/2025-01.md |
 | art. 4º, § 3º, inciso I | decisao-colegiado | 19957.001630/2025-97 | 2025-05-27 | provido | cvm-col-20250527-d3282 | fichas/colegiado/2025-05.md |
 | art. 4º, § 3º, inciso II | decisao-colegiado | 19957.016025/2024-30 | 2025-01-28 | nao-provido | cvm-col-20250128-d3210 | fichas/colegiado/2025-01.md |
@@ -209,6 +213,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 |---|---|---|---|---|---|---|
 | art. 10 | decisao-colegiado | 19957.012763/2025-99 | 2026-03-03 | nao-provido | cvm-col-20260303-d3456 | fichas/colegiado/2026-01.md |
 | art. 10 | decisao-colegiado | 19957.012507/2025-00 | 2026-03-03 | nao-provido | cvm-col-20260303-d3457 | fichas/colegiado/2026-01.md |
+| art. 10 | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 
 ## art. 11
 
@@ -218,6 +223,9 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 11, inciso IV | decisao-colegiado | 19957.001060/2022-92 | 2022-06-28 | nao-provido | cvm-col-20220628-d2622 | fichas/colegiado/2022-10.md |
 | art. 11, inciso IV | decisao-colegiado | 19957.010091/2022-34 | 2022-09-27 | nao-provido | cvm-col-20220927-d2692 | fichas/colegiado/2022-14.md |
 | art. 11, inciso IV | decisao-colegiado | 19957.005781/2025-14 | 2025-09-09 | nao-provido | cvm-col-20250909-d3359 | fichas/colegiado/2025-09.md |
+| art. 11, inciso IV | decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| art. 11, inciso IV | decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
+| art. 11, inciso IV | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 | art. 11, inciso V | decisao-colegiado | 19957.012763/2025-99 | 2026-03-03 | nao-provido | cvm-col-20260303-d3456 | fichas/colegiado/2026-01.md |
 | art. 11, inciso V | decisao-colegiado | 19957.012507/2025-00 | 2026-03-03 | nao-provido | cvm-col-20260303-d3457 | fichas/colegiado/2026-01.md |
 | art. 11, § 1º | decisao-colegiado | 19957.001060/2022-92 | 2022-06-28 | nao-provido | cvm-col-20220628-d2622 | fichas/colegiado/2022-10.md |
@@ -225,6 +233,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 | art. 11, § 1º | decisao-colegiado | 19957.005781/2025-14 | 2025-09-09 | nao-provido | cvm-col-20250909-d3359 | fichas/colegiado/2025-09.md |
 | art. 11, § 1º | decisao-colegiado | 19957.012763/2025-99 | 2026-03-03 | nao-provido | cvm-col-20260303-d3456 | fichas/colegiado/2026-01.md |
 | art. 11, § 1º | decisao-colegiado | 19957.012507/2025-00 | 2026-03-03 | nao-provido | cvm-col-20260303-d3457 | fichas/colegiado/2026-01.md |
+| art. 11, § 1º | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 
 ## art. 16
 
@@ -238,6 +247,7 @@ Este subíndice tem 354 linhas e uma leitura única é cortada em silêncio pert
 |---|---|---|---|---|---|---|
 | art. 17 | decisao-colegiado | 19957.012763/2025-99 | 2026-03-03 | nao-provido | cvm-col-20260303-d3456 | fichas/colegiado/2026-01.md |
 | art. 17 | decisao-colegiado | 19957.012507/2025-00 | 2026-03-03 | nao-provido | cvm-col-20260303-d3457 | fichas/colegiado/2026-01.md |
+| art. 17 | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
 | art. 17 | pas | 19957.011992/2023-24 | 2025-04-08 | condenacao | cvm-pas-19957-011992-2023-24 | fichas/pas/2025-04.md |
 
 ## art. 18

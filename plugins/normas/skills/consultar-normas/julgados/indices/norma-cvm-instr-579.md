@@ -25,6 +25,7 @@ Norma: [cvm/instrucoes/0579.md](../../normas/cvm/instrucoes/0579.md) (texto vige
 | art. 3º | pas | 19957.007626/2019-94 | 2024-12-03 | parcial | cvm-pas-19957-007626-2019-94 | fichas/pas/2024-20.md |
 | art. 3º | pas | 19957.000690/2024-10 | 2025-12-09 | outro | cvm-pas-19957-000690-2024-10 | fichas/pas/2025-10.md |
 | art. 3º | pas | 19957.001627/2022-21 | 2025-03-25 | absolvicao | cvm-pas-19957-001627-2022-21 | fichas/pas/2025-03.md |
+| art. 3º, § 1º | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 
 ## art. 4º
 

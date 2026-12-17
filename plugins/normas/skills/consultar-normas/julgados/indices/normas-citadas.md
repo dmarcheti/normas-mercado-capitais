@@ -43,7 +43,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CMN nº 3.441/2007](norma-cmn-res-3441.md) | 1 |
 | [Resolução CMN nº 3.505/2007](norma-cmn-res-3505.md) | 3 |
 | [Resolução CMN nº 3.998/2011](norma-cmn-res-3998.md) | 1 |
-| [Resolução CMN nº 4.593/2017](norma-cmn-res-4593.md) | 2 |
+| [Resolução CMN nº 4.593/2017](norma-cmn-res-4593.md) | 3 |
 | [Resolução CMN nº 4.947/2021](norma-cmn-res-4947.md) | 1 |
 | [Resolução CMN nº 4.952/2021](norma-cmn-res-4952.md) | 2 |
 | [Resolução CMN nº 5.118/2024](norma-cmn-res-5118.md) | 1 |
@@ -51,7 +51,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Instrução CVM nº 445/2006](norma-cvm-instr-445.md) | 1 |
 | [Instrução CVM nº 489/2011](norma-cvm-instr-489.md) | 39 |
 | [Instrução CVM nº 516/2011](norma-cvm-instr-516.md) | 34 |
-| [Instrução CVM nº 579/2016](norma-cvm-instr-579.md) | 26 |
+| [Instrução CVM nº 579/2016](norma-cvm-instr-579.md) | 27 |
 | [Parecer de Orientação CVM nº 1/1978](norma-cvm-po-1.md) | 48 |
 | [Parecer de Orientação CVM nº 12/1987](norma-cvm-po-12.md) | 9 |
 | [Parecer de Orientação CVM nº 14/1987](norma-cvm-po-14.md) | 1 |
@@ -142,7 +142,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 166/2022](norma-cvm-res-166.md) | 2 |
 | [Resolução CVM nº 17/2021](norma-cvm-res-17.md) | 11 |
 | [Resolução CVM nº 172/2022](norma-cvm-res-172.md) | 5 |
-| [Resolução CVM nº 175/2022](norma-cvm-res-175.md) | 76 |
+| [Resolução CVM nº 175/2022](norma-cvm-res-175.md) | 78 |
 | [Resolução CVM nº 176/2022](norma-cvm-res-176.md) | 1 |
 | [Resolução CVM nº 178/2023](norma-cvm-res-178.md) | 18 |
 | [Resolução CVM nº 182/2023](norma-cvm-res-182.md) | 6 |
@@ -156,7 +156,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 199/2024](norma-cvm-res-199.md) | 1 |
 | [Resolução CVM nº 20/2021](norma-cvm-res-20.md) | 5 |
 | [Resolução CVM nº 205/2024](norma-cvm-res-205.md) | 1 |
-| [Resolução CVM nº 21/2021](norma-cvm-res-21.md) | 104 |
+| [Resolução CVM nº 21/2021](norma-cvm-res-21.md) | 108 |
 | [Resolução CVM nº 210/2024](norma-cvm-res-210.md) | 2 |
 | [Resolução CVM nº 211/2024](norma-cvm-res-211.md) | 1 |
 | [Resolução CVM nº 212/2024](norma-cvm-res-212.md) | 1 |
@@ -167,7 +167,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 22/2021](norma-cvm-res-22.md) | 5 |
 | [Resolução CVM nº 223/2024](norma-cvm-res-223.md) | 1 |
 | [Resolução CVM nº 225/2024](norma-cvm-res-225.md) | 1 |
-| [Resolução CVM nº 23/2021](norma-cvm-res-23.md) | 94 |
+| [Resolução CVM nº 23/2021](norma-cvm-res-23.md) | 95 |
 | [Resolução CVM nº 232/2025](norma-cvm-res-232.md) | 1 |
 | [Resolução CVM nº 234/2025](norma-cvm-res-234.md) | 1 |
 | [Resolução CVM nº 238/2025](norma-cvm-res-238.md) | 15 |
@@ -178,20 +178,20 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 29/2021](norma-cvm-res-29.md) | 24 |
 | [Resolução CVM nº 30/2021](norma-cvm-res-30.md) | 18 |
 | [Resolução CVM nº 31/2021](norma-cvm-res-31.md) | 27 |
-| [Resolução CVM nº 32/2021](norma-cvm-res-32.md) | 16 |
+| [Resolução CVM nº 32/2021](norma-cvm-res-32.md) | 17 |
 | [Resolução CVM nº 33/2021](norma-cvm-res-33.md) | 15 |
 | [Resolução CVM nº 34/2021](norma-cvm-res-34.md) | 5 |
-| [Resolução CVM nº 35/2021](norma-cvm-res-35.md) | 57 |
+| [Resolução CVM nº 35/2021](norma-cvm-res-35.md) | 58 |
 | [Resolução CVM nº 36/2021](norma-cvm-res-36.md) | 2 |
 | [Resolução CVM nº 42/2021](norma-cvm-res-42.md) | 5 |
 | [Resolução CVM nº 43/2021](norma-cvm-res-43.md) | 2 |
-| [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 164 |
-| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 828 |
-| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 206 |
+| [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 165 |
+| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 834 |
+| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 211 |
 | [Resolução CVM nº 47/2021](norma-cvm-res-47.md) | 114 |
 | [Resolução CVM nº 48/2021](norma-cvm-res-48.md) | 26 |
 | [Resolução CVM nº 49/2021](norma-cvm-res-49.md) | 3 |
-| [Resolução CVM nº 50/2021](norma-cvm-res-50.md) | 14 |
+| [Resolução CVM nº 50/2021](norma-cvm-res-50.md) | 16 |
 | [Resolução CVM nº 52/2021](norma-cvm-res-52.md) | 2 |
 | [Resolução CVM nº 53/2021](norma-cvm-res-53.md) | 2 |
 | [Resolução CVM nº 54/2021](norma-cvm-res-54.md) | 9 |
@@ -201,7 +201,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 6/2020](norma-cvm-res-6.md) | 6 |
 | [Resolução CVM nº 60/2021](norma-cvm-res-60.md) | 22 |
 | [Resolução CVM nº 62/2022](norma-cvm-res-62.md) | 121 |
-| [Resolução CVM nº 67/2022](norma-cvm-res-67.md) | 85 |
+| [Resolução CVM nº 67/2022](norma-cvm-res-67.md) | 86 |
 | [Resolução CVM nº 68/2022](norma-cvm-res-68.md) | 1 |
 | [Resolução CVM nº 70/2022](norma-cvm-res-70.md) | 6 |
 | [Resolução CVM nº 72/2022](norma-cvm-res-72.md) | 2 |
@@ -234,7 +234,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 11.101/2005](norma-lei-11101.md) | 146 |
 | [Lei nº 12.431/2011](norma-lei-12431.md) | 44 |
 | [Lei nº 12.810/2013](norma-lei-12810.md) | 17 |
-| [Lei nº 13.506/2017](norma-lei-13506.md) | 826 |
+| [Lei nº 13.506/2017](norma-lei-13506.md) | 829 |
 | [Lei nº 13.986/2020](norma-lei-13986.md) | 3 |
 | [Lei nº 14.286/2021](norma-lei-14286.md) | 1 |
 | [Lei nº 14.430/2022](norma-lei-14430.md) | 19 |
@@ -243,8 +243,8 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 14.754/2023](norma-lei-14754.md) | 1 |
 | [Lei nº 4.595/1964](norma-lei-4595.md) | 70 |
 | [Lei nº 4.728/1965](norma-lei-4728.md) | 45 |
-| [Lei nº 6.385/1976](norma-lei-6385.md) | 5627 |
-| [Lei nº 6.404/1976](norma-lei-6404.md) | 4106 |
+| [Lei nº 6.385/1976](norma-lei-6385.md) | 5633 |
+| [Lei nº 6.404/1976](norma-lei-6404.md) | 4110 |
 | [Lei nº 7.913/1989](norma-lei-7913.md) | 10 |
 | [Lei nº 8.668/1993](norma-lei-8668.md) | 50 |
 | [Lei nº 8.929/1994](norma-lei-8929.md) | 14 |
@@ -261,7 +261,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [circular-bcb-4](norma-fora-circular-bcb-4.md) | 10 |
 | [circular-bcb-6](norma-fora-circular-bcb-6.md) | 14 |
 | [decreto-10139](norma-fora-decreto-10139.md) | 152 |
-| [decreto-10411](norma-fora-decreto-10411.md) | 134 |
+| [decreto-10411](norma-fora-decreto-10411.md) | 135 |
 | [decreto-1935](norma-fora-decreto-1935.md) | 187 |
 | [decreto-20910](norma-fora-decreto-20910.md) | 17 |
 | [decreto-2627](norma-fora-decreto-2627.md) | 10 |
@@ -389,7 +389,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-302](norma-fora-icvm-302.md) | 190 |
 | [icvm-305](norma-fora-icvm-305.md) | 18 |
 | [icvm-306](norma-fora-icvm-306.md) | 1089 |
-| [icvm-308](norma-fora-icvm-308.md) | 818 |
+| [icvm-308](norma-fora-icvm-308.md) | 819 |
 | [icvm-309](norma-fora-icvm-309.md) | 22 |
 | [icvm-31](norma-fora-icvm-31.md) | 121 |
 | [icvm-311](norma-fora-icvm-311.md) | 10 |
@@ -411,8 +411,8 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-351](norma-fora-icvm-351.md) | 14 |
 | [icvm-352](norma-fora-icvm-352.md) | 35 |
 | [icvm-355](norma-fora-icvm-355.md) | 162 |
-| [icvm-356](norma-fora-icvm-356.md) | 374 |
-| [icvm-358](norma-fora-icvm-358.md) | 1194 |
+| [icvm-356](norma-fora-icvm-356.md) | 375 |
+| [icvm-358](norma-fora-icvm-358.md) | 1195 |
 | [icvm-359](norma-fora-icvm-359.md) | 42 |
 | [icvm-361](norma-fora-icvm-361.md) | 511 |
 | [icvm-362](norma-fora-icvm-362.md) | 11 |
@@ -460,9 +460,9 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-465](norma-fora-icvm-465.md) | 12 |
 | [icvm-467](norma-fora-icvm-467.md) | 14 |
 | [icvm-472](norma-fora-icvm-472.md) | 151 |
-| [icvm-476](norma-fora-icvm-476.md) | 236 |
+| [icvm-476](norma-fora-icvm-476.md) | 237 |
 | [icvm-48](norma-fora-icvm-48.md) | 20 |
-| [icvm-480](norma-fora-icvm-480.md) | 1989 |
+| [icvm-480](norma-fora-icvm-480.md) | 1991 |
 | [icvm-481](norma-fora-icvm-481.md) | 513 |
 | [icvm-482](norma-fora-icvm-482.md) | 13 |
 | [icvm-483](norma-fora-icvm-483.md) | 18 |
@@ -486,15 +486,15 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-551](norma-fora-icvm-551.md) | 11 |
 | [icvm-552](norma-fora-icvm-552.md) | 14 |
 | [icvm-554](norma-fora-icvm-554.md) | 23 |
-| [icvm-555](norma-fora-icvm-555.md) | 293 |
+| [icvm-555](norma-fora-icvm-555.md) | 294 |
 | [icvm-558](norma-fora-icvm-558.md) | 239 |
 | [icvm-560](norma-fora-icvm-560.md) | 10 |
 | [icvm-561](norma-fora-icvm-561.md) | 12 |
 | [icvm-565](norma-fora-icvm-565.md) | 20 |
-| [icvm-567](norma-fora-icvm-567.md) | 40 |
+| [icvm-567](norma-fora-icvm-567.md) | 41 |
 | [icvm-568](norma-fora-icvm-568.md) | 15 |
 | [icvm-571](norma-fora-icvm-571.md) | 19 |
-| [icvm-578](norma-fora-icvm-578.md) | 44 |
+| [icvm-578](norma-fora-icvm-578.md) | 45 |
 | [icvm-583](norma-fora-icvm-583.md) | 44 |
 | [icvm-586](norma-fora-icvm-586.md) | 12 |
 | [icvm-588](norma-fora-icvm-588.md) | 37 |
@@ -510,7 +510,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-612](norma-fora-icvm-612.md) | 15 |
 | [icvm-617](norma-fora-icvm-617.md) | 16 |
 | [icvm-69](norma-fora-icvm-69.md) | 13 |
-| [icvm-8](norma-fora-icvm-8.md) | 868 |
+| [icvm-8](norma-fora-icvm-8.md) | 869 |
 | [icvm-82](norma-fora-icvm-82.md) | 81 |
 | [icvm-88](norma-fora-icvm-88.md) | 35 |
 | [icvm-89](norma-fora-icvm-89.md) | 55 |
@@ -539,7 +539,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [lei-12683](norma-fora-lei-12683.md) | 12 |
 | [lei-12846](norma-fora-lei-12846.md) | 13 |
 | [lei-12850](norma-fora-lei-12850.md) | 19 |
-| [lei-13105](norma-fora-lei-13105.md) | 1558 |
+| [lei-13105](norma-fora-lei-13105.md) | 1559 |
 | [lei-13303](norma-fora-lei-13303.md) | 46 |
 | [lei-13655](norma-fora-lei-13655.md) | 15 |
 | [lei-13709](norma-fora-lei-13709.md) | 26 |
@@ -655,10 +655,10 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [res-cvm-922](norma-fora-res-cvm-922.md) | 11 |
 | [Fora do acervo, família carta-circular-bcb: 9 normas com menos de 10 julgados cada](norma-fora-outras-carta-circular-bcb.md) | 13 |
 | [Fora do acervo, família circular-bcb: 103 normas com menos de 10 julgados cada](norma-fora-outras-circular-bcb.md) | 172 |
-| [Fora do acervo, família decreto: 179 normas com menos de 10 julgados cada](norma-fora-outras-decreto.md) | 260 |
+| [Fora do acervo, família decreto: 179 normas com menos de 10 julgados cada](norma-fora-outras-decreto.md) | 261 |
 | [Fora do acervo, família decreto-lei: 77 normas com menos de 10 julgados cada](norma-fora-outras-decreto-lei.md) | 125 |
 | [Fora do acervo, família deliberacao-cvm: 422 normas com menos de 10 julgados cada](norma-fora-outras-deliberacao-cvm.md) | 646 |
-| [Fora do acervo, família icvm: 314 normas com menos de 10 julgados cada](norma-fora-outras-icvm.md) | 660 |
+| [Fora do acervo, família icvm: 314 normas com menos de 10 julgados cada](norma-fora-outras-icvm.md) | 661 |
 | [Fora do acervo, família in: 41 normas com menos de 10 julgados cada](norma-fora-outras-in.md) | 88 |
 | [Fora do acervo, família in-bcb: 1 normas com menos de 10 julgados cada](norma-fora-outras-in-bcb.md) | 1 |
 | [Fora do acervo, família in-rfb: 13 normas com menos de 10 julgados cada](norma-fora-outras-in-rfb.md) | 11 |
@@ -669,6 +669,6 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Fora do acervo, família po-cvm: 13 normas com menos de 10 julgados cada](norma-fora-outras-po-cvm.md) | 11 |
 | [Fora do acervo, família res-bcb: 22 normas com menos de 10 julgados cada](norma-fora-outras-res-bcb.md) | 27 |
 | [Fora do acervo, família res-cmn: 249 normas com menos de 10 julgados cada](norma-fora-outras-res-cmn.md) | 327 |
-| [Fora do acervo, família res-cvm: 220 normas com menos de 10 julgados cada](norma-fora-outras-res-cvm.md) | 319 |
+| [Fora do acervo, família res-cvm: 221 normas com menos de 10 julgados cada](norma-fora-outras-res-cvm.md) | 320 |
 
 Fim do subíndice.

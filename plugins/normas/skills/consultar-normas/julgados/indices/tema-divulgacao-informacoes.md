@@ -7,48 +7,50 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 1233 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1235 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 48 |
-| 2025 | 65 |
-| 2024 | 96 |
-| 2023 | 134 |
-| 2022 | 171 |
-| 2021 | 207 |
-| 2020 | 244 |
-| 2019 | 275 |
-| 2018 | 311 |
-| 2017 | 358 |
-| 2016 | 409 |
-| 2015 | 457 |
-| 2014 | 501 |
-| 2013 | 553 |
-| 2012 | 624 |
-| 2011 | 685 |
-| 2010 | 734 |
-| 2009 | 822 |
-| 2008 | 902 |
-| 2007 | 980 |
-| 2006 | 1033 |
-| 2005 | 1092 |
-| 2004 | 1112 |
-| 2003 | 1130 |
-| 2002 | 1155 |
-| 2001 | 1181 |
-| 2000 | 1187 |
-| 1999 | 1209 |
-| 1998 | 1226 |
-| 1997 | 1228 |
-| 1996 | 1230 |
+| 2025 | 67 |
+| 2024 | 98 |
+| 2023 | 136 |
+| 2022 | 173 |
+| 2021 | 209 |
+| 2020 | 246 |
+| 2019 | 277 |
+| 2018 | 313 |
+| 2017 | 360 |
+| 2016 | 411 |
+| 2015 | 459 |
+| 2014 | 503 |
+| 2013 | 555 |
+| 2012 | 626 |
+| 2011 | 687 |
+| 2010 | 736 |
+| 2009 | 824 |
+| 2008 | 904 |
+| 2007 | 982 |
+| 2006 | 1035 |
+| 2005 | 1094 |
+| 2004 | 1114 |
+| 2003 | 1132 |
+| 2002 | 1157 |
+| 2001 | 1183 |
+| 2000 | 1189 |
+| 1999 | 1211 |
+| 1998 | 1228 |
+| 1997 | 1230 |
+| 1996 | 1232 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| termo-compromisso | 19957.006870/2026-69 | 2026-11-03 | rejeitado | O Colegiado rejeitou proposta de termo de compromisso de acionista de companhia aberta, por não divulgar tempestivamente alterações de… | cvm-col-20261103-d3651 | fichas/tc/2026-02.md |
 | pas | 19957.011231/2025-34 | 2026-10-02 | — | PAS, rito simplificado, contra diretores de companhia aberta por não elaborar as demonstrações financeiras de 2024 e os ITR de 1º e 2º… | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
 | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. ATRASO E NÃO ENTREGA DE INFORMAÇÕES PERIÓDICAS OBRIGATÓRIAS DE FUNDOS DE INVESTIMENTO. A… | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | pas | 19957.001811/2025-13 | 2026-09-08 | condenacao | Apurar a responsabilidade de [pessoa física], na qualidade de ex-Diretora de Relações com Investidores da Ybirá Capital S.A., por infração… | cvm-pas-19957-001811-2025-13 | fichas/pas/2026-04.md |
 | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | Apuração de eventuais irregularidades relacionadas à divulgação de informações por parte do IRB - BRASIL RESSEGUROS S.A. ("IRBR3") e seus… | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
+| termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | O Colegiado aceitou proposta conjunta de termo de compromisso de dois diretores de companhia aberta, por não divulgar adequadamente, no… | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | pas | 19957.011363/2024-85 | 2026-07-14 | parcial | Apurar a responsabilidade de administradores da Fertilizantes Heringer S.A. pela divulgação de informações incompletas ou inconsistentes ao… | cvm-pas-19957-011363-2024-85 | fichas/pas/2026-02.md |
 | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | Apurar a responsabilidade de administradores da Ammo Varejo S.A. por deixarem de elaborar e enviar tempestivamente informações periódicas… | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | O Colegiado aceitou proposta conjunta de dois diretores da Braskem, nos termos ajustados pelo Comitê: R$ 510.000,00 e R$ 255.000,00… | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |

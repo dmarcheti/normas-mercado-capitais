@@ -7,7 +7,13 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|
+| 19957.006870/2026-69 | 2026-11-03 | rejeitado | O Colegiado rejeitou proposta de termo de compromisso de acionista de companhia aberta, por não divulgar tempestivamente alterações de… | cvm-col-20261103-d3651 | fichas/tc/2026-02.md |
+| 19957.015128/2025-63 | 2026-07-21 | aceito | O Colegiado aceitou proposta conjunta de termo de compromisso de dois diretores de companhia aberta, por não divulgar adequadamente, no… | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | 19957.001449/2022-38 | 2026-07-21 | aceito | O Colegiado, acompanhando o Comitê, aceitou proposta conjunta da XP e de um diretor (R$ 1.485.000,00 à CVM, além de comprovar indenização… | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| 19957.003748/2021-26 | 2026-07-21 | aceito | O Colegiado aceitou proposta de termo de compromisso de membro do conselho de administração e presidente do comitê de auditoria de… | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
+| 19957.009408/2025-32 | 2026-06-30 | aceito | O Colegiado aceitou proposta de termo de compromisso do presidente do conselho de administração de companhia aberta, por convocar… | cvm-col-20260630-d3547 | fichas/tc/2026-02.md |
+| 19957.008954/2025-56 | 2026-06-30 | aceito | O Colegiado aceitou, por unanimidade, proposta de termo de compromisso da Pátria Investimentos LTDA. e de seu diretor de administração de… | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
+| 19957.009090/2025-90 | 2026-06-30 | aceito | O Colegiado aceitou proposta conjunta de termo de compromisso da instituição custodiante e de dois diretores estatutários, previamente a… | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | 19957.009587/2025-16 | 2026-06-23 | aceito | O Colegiado aceitou proposta conjunta de dois diretores da Braskem, nos termos ajustados pelo Comitê: R$ 510.000,00 e R$ 255.000,00… | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
 | 19957.011252/2025-50 | 2026-06-23 | rejeitado | O Colegiado, acompanhando o Comitê, rejeitou proposta de termo de compromisso de R$ 150.000,00 apresentada pela diretora financeira de uma… | cvm-col-20260623-d3533 | fichas/tc/2026-02.md |
 | 19957.000946/2023-08 | 2026-06-23 | rejeitado | O Colegiado, por unanimidade, acompanhando o Comitê, rejeitou proposta de termo de compromisso de diretor executivo financeiro da… | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
