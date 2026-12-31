@@ -17867,18 +17867,31 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=339",
    "dou": "2023-08-25",
-   "versao": 5.0,
+   "versao": 6.0,
    "formato": "html",
-   "palavras": 10764,
-   "bytes_html": 197132,
-   "tachado": 32,
+   "palavras": 10858,
+   "bytes_html": 200280,
+   "tachado": 36,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
     "Resolução BCB nº 372/2024 - Alteração a partir de 1º/4/2024 - Nova redação: art. 30, § 7º; art. 35, caput; e art. 36. Inclusão: art. 30, § 7º-A; art. 33, §§ 3º, 4º e 5º.",
     "Resolução BCB nº 456/2025 - Nova redação: art. 30, §§ 9º e 10; art. 33, §§ 3º, 4º e 5º; art. 34, § 3º. Inclusão: art. 30, § 10, incisos I e II; art. 33, §§ 6º, 7º e 8º.",
     "Resolução BCB nº 459/2025 - Nova redação: art. 35, § 1º, incisos I e II, \"a\" e \"b\"; e art. 39, incisos I, II, III e IV. Inclusão: art. 35, § 1º, inciso II, \"c\", \"d\" e \"e\". Revogação: art. 35, § 1º, incisos III, IV e V.",
-    "Resolução BCB nº 540/2025 - Alteração, a partir de 5/1/2026 - Nova redação: art. 2º, inciso VI; e art. 6º, incisos V e VI. Inclusão: art. 2º, inciso III-A; art. 6º, inciso VII e § 3º ; Capítulo III, Seção III; e art. 12-A."
+    "Resolução BCB nº 540/2025 - Alteração, a partir de 5/1/2026 - Nova redação: art. 2º, inciso VI; e art. 6º, incisos V e VI. Inclusão: art. 2º, inciso III-A; art. 6º, inciso VII e § 3º ; Capítulo III, Seção III; e art. 12-A.",
+    "Resolução BCB nº 622/2026 - Alteração a partir da data de publicação.",
+    "Resolução BCB nº 622/2026 - Alteração a partir de 5/7/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 25/8/2023, Seção 1, p. 162-165.",
+   "referencias": [
+    "Lei nº 4.595/1964, art 9º.",
+    "Lei nº 12.810/2013, art. 28, inciso II.",
+    "Lei nº 13.775/2018.",
+    "Decreto nº 9.769/2019.",
+    "Resolução CMN nº 4.815/2020.",
+    "Cita Lei nº 5.474/1968, art. 2º, § 3º.",
+    "Cita Resolução CMN nº 4.734/2019, art. 2º, inciso I.",
+    "Revoga, a partir de 1º/9/2023, Circular BCB nº 4.016/2020."
    ]
   },
   {
@@ -18077,11 +18090,11 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=352",
    "dou": "2023-11-27",
-   "versao": 6.0,
+   "versao": 7.0,
    "formato": "html",
-   "palavras": 24914,
-   "bytes_html": 362699,
-   "tachado": 19,
+   "palavras": 25119,
+   "bytes_html": 432098,
+   "tachado": 22,
    "tabelas": 2,
    "documentos": "",
    "atualizacoes": [
@@ -18089,7 +18102,22 @@
     "Resolução BCB nº 483/2025 - Alteração, a partir de 1º/7/2025 - Nova redação: art. 1º, § 4º, inciso IV, “b”.",
     "Resolução BCB nº 504/2025 - Alteração, a partir de 1º/10/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II.",
     "Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I; denominação Título II; e art. 50, incisos II, \"c\", e III. Inclusão: art. 50, inciso IV.",
-    "Resolução BCB nº 571/2026 - Nova redação: art. 81, inciso I, \"a\" e \"b\". Inclusão: art. 81, inciso I, \"c\"."
+    "Resolução BCB nº 571/2026 - Nova redação: art. 81, inciso I, \"a\" e \"b\". Inclusão: art. 81, inciso I, \"c\".",
+    "Resolução BCB nº 618/2026 - Alteração a partir da data de publicação.",
+    "Resolução BCB nº 618/2026 - Alteração a partir de 1º/1/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 27/11/2023, Seção 1, p. 191-201.",
+   "referencias": [
+    "Lei nº 4.595/1964, art. 9º.",
+    "Lei nº 4.728/1965, art. 9º-A.",
+    "Lei nº 11.795/2008, arts. 6º e 7º, inciso III.",
+    "Lei nº 11.941/2009, art. 61.",
+    "Lei nº 12.865/2013, arts. 9º, inciso II, e 15.",
+    "Cita Lei nº 6.099/1974.",
+    "Cita Resoluções CMN ns. 4.817/2020, 4.818/2020 e 4.966/2021.",
+    "Cita Resolução BCB nº 2/2020.",
+    "Revoga, a partir de 1º/1/2024, Resoluções BCB ns. 219/2022 e 309/2023.",
+    "Revoga, a partir de 1º/1/2025, Circulares BCB ns. 2.535/1995, 2.951/1999, 3.001/2000, 3.233/2004, 3.252/2004, 3.693/2013, 3.722/2014, 3.738/2014 e 3.833/2017."
    ]
   },
   {
@@ -20816,7 +20844,18 @@
    "tachado": 0,
    "tabelas": 0,
    "documentos": "",
-   "atualizacoes": []
+   "atualizacoes": [
+    "Resolução BCB nº 637/2026 - Alteração a partir de 15/2/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 11/11/2025, Seção 1, p. 99-101.",
+   "referencias": [
+    "Lei nº 4.728/1965, art. 9º-A.",
+    "Lei nº 14.478/2022, arts. 2º, 4º, 5º, parágrafo único, 7º, 8º e 9º.",
+    "Decreto nº 11.563/2023, arts. 1º e 2º.",
+    "Resolução CMN nº 5.105/2023.",
+    "Cita Lei nº 6.404/1976.",
+    "Cita Lei nº 10.406/2002, art. 1.053, parágrafo único."
+   ]
   },
   {
    "tipo": "resolucao-bcb",

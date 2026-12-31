@@ -9,7 +9,7 @@ Norma: [cvm/resolucoes/0045.md](../../normas/cvm/resolucoes/0045.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 3493 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 3494 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (28); art. 2º (34); art. 3º (45); art. 4º (62); art. 5º (197); art. 6º (310); art. 7º (376)
 art. 8º (438); art. 10 (445); art. 11 (452); art. 12 (463); art. 13 (469); art. 14 (509); art. 15 (519)
@@ -3418,6 +3418,7 @@ Anexo B, art. 1º (3379); Anexo C, art. 1º (3404); Citada sem dispositivo ident
 | decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | cvm-col-20260911-d3611 | fichas/colegiado/2026-03.md |
 | acordao-crsfn | 19957.013886/2022-02 | 2026-08-11 | parcial | crsfn-19957-013886-2022-02 | fichas/crsfn/2026-03.md |
 | acordao-crsfn | 19957.002026/2019-30 | 2026-08-11 | condenacao | crsfn-10372-000035-2024-50 | fichas/crsfn/2026-03.md |
+| decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.012499/2026-74 | 2026-07-28 | deferido | cvm-col-20260728-d3586 | fichas/colegiado/2026-03.md |
 | acordao-crsfn | 19957.013476/2024-15 | 2026-04-08 | outro | crsfn-19957-013476-2024-15-2 | fichas/crsfn/2026-02.md |
 | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |

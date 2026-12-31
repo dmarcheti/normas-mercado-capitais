@@ -71,7 +71,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Termos de compromisso | [2000](indices/termo-compromisso-2000.md) | 1 |
 | Termos de compromisso | [1999](indices/termo-compromisso-1999.md) | 1 |
 | Termos de compromisso | [1998](indices/termo-compromisso-1998.md) | 3 |
-| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 48 |
+| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 51 |
 | Decisões do Colegiado | [2025](indices/decisao-colegiado-2025.md) | 168 |
 | Decisões do Colegiado | [2024](indices/decisao-colegiado-2024.md) | 198 |
 | Decisões do Colegiado | [2023](indices/decisao-colegiado-2023.md) | 206 |
@@ -168,13 +168,13 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1997](indices/acordao-crsfn-1997.md) | 16 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1996](indices/acordao-crsfn-1996.md) | 22 |
 
-Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromisso, 1714; Decisões do Colegiado, 10502; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1332.
+Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromisso, 1714; Decisões do Colegiado, 10505; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1332.
 
 ## Por tema
 
 | Tema (subíndice) | Julgados |
 |---|---|
-| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 428 |
+| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 429 |
 | [analistas-rating](indices/tema-analistas-rating.md) | 61 |
 | [assembleia-acionistas](indices/tema-assembleia-acionistas.md) | 547 |
 | [auditoria-independente](indices/tema-auditoria-independente.md) | 489 |
@@ -183,11 +183,11 @@ Total: Processos Administrativos Sancionadores (PAS), 1419; Termos de compromiss
 | [crowdfunding](indices/tema-crowdfunding.md) | 26 |
 | [deveres-administradores](indices/tema-deveres-administradores.md) | 629 |
 | [divulgacao-informacoes](indices/tema-divulgacao-informacoes.md) | 1184 |
-| [exercicio-irregular](indices/tema-exercicio-irregular.md) | 371 |
+| [exercicio-irregular](indices/tema-exercicio-irregular.md) | 372 |
 | [fundos-investimento](indices/tema-fundos-investimento.md) | 807 |
 | [informacao-privilegiada](indices/tema-informacao-privilegiada.md) | 371 |
 | [infraestrutura-mercado](indices/tema-infraestrutura-mercado.md) | 343 |
-| [institucional](indices/tema-institucional.md) | 448 |
+| [institucional](indices/tema-institucional.md) | 449 |
 | [intermediacao](indices/tema-intermediacao.md) | 926 |
 | [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 555 |
 | [multa-cominatoria-taxa](indices/tema-multa-cominatoria-taxa.md) | 3477 |

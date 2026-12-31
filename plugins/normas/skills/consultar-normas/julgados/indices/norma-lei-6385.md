@@ -9,22 +9,22 @@ Norma: [leis/lei-06385.md](../../normas/leis/lei-06385.md) (texto vigente hoje; 
 
 ## Sumário
 
-Este subíndice tem 15345 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 15347 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (29); art. 2º (87); art. 3º (486); art. 4º (495); art. 5º (1093); art. 6º (1105); art. 8º (1117)
-art. 9º (1304); art. 9º-A (2490); art. 10 (2496); art. 11 (2512); art. 12 (12311); art. 13 (12441)
-art. 15 (12485); art. 16 (12713); art. 17 (13042); art. 18 (13064); art. 19 (13113); art. 20 (13686)
-art. 21 (13713); art. 21-A (13888); art. 22 (13894); art. 23 (13961); art. 24 (14236); art. 25 (14250)
-art. 26 (14256); art. 27 (14293); art. 27-A (14309); art. 27-C (14316); art. 27-D (14401); art. 27-E (14477)
-art. 28 (14627); art. 31 (14646); art. 32 (14669); art. 33 (14681); art. 34 (14707); art. 40 (14713)
-art. 43 (14719); art. 44 (14725); art. 58 (14731); art. 60 (14737); art. 68 (14743); art. 90 (14749)
-art. 99 (14757); art. 113 (14763); art. 115 (14770); art. 116 (14776); art. 132 (14782); art. 133 (14788)
-art. 140 (14795); art. 142 (14801); art. 151 (14807); art. 152 (14813); art. 153 (14819); art. 155 (14825)
-art. 157 (14833); art. 161 (14840); art. 163 (14846); art. 170 (14852); art. 171 (14858); art. 173 (14864)
-art. 174 (14871); art. 176 (14880); art. 177 (14888); art. 179 (14894); art. 191 (14900); art. 192 (14910)
-art. 193 (14918); art. 214 (14924); art. 231 (14930); art. 232 (14941); art. 233 (14949); art. 235 (14956)
-art. 237 (14964); art. 265 (14970); art. 266 (14976); art. 275 (14982); art. 281 (14988)
-Citada sem dispositivo identificado (14994)
+art. 9º (1304); art. 9º-A (2492); art. 10 (2498); art. 11 (2514); art. 12 (12313); art. 13 (12443)
+art. 15 (12487); art. 16 (12715); art. 17 (13044); art. 18 (13066); art. 19 (13115); art. 20 (13688)
+art. 21 (13715); art. 21-A (13890); art. 22 (13896); art. 23 (13963); art. 24 (14238); art. 25 (14252)
+art. 26 (14258); art. 27 (14295); art. 27-A (14311); art. 27-C (14318); art. 27-D (14403); art. 27-E (14479)
+art. 28 (14629); art. 31 (14648); art. 32 (14671); art. 33 (14683); art. 34 (14709); art. 40 (14715)
+art. 43 (14721); art. 44 (14727); art. 58 (14733); art. 60 (14739); art. 68 (14745); art. 90 (14751)
+art. 99 (14759); art. 113 (14765); art. 115 (14772); art. 116 (14778); art. 132 (14784); art. 133 (14790)
+art. 140 (14797); art. 142 (14803); art. 151 (14809); art. 152 (14815); art. 153 (14821); art. 155 (14827)
+art. 157 (14835); art. 161 (14842); art. 163 (14848); art. 170 (14854); art. 171 (14860); art. 173 (14866)
+art. 174 (14873); art. 176 (14882); art. 177 (14890); art. 179 (14896); art. 191 (14902); art. 192 (14912)
+art. 193 (14920); art. 214 (14926); art. 231 (14932); art. 232 (14943); art. 233 (14951); art. 235 (14958)
+art. 237 (14966); art. 265 (14972); art. 266 (14978); art. 275 (14984); art. 281 (14990)
+Citada sem dispositivo identificado (14996)
 
 ## art. 1º
 
@@ -2285,6 +2285,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 1º, inciso III | decisao-colegiado | 19957.009101/2017-21 | 2017-09-19 | parcial | cvm-col-20170919-d0799 | fichas/colegiado/2017-16.md |
 | art. 9º, § 1º, inciso III | termo-compromisso | 19957.000123/2018-15 | 2018-12-18 | aceito | cvm-col-20181218-d1250 | fichas/tc/2018-07.md |
 | art. 9º, § 1º, inciso III | decisao-colegiado | 19957.009481/2023-42 | 2024-07-02 | conhecimento | cvm-col-20240702-d3087 | fichas/colegiado/2024-07.md |
+| art. 9º, § 1º, inciso III | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-03.md |
 | art. 9º, § 1º, inciso III | decisao-antiga | — | 1995-01-04 | — | cvm-dec-1995-0001 | fichas/decisoes-antigas/1995-04.md |
 | art. 9º, § 1º, inciso III | pas | RJ2008/10874 | 2009-04-28 | condenacao | cvm-pas-rj2008-10874 | fichas/pas/2009-03.md |
 | art. 9º, § 1º, inciso III | pas | 19957.002172/2018-84 | 2022-02-22 | absolvicao | cvm-pas-19957-002172-2018-84 | fichas/pas/2022-01.md |
@@ -2324,6 +2325,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.009481/2023-42 | 2024-07-02 | conhecimento | cvm-col-20240702-d3087 | fichas/colegiado/2024-07.md |
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 896/2025; 19957.011142/2024-15 | 2025-03-25 | provido | cvm-col-20250325-d3231 | fichas/colegiado/2025-02.md |
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.015252/2025-29 | 2026-04-01 | parcial | cvm-col-20260401-d3475 | fichas/colegiado/2026-02.md |
+| art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-03.md |
 | art. 9º, § 1º, inciso IV | decisao-antiga | — | 1989-01-04 | — | cvm-dec-1989-0001 | fichas/decisoes-antigas/1989-04.md |
 | art. 9º, § 1º, inciso IV | decisao-antiga | — | 1991-01-04 | — | cvm-dec-1991-0001 | fichas/decisoes-antigas/1991-08.md |
 | art. 9º, § 1º, inciso IV | pas | RJ2005/1443 | 2006-05-10 | parcial | cvm-pas-rj2005-1443 | fichas/pas/2006-09.md |

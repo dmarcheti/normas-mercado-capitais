@@ -9,7 +9,7 @@ Norma: [cvm/resolucoes/0046.md](../../normas/cvm/resolucoes/0046.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 463 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -410,6 +410,7 @@ Este subíndice tem 462 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.016734/2025-04 | 2026-08-04 | indeferido | cvm-col-20260804-d3485 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.006744/2025-23 | 2025-09-23 | nao-provido | cvm-col-20250923-d3371 | fichas/colegiado/2025-10.md |
 | decisao-colegiado | 19957.003081/2025-95 | 2025-06-03 | nao-provido | cvm-col-20250603-d3288 | fichas/colegiado/2025-05.md |
 | decisao-colegiado | 19957.001630/2025-97 | 2025-05-27 | provido | cvm-col-20250527-d3282 | fichas/colegiado/2025-05.md |

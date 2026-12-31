@@ -7,44 +7,45 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 417 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 418 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 45 |
-| 2025 | 52 |
-| 2024 | 71 |
-| 2023 | 92 |
-| 2022 | 108 |
-| 2021 | 115 |
-| 2020 | 118 |
-| 2019 | 135 |
-| 2018 | 152 |
-| 2017 | 169 |
-| 2016 | 183 |
-| 2015 | 201 |
-| 2014 | 218 |
-| 2013 | 233 |
-| 2012 | 248 |
-| 2011 | 262 |
-| 2010 | 276 |
-| 2009 | 287 |
-| 2008 | 309 |
-| 2007 | 322 |
-| 2006 | 340 |
-| 2005 | 356 |
-| 2004 | 367 |
-| 2003 | 372 |
-| 2002 | 382 |
-| 2001 | 395 |
-| 2000 | 407 |
-| 1998 | 414 |
+| 2025 | 53 |
+| 2024 | 72 |
+| 2023 | 93 |
+| 2022 | 109 |
+| 2021 | 116 |
+| 2020 | 119 |
+| 2019 | 136 |
+| 2018 | 153 |
+| 2017 | 170 |
+| 2016 | 184 |
+| 2015 | 202 |
+| 2014 | 219 |
+| 2013 | 234 |
+| 2012 | 249 |
+| 2011 | 263 |
+| 2010 | 277 |
+| 2009 | 288 |
+| 2008 | 310 |
+| 2007 | 323 |
+| 2006 | 341 |
+| 2005 | 357 |
+| 2004 | 368 |
+| 2003 | 373 |
+| 2002 | 383 |
+| 2001 | 396 |
+| 2000 | 408 |
+| 1998 | 415 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
 | pas | 19957.004453/2025-09 | 2026-10-21 | — | PAS de rito simplificado por administração profissional de carteira sem autorização (art. 23 da Lei 6.385/1976; art. 2º da Resolução CVM… | cvm-pas-19957-004453-2025-09 | fichas/pas/2026-05.md |
 | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE ADMINISTRAÇÃO DE CARTEIRA DE VALORES MOBILIÁRIOS… | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | pas | 19957.002610/2025-33 | 2026-08-25 | condenacao | Apurar o suposto exercício irregular da atividade de administração de carteira de valores mobiliários, em infração ao art. 2º da Resolução… | cvm-pas-19957-002610-2025-33 | fichas/pas/2026-03.md |
+| decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | O Colegiado decidiu pelo arquivamento de proposta de stop order contra a T.C.A. Ltda. e seu administrador, por suposta oferta irregular de… | cvm-col-20260804-d3431 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.015252/2025-29 | 2026-04-01 | parcial | O Colegiado, por maioria, deu provimento parcial a recurso e manteve o Ato Declaratório 24.680/2026 da SMI contra a Onil Exchange, por… | cvm-col-20260401-d3475 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.015252/2025-29 | 2026-03-24 | — | Recurso da Onil Exchange Internacional S.A. contra decisão da SMI sobre atuação irregular no mercado de valores mobiliários. O Colegiado… | cvm-col-20260324-d3475 | fichas/colegiado/2026-02.md |
 | termo-compromisso | 19957.006709/2021-81 | 2026-03-24 | rejeitado | O Colegiado rejeitou, por unanimidade, nova proposta de termo de compromisso da IQ Option LLC (oferta e intermediação irregulares a… | cvm-col-20260324-d2718 | fichas/tc/2026-01.md |

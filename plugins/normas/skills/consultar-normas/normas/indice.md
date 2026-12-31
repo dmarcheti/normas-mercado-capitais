@@ -33,3 +33,11 @@ O detalhe de cada tipo (ementa, situação, data-base e arquivo) está no subín
 
 - [indices/citacoes.md](indices/citacoes.md): por norma e dispositivo, os pareceres, ofícios-circulares e documentos de autorregulação do acervo que o citam (70 norma(s) citada(s); extração por script).
 - Os índices dos julgados da CVM e do CRSFN estão em [../julgados/indice.md](../julgados/indice.md) e o texto deles, em `julgados/` na raiz do repositório. Julgado não é norma: diz o que se decidiu num caso, com a redação da época.
+
+## Atos publicados ainda não aplicados
+
+O texto destas normas ainda não traz a alteração do ato: aguarda o texto consolidado do órgão. Confira o ato antes de citar o dispositivo alterado.
+
+| Norma | Ato | DOU | Detectado em |
+|---|---|---|---|
+| cvm-res-19 | [Resolução CVM 254](https://conteudo.cvm.gov.br/legislacao/resolucoes/resol254.html) | 2026-12-24 | 2026-12-31 |

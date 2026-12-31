@@ -154,9 +154,9 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 193/2023](norma-cvm-res-193.md) | 7 |
 | [Resolução CVM nº 197/2023](norma-cvm-res-197.md) | 1 |
 | [Resolução CVM nº 199/2024](norma-cvm-res-199.md) | 1 |
-| [Resolução CVM nº 20/2021](norma-cvm-res-20.md) | 5 |
+| [Resolução CVM nº 20/2021](norma-cvm-res-20.md) | 6 |
 | [Resolução CVM nº 205/2024](norma-cvm-res-205.md) | 1 |
-| [Resolução CVM nº 21/2021](norma-cvm-res-21.md) | 104 |
+| [Resolução CVM nº 21/2021](norma-cvm-res-21.md) | 105 |
 | [Resolução CVM nº 210/2024](norma-cvm-res-210.md) | 2 |
 | [Resolução CVM nº 211/2024](norma-cvm-res-211.md) | 1 |
 | [Resolução CVM nº 212/2024](norma-cvm-res-212.md) | 1 |
@@ -186,8 +186,8 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 42/2021](norma-cvm-res-42.md) | 5 |
 | [Resolução CVM nº 43/2021](norma-cvm-res-43.md) | 2 |
 | [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 164 |
-| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 828 |
-| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 206 |
+| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 829 |
+| [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 207 |
 | [Resolução CVM nº 47/2021](norma-cvm-res-47.md) | 114 |
 | [Resolução CVM nº 48/2021](norma-cvm-res-48.md) | 26 |
 | [Resolução CVM nº 49/2021](norma-cvm-res-49.md) | 3 |
@@ -243,7 +243,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 14.754/2023](norma-lei-14754.md) | 1 |
 | [Lei nº 4.595/1964](norma-lei-4595.md) | 70 |
 | [Lei nº 4.728/1965](norma-lei-4728.md) | 45 |
-| [Lei nº 6.385/1976](norma-lei-6385.md) | 5627 |
+| [Lei nº 6.385/1976](norma-lei-6385.md) | 5628 |
 | [Lei nº 6.404/1976](norma-lei-6404.md) | 4106 |
 | [Lei nº 7.913/1989](norma-lei-7913.md) | 10 |
 | [Lei nº 8.668/1993](norma-lei-8668.md) | 50 |
