@@ -62,7 +62,7 @@ _TITULOS = {  # tipo -> (título da página, rótulo nas mensagens)
     "decreto": (re.compile(r"^DECRETO\s+N", re.I), "DECRETO Nº"),
     "lei-complementar": (re.compile(r"^LEI\s+COMPLEMENTAR\s+N", re.I), "LEI COMPLEMENTAR Nº"),
 }
-_PREAMBULO = re.compile(r"^(?:O|A)\s+PRESIDENT[EA]\b")
+_PREAMBULO = re.compile(r"^(?:O|A)\s+(?:VICE\s*[-–]\s*)?PRESIDENT[EA]\b")
 # Lei de conversão de MP promulgada pelo Presidente do Congresso (antes da EC 32/2001).
 _PREAMBULO_MP = re.compile(r"^Fa[çc]o\s+saber\s+que\s+[oa]\s+PRESIDENT[EA]\s+DA\s+REP[ÚU]BLICA\s+adotou\b", re.I)
 _CONVERSAO = re.compile(
@@ -237,12 +237,19 @@ def _partes(linhas):
     return antes, partes
 
 
+def _data_base(item):
+    """Data da leitura da página: a do item (releitura pelo robô) ou a da carga inicial."""
+    return item.get("data_base") or DATA_BASE
+
+
 def _incerteza(item, html_txt, url, tem_dou, recorte, rotulos=0):
     notas = len(_NOTA.findall(html_txt))
     frases = [
         "Texto da página do Planalto, data-base %s, sem histórico de redações: as notas do Planalto "
-        "(\"Redação dada pela...\") ficam no texto e o texto tachado (revogado ou substituído) sai." % DATA_BASE
+        "(\"Redação dada pela...\") ficam no texto e o texto tachado (revogado ou substituído) sai." % _data_base(item)
     ]
+    if item.get("nota"):  # alteração que a página do Planalto ainda não traz no texto
+        frases.insert(0, item["nota"])
     pref = item["planalto"][0]
     if url != PLANALTO + pref:
         frases.append(
@@ -278,7 +285,7 @@ def _frontmatter(item, html_bytes, html_txt, ementa, url, tem_dou, publicacao, r
         "aguarda_consolidado_oficial": "false", "historico_parcial": "true",
         "fonte_original": PLANALTO + original, "fonte_consolidada": url,
         "sha256_fonte": hashlib.sha256(html_bytes).hexdigest(),
-        "baixado_em": DATA_BASE, "verificado_em": DATA_BASE,
+        "baixado_em": _data_base(item), "verificado_em": _data_base(item),
         "incerteza": _incerteza(item, html_txt, url, tem_dou, recorte,
                                  len(_ROTULO_VIGENCIA.findall(decodificar_html(html_bytes)))),
     }

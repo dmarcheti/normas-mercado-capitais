@@ -734,7 +734,7 @@ def aplicar_g(amb, it, r, guarda):
     if not ano_base:
         return para_diogo(r, "lei sem baixado_em no frontmatter: sem data-base para a regra das notas do Planalto")
     diffs, sem_nota = [], []
-    for rel_lei, conteudo in sorted(mleis.montar_lei(dict(item, url=it["url"]), resp.dados).items()):
+    for rel_lei, conteudo in sorted(mleis.montar_lei(dict(item, url=it["url"], data_base=amb.hoje), resp.dados).items()):
         rel = os.path.join(pasta, *rel_lei.split("/"))
         guarda.declarar(rel)
         antigo = ler_texto(amb.p(rel))
@@ -744,7 +744,7 @@ def aplicar_g(amb, it, r, guarda):
                                            "b/" + rel, n=0, lineterm=""))
         diffs.append(d)
         sem_nota += linhas_sem_nota(antigo, novo, ano_base)
-    r["esperados"].append(os.path.join(pasta, nome))
+    r["esperados"].append(esperado_norma(principal))
     r["diff"] = "\n".join("\n".join(diffs).splitlines()[:60])
     rc, out, _ = amb.script("teste_lei.py", it["id"], "--html", html_arq)
     r["conferencia"] = "ok" if rc == 0 else "falha"
