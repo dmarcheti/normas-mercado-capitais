@@ -588,6 +588,15 @@ class TestCRSFN(Cenarios, unittest.TestCase):
     def todos(self):
         return [url_crsfn(a, n) for a in (2025, 2026) for n in (11111, 22222, 33333)]
 
+    def test_pagina_do_ano_sem_sessao_so_e_falha_depois_de_marco(self):
+        # em janeiro a página do ano novo existe, mas ainda não há sessão de julgamento
+        vazia = lambda u: u == dt.CRSFN_ANO % 2026  # noqa: E731
+        for hoje, falha in (("2026-01-02", False), ("2026-07-01", True)):
+            c = self.c(self.todos()[:3])
+            c.hoje, c.rede = hoje, Rede([(vazia, ok("<html>x</html>"))] + self.rotas())
+            s, _ = self.rodar(c)
+            self.assertEqual(s["fontes"]["crsfn"]["status"] == "falha", falha, s["fontes"]["crsfn"])
+
     def nada(self):
         return self.c(self.todos())
 

@@ -1176,6 +1176,9 @@ def crsfn(ctx, col, maximo_paginas=200):
     for a in anos:
         r = col.exigir(ctx.rede.get(CRSFN_ANO % a, ua=jc.USER_AGENT), "página do CRSFN de %d" % a)
         sessoes = re.findall(r'<div class="tab-content" data-id="([^"]*)" data-url="([^"]*)"', r.texto())
+        if not sessoes and a == ano and int(ctx.hoje[5:7]) <= 3:
+            col.aviso("página do CRSFN de %d ainda sem sessões" % a)  # o ano só começa com a 1ª sessão
+            continue
         if not sessoes:
             raise Falha("página do CRSFN de %d sem sessões (leiaute mudou?)" % a)
         for rotulo, url_sessao in sessoes:
