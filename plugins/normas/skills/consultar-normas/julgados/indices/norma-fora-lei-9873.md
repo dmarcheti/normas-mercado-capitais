@@ -9,28 +9,28 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 1462 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1463 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 35 |
 | art. 1º-A | 705 |
 | art. 2º | 712 |
-| art. 3º | 1208 |
-| art. 4º | 1216 |
-| art. 5º | 1264 |
-| art. 7º | 1275 |
-| art. 9º | 1281 |
-| art. 10 | 1288 |
-| art. 20 | 1299 |
-| art. 28 | 1305 |
-| art. 29 | 1311 |
-| art. 35 | 1317 |
-| art. 49 | 1323 |
-| art. 109 | 1329 |
-| art. 110 | 1335 |
-| art. 177 | 1341 |
-| Citada sem dispositivo identificado | 1347 |
+| art. 3º | 1209 |
+| art. 4º | 1217 |
+| art. 5º | 1265 |
+| art. 7º | 1276 |
+| art. 9º | 1282 |
+| art. 10 | 1289 |
+| art. 20 | 1300 |
+| art. 28 | 1306 |
+| art. 29 | 1312 |
+| art. 35 | 1318 |
+| art. 49 | 1324 |
+| art. 109 | 1330 |
+| art. 110 | 1336 |
+| art. 177 | 1342 |
+| Citada sem dispositivo identificado | 1348 |
 
 ## art. 1º
 
@@ -1074,6 +1074,7 @@ Este subíndice tem 1462 linhas e uma leitura única é cortada em silêncio per
 | art. 2º, inciso II | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.009288/2019-25 | 2026-03-17 | parcial | crsfn-10372-000113-2024-16 | fichas/crsfn/2026-01.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
+| art. 2º, inciso II | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 2º, inciso II | decisao-colegiado | SP2016/0053; 19957.011041/2019-79 | 2020-04-14 | parcial | cvm-col-20200414-d0733 | fichas/colegiado/2020-06.md |
 | art. 2º, inciso II | decisao-colegiado | 19957.011041/2019-79 | 2021-11-09 | conhecimento | cvm-col-20211109-d0733 | fichas/colegiado/2021-19.md |

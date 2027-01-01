@@ -70,7 +70,7 @@ Este subíndice tem 378 linhas e uma leitura única é cortada em silêncio pert
 | art. 2º | acordao-crsfn | 19957.000883/2024-62 | 2025-07-15 | condenacao | crsfn-19957-000883-2024-62 | fichas/crsfn/2025-04.md |
 | art. 2º | acordao-crsfn | 19957.001127/2024-51 | 2025-07-15 | condenacao | crsfn-19957-001127-2024-51 | fichas/crsfn/2025-04.md |
 | art. 2º | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
-| art. 2º | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 2º | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 2º | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | art. 2º | termo-compromisso | 19957.002344/2021-15 | 2021-12-14 | rejeitado | cvm-col-20211214-d2419 | fichas/tc/2021-08.md |
 | art. 2º | termo-compromisso | 19957.008119/2023-54 | 2024-03-12 | rejeitado | cvm-col-20240312-d3031 | fichas/tc/2024-01.md |
@@ -320,7 +320,7 @@ Este subíndice tem 378 linhas e uma leitura única é cortada em silêncio pert
 | art. 35 | acordao-crsfn | 19957.000883/2024-62 | 2025-07-15 | condenacao | crsfn-19957-000883-2024-62 | fichas/crsfn/2025-04.md |
 | art. 35 | acordao-crsfn | 19957.001127/2024-51 | 2025-07-15 | condenacao | crsfn-19957-001127-2024-51 | fichas/crsfn/2025-04.md |
 | art. 35 | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
-| art. 35 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 35 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 35 | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | art. 35 | termo-compromisso | 19957.011239/2025-09 | 2026-05-19 | rejeitado | cvm-col-20260519-d3531 | fichas/tc/2026-01.md |
 | art. 35 | pas | 19957.002344/2021-15 | 2022-10-25 | condenacao | cvm-pas-19957-002344-2021-15 | fichas/pas/2022-10.md |

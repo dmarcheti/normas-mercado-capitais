@@ -1,9 +1,9 @@
 {
   "plugins": {
     "normas": {
-      "versao": "2.0.0",
-      "hash": "46139843efad68e3c746ed8e8580b6cad788b45e3d46dfd7c4d1929f890099f0",
-      "publicado_em": "2026-11-12"
+      "versao": "2.0.1",
+      "hash": "e57c2d7778560f1ac3acba62b24f8d0c3a7c4d77bd5fbf65bec71dc2b58fcdf6",
+      "publicado_em": "2027-01-01"
     },
     "julgados-pas": {
       "versao": "0.5.1",
@@ -31,5 +31,5 @@
       "publicado_em": "2026-11-04"
     }
   },
-  "conferido_em": "2026-11-04"
+  "conferido_em": "2027-01-01"
 }

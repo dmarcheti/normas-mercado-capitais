@@ -3,7 +3,7 @@
 Material não oficial. Não substitui o Diário Oficial da União nem os sites dos órgãos e entidades de origem.
 Julgado não é norma: diz o que a CVM (ou o CRSFN) decidiu num caso concreto, com a redação das normas da época, e não vincula como norma. Para o texto vigente, use o índice das normas (`../normas/indice.md`).
 Gerado por `scripts/indice.py`; não edite à mão.
-Fontes conferidas até 2026-11-04.
+Fontes conferidas até 2027-01-01.
 
 ## Perímetro
 
@@ -136,7 +136,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1980](indices/decisao-antiga-1980.md) | 123 |
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1979](indices/decisao-antiga-1979.md) | 79 |
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1978](indices/decisao-antiga-1978.md) | 48 |
-| Acórdãos do CRSFN (recursos contra decisões da CVM) | [2026](indices/acordao-crsfn-2026.md) | 29 |
+| Acórdãos do CRSFN (recursos contra decisões da CVM) | [2026](indices/acordao-crsfn-2026.md) | 30 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2025](indices/acordao-crsfn-2025.md) | 48 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2024](indices/acordao-crsfn-2024.md) | 59 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2023](indices/acordao-crsfn-2023.md) | 71 |
@@ -168,7 +168,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1997](indices/acordao-crsfn-1997.md) | 16 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1996](indices/acordao-crsfn-1996.md) | 22 |
 
-Total: Processos Administrativos Sancionadores (PAS), 1436; Termos de compromisso, 1726; Decisões do Colegiado, 10524; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1340.
+Total: Processos Administrativos Sancionadores (PAS), 1436; Termos de compromisso, 1726; Decisões do Colegiado, 10524; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1341.
 
 ## Por tema
 
@@ -189,7 +189,7 @@ Total: Processos Administrativos Sancionadores (PAS), 1436; Termos de compromiss
 | [infraestrutura-mercado](indices/tema-infraestrutura-mercado.md) | 344 |
 | [institucional](indices/tema-institucional.md) | 453 |
 | [intermediacao](indices/tema-intermediacao.md) | 926 |
-| [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 564 |
+| [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 565 |
 | [multa-cominatoria-taxa](indices/tema-multa-cominatoria-taxa.md) | 3477 |
 | [normativo](indices/tema-normativo.md) | 1027 |
 | [ofertas-publicas](indices/tema-ofertas-publicas.md) | 690 |

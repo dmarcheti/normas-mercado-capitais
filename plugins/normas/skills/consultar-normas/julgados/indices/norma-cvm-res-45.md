@@ -9,7 +9,7 @@ Norma: [cvm/resolucoes/0045.md](../../normas/cvm/resolucoes/0045.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 3585 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 3586 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (28); art. 2º (34); art. 3º (45); art. 4º (63); art. 5º (210); art. 6º (326); art. 7º (392)
 art. 8º (454); art. 10 (461); art. 11 (468); art. 12 (479); art. 13 (485); art. 14 (525); art. 15 (535)
@@ -217,7 +217,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 | art. 5º | acordao-crsfn | 19957.008119/2023-54 | 2025-08-12 | condenacao | crsfn-10372-000010-2025-37 | fichas/crsfn/2025-05.md |
 | art. 5º | acordao-crsfn | 19957.006440/2021-32 | 2025-05-13 | condenacao | crsfn-10372-000165-2024-92 | fichas/crsfn/2025-03.md |
 | art. 5º | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |
-| art. 5º | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 5º | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 5º | termo-compromisso | 19957.008369/2022-11 | 2023-08-29 | rejeitado | cvm-col-20230829-d2919 | fichas/tc/2023-06.md |
 | art. 5º | decisao-colegiado | 19957.004081/2023-41 | 2023-09-26 | outro | cvm-col-20230926-d2929 | fichas/colegiado/2023-10.md |
 | art. 5º | decisao-colegiado | 19957.007304/2021-60 | 2024-02-06 | nao-provido | cvm-col-20240206-d3017 | fichas/colegiado/2024-02.md |
@@ -588,7 +588,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 23 | acordao-crsfn | 19957.002296/2020-84 | 2025-07-16 | condenacao | crsfn-19957-002296-2020-84 | fichas/crsfn/2025-05.md |
-| art. 23 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 23 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 23 | pas | 19957.002296/2020-84 | 2024-10-08 | condenacao | cvm-pas-19957-002296-2020-84 | fichas/pas/2024-16.md |
 | art. 23 | pas | 19957.012104/2022-18 | 2025-08-12 | condenacao | cvm-pas-19957-012104-2022-18 | fichas/pas/2025-07.md |
 | art. 23, § 1º | acordao-crsfn | 19957.004989/2021-92 | 2025-06-04 | parcial | crsfn-10372-000089-2024-15 | fichas/crsfn/2025-03.md |
@@ -1265,7 +1265,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 | art. 63 | acordao-crsfn | 19957.009395/2021-78 | 2025-11-02 | condenacao | crsfn-19957-009395-2021-78 | fichas/crsfn/2025-06.md |
 | art. 63 | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 63 | acordao-crsfn | 19957.009288/2019-25 | 2026-07-14 | outro | crsfn-10372-000113-2024-16-2 | fichas/crsfn/2026-02.md |
-| art. 63 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 63 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 63 | acordao-crsfn | 19957.016074/2024-72 | 2026-02-10 | parcial | crsfn-19957-016074-2024-72 | fichas/crsfn/2026-01.md |
 | art. 63 | pas | 19957.007433/2020-77 | 2023-04-04 | condenacao | cvm-pas-19957-007433-2020-77 | fichas/pas/2023-02.md |
 | art. 63 | pas | 19957.010223/2019-22 | 2023-07-11 | condenacao | cvm-pas-19957-010223-2019-22 | fichas/pas/2023-07.md |
@@ -1309,7 +1309,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 | art. 65 | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 65 | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | art. 65 | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |
-| art. 65 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 65 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 65 | acordao-crsfn | 19957.008183/2024-16 | 2026-02-10 | condenacao | crsfn-19957-008183-2024-16 | fichas/crsfn/2026-01.md |
 | art. 65 | acordao-crsfn | 19957.016074/2024-72 | 2026-02-10 | parcial | crsfn-19957-016074-2024-72 | fichas/crsfn/2026-01.md |
 | art. 65 | pas | 19957.000198/2020-11; 21/2013 | 2022-03-29 | parcial | cvm-pas-19957-000198-2020-11 | fichas/pas/2022-03.md |
@@ -1404,7 +1404,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 | art. 66 | acordao-crsfn | 19957.009288/2019-25 | 2026-07-14 | outro | crsfn-10372-000113-2024-16-2 | fichas/crsfn/2026-02.md |
 | art. 66 | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | art. 66 | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |
-| art. 66 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 66 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 66 | acordao-crsfn | 19957.008183/2024-16 | 2026-02-10 | condenacao | crsfn-19957-008183-2024-16 | fichas/crsfn/2026-01.md |
 | art. 66 | pas | 19957.002344/2021-15 | 2022-10-25 | condenacao | cvm-pas-19957-002344-2021-15 | fichas/pas/2022-10.md |
 | art. 66 | pas | 19957.003642/2020-41 | 2022-05-03 | condenacao | cvm-pas-19957-003642-2020-41 | fichas/pas/2022-04.md |
@@ -1928,7 +1928,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
-| art. 74 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| art. 74 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 74 | pas | 19957.002344/2021-15 | 2022-10-25 | condenacao | cvm-pas-19957-002344-2021-15 | fichas/pas/2022-10.md |
 | art. 74 | pas | 19957.004869/2021-95 | 2022-06-21 | parcial | cvm-pas-19957-004869-2021-95 | fichas/pas/2022-06.md |
 | art. 74 | pas | 19957.006891/2021-70 | 2022-09-27 | condenacao | cvm-pas-19957-006891-2021-70 | fichas/pas/2022-08.md |
@@ -3504,6 +3504,7 @@ Anexo B, art. 1º (3469); Anexo C, art. 1º (3494); Citada sem dispositivo ident
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | decisao-colegiado | 19957.014651/2026-53; 19957.014659/2026-10 | 2026-09-11 | indeferido | cvm-col-20260911-d3611 | fichas/colegiado/2026-04.md |
 | acordao-crsfn | 19957.013886/2022-02 | 2026-08-11 | parcial | crsfn-19957-013886-2022-02 | fichas/crsfn/2026-03.md |

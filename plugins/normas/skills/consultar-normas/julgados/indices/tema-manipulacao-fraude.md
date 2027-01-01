@@ -7,47 +7,48 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 613 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 614 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 48 |
-| 2025 | 71 |
-| 2024 | 101 |
-| 2023 | 149 |
-| 2022 | 186 |
-| 2021 | 216 |
-| 2020 | 233 |
-| 2019 | 266 |
-| 2018 | 300 |
-| 2017 | 328 |
-| 2016 | 346 |
-| 2015 | 359 |
-| 2014 | 365 |
-| 2013 | 385 |
-| 2012 | 396 |
-| 2011 | 405 |
-| 2010 | 418 |
-| 2009 | 446 |
-| 2008 | 457 |
-| 2007 | 471 |
-| 2006 | 484 |
-| 2005 | 509 |
-| 2004 | 525 |
-| 2003 | 548 |
-| 2002 | 561 |
-| 2001 | 572 |
-| 2000 | 584 |
-| 1999 | 598 |
-| 1998 | 601 |
-| 1997 | 604 |
-| 1996 | 606 |
+| 2025 | 72 |
+| 2024 | 102 |
+| 2023 | 150 |
+| 2022 | 187 |
+| 2021 | 217 |
+| 2020 | 234 |
+| 2019 | 267 |
+| 2018 | 301 |
+| 2017 | 329 |
+| 2016 | 347 |
+| 2015 | 360 |
+| 2014 | 366 |
+| 2013 | 386 |
+| 2012 | 397 |
+| 2011 | 406 |
+| 2010 | 419 |
+| 2009 | 447 |
+| 2008 | 458 |
+| 2007 | 472 |
+| 2006 | 485 |
+| 2005 | 510 |
+| 2004 | 526 |
+| 2003 | 549 |
+| 2002 | 562 |
+| 2001 | 573 |
+| 2000 | 585 |
+| 1999 | 599 |
+| 1998 | 602 |
+| 1997 | 605 |
+| 1996 | 607 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
 | pas | 19957.008474/2025-95 | 2026-12-15 | condenacao | Apurar eventual infração ao disposto no art. 3º da Resolução CVM nº 62/2022, em razão da realização de operações fraudulentas no mercado de… | cvm-pas-19957-008474-2025-95 | fichas/pas/2026-09.md |
 | pas | 19957.010747/2019-13 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-010747-2019-13 | fichas/pas/2026-08.md |
 | pas | 19957.007218/2020-76 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-007218-2020-76 | fichas/pas/2026-08.md |
+| acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | RECURSO ADMINISTRATIVO. CVM. VALORES MOBILIÁRIOS. AGENTE AUTÔNOMO DE INVESTIMENTO (AAI). EXERCÍCIO DA ATIVIDADE DE ADMINISTRAÇÃO DE… | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | Apurar infração ao item I c/c item II, alínea “d”, da Instrução CVM nº 08/1979, por suposta prática não equitativa no mercado de valores… | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
 | pas | 19957.010958/2018-75 | 2026-11-10 | parcial | Apurar eventuais infrações ao item I c/c item II, alínea “c”, da Instrução CVM nº 8/1979, pela prática de operação fraudulenta no mercado… | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
 | pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | Apurar eventuais irregularidades relacionadas à prática de operação fraudulenta e ao exercício irregular da atividade de administração de… | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |

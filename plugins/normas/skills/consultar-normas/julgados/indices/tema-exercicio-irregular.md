@@ -42,7 +42,7 @@ Este subíndice tem 422 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE ADMINISTRAÇÃO PROFISSIONAL DE CARTEIRA DE VALORES… | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE ADMINISTRAÇÃO PROFISSIONAL DE CARTEIRA DE VALORES… | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE AGENTE AUTÔNOMO DE INVESTIMENTO (AAI). Caracterização… | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | Apurar suposto exercício da atividade de administração profissional de carteira de valores mobiliários sem prévia autorização da CVM, em… | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | Apurar infrações aos arts. 16 e 19 da Lei nº 6.385/1976, em razão do exercício de atividade de intermediação no mercado de valores… | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |

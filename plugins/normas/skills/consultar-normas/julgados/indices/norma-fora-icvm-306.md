@@ -9,44 +9,44 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 2709 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2712 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 51 |
 | art. 2º | 59 |
-| art. 3º | 126 |
-| art. 3º-A | 297 |
-| art. 4º | 303 |
-| art. 5º | 593 |
-| art. 6º | 664 |
-| art. 7º | 671 |
-| art. 8º | 789 |
-| art. 9º | 801 |
-| art. 10 | 826 |
-| art. 11 | 833 |
-| art. 12 | 861 |
-| art. 14 | 1531 |
-| art. 14-A | 1815 |
-| art. 15 | 1821 |
-| art. 16 | 1886 |
-| art. 17 | 1956 |
-| art. 18 | 1988 |
-| art. 19 | 2078 |
-| art. 20 | 2085 |
-| art. 21-A | 2439 |
-| art. 25 | 2449 |
-| art. 30 | 2455 |
-| art. 31 | 2461 |
-| art. 34 | 2467 |
-| art. 38 | 2473 |
-| art. 47 | 2479 |
-| art. 65 | 2485 |
-| art. 178 | 2491 |
-| art. 183 | 2497 |
-| art. 184 | 2504 |
-| art. 187 | 2510 |
-| Citada sem dispositivo identificado | 2516 |
+| art. 3º | 127 |
+| art. 3º-A | 299 |
+| art. 4º | 305 |
+| art. 5º | 595 |
+| art. 6º | 666 |
+| art. 7º | 673 |
+| art. 8º | 791 |
+| art. 9º | 803 |
+| art. 10 | 828 |
+| art. 11 | 835 |
+| art. 12 | 863 |
+| art. 14 | 1533 |
+| art. 14-A | 1817 |
+| art. 15 | 1823 |
+| art. 16 | 1888 |
+| art. 17 | 1959 |
+| art. 18 | 1991 |
+| art. 19 | 2081 |
+| art. 20 | 2088 |
+| art. 21-A | 2442 |
+| art. 25 | 2452 |
+| art. 30 | 2458 |
+| art. 31 | 2464 |
+| art. 34 | 2470 |
+| art. 38 | 2476 |
+| art. 47 | 2482 |
+| art. 65 | 2488 |
+| art. 178 | 2494 |
+| art. 183 | 2500 |
+| art. 184 | 2507 |
+| art. 187 | 2513 |
+| Citada sem dispositivo identificado | 2519 |
 
 ## art. 1º
 
@@ -72,6 +72,7 @@ Este subíndice tem 2709 linhas e uma leitura única é cortada em silêncio per
 | art. 2º | acordao-crsfn | RJ2014/6515 | 2018-03-21 | condenacao | crsfn-10372-100192-2017-35 | fichas/crsfn/2018-03.md |
 | art. 2º | acordao-crsfn | RJ2017/4214 | 2020-11-17 | condenacao | crsfn-10372-100034-2020-81 | fichas/crsfn/2020-08.md |
 | art. 2º | acordao-crsfn | RJ2016/7995 | 2021-09-15 | absolvicao | crsfn-10372-100112-2020-47 | fichas/crsfn/2021-04.md |
+| art. 2º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 2º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 2º | decisao-colegiado | RJ2002/6453 | 2005-07-12 | outro | cvm-col-20050712-d01 | fichas/colegiado/2005-10.md |
 | art. 2º | decisao-colegiado | RJ2008/0204 | 2008-03-04 | nao-provido | cvm-col-20080304-d11 | fichas/colegiado/2008-06.md |
@@ -154,6 +155,7 @@ Este subíndice tem 2709 linhas e uma leitura única é cortada em silêncio per
 | art. 3º | acordao-crsfn | 22/2013 | 2022-12-08 | condenacao | crsfn-10372-100108-2019-45 | fichas/crsfn/2022-10.md |
 | art. 3º | acordao-crsfn | 19957.007344/2019-97 | 2023-10-11 | condenacao | crsfn-10372-100072-2023-86 | fichas/crsfn/2023-08.md |
 | art. 3º | acordao-crsfn | 19957.001493/2016-08; 04/2016 | 2024-04-09 | condenacao | crsfn-10372-100141-2021-90 | fichas/crsfn/2024-02.md |
+| art. 3º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 3º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 3º | termo-compromisso | RJ2005/5038 | 2006-05-30 | rejeitado | cvm-col-20060530-d03 | fichas/tc/2006-02.md |
 | art. 3º | termo-compromisso | RJ2005/8999 | 2006-10-03 | aceito | cvm-col-20061003-d07 | fichas/tc/2006-05.md |
@@ -1921,6 +1923,7 @@ Este subíndice tem 2709 linhas e uma leitura única é cortada em silêncio per
 | art. 16, inciso VI | acordao-crsfn | IA-2013-11 | 2021-03-09 | outro | crsfn-10372-100284-2018-04 | fichas/crsfn/2021-01.md |
 | art. 16, inciso VI | acordao-crsfn | 22/2013 | 2022-12-08 | condenacao | crsfn-10372-100108-2019-45 | fichas/crsfn/2022-10.md |
 | art. 16, inciso VI | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 16, inciso VI | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 16, inciso VI | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 16, inciso VI | termo-compromisso | RJ2010/7309 | 2011-10-19 | rejeitado | cvm-col-20111019-d02 | fichas/tc/2011-04.md |
 | art. 16, inciso VI | decisao-colegiado | RJ2010/10274 | 2012-08-21 | nao-provido | cvm-col-20120821-d09 | fichas/colegiado/2012-14.md |

@@ -186,7 +186,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Resolução CVM nº 42/2021](norma-cvm-res-42.md) | 5 |
 | [Resolução CVM nº 43/2021](norma-cvm-res-43.md) | 2 |
 | [Resolução CVM nº 44/2021](norma-cvm-res-44.md) | 170 |
-| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 862 |
+| [Resolução CVM nº 45/2021](norma-cvm-res-45.md) | 863 |
 | [Resolução CVM nº 46/2021](norma-cvm-res-46.md) | 219 |
 | [Resolução CVM nº 47/2021](norma-cvm-res-47.md) | 114 |
 | [Resolução CVM nº 48/2021](norma-cvm-res-48.md) | 26 |
@@ -234,7 +234,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 11.101/2005](norma-lei-11101.md) | 146 |
 | [Lei nº 12.431/2011](norma-lei-12431.md) | 44 |
 | [Lei nº 12.810/2013](norma-lei-12810.md) | 17 |
-| [Lei nº 13.506/2017](norma-lei-13506.md) | 835 |
+| [Lei nº 13.506/2017](norma-lei-13506.md) | 836 |
 | [Lei nº 13.986/2020](norma-lei-13986.md) | 3 |
 | [Lei nº 14.286/2021](norma-lei-14286.md) | 1 |
 | [Lei nº 14.430/2022](norma-lei-14430.md) | 20 |
@@ -243,7 +243,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [Lei nº 14.754/2023](norma-lei-14754.md) | 1 |
 | [Lei nº 4.595/1964](norma-lei-4595.md) | 70 |
 | [Lei nº 4.728/1965](norma-lei-4728.md) | 45 |
-| [Lei nº 6.385/1976](norma-lei-6385.md) | 5664 |
+| [Lei nº 6.385/1976](norma-lei-6385.md) | 5665 |
 | [Lei nº 6.404/1976](norma-lei-6404.md) | 4128 |
 | [Lei nº 7.913/1989](norma-lei-7913.md) | 10 |
 | [Lei nº 8.668/1993](norma-lei-8668.md) | 50 |
@@ -388,7 +388,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-301](norma-fora-icvm-301.md) | 205 |
 | [icvm-302](norma-fora-icvm-302.md) | 190 |
 | [icvm-305](norma-fora-icvm-305.md) | 18 |
-| [icvm-306](norma-fora-icvm-306.md) | 1089 |
+| [icvm-306](norma-fora-icvm-306.md) | 1090 |
 | [icvm-308](norma-fora-icvm-308.md) | 819 |
 | [icvm-309](norma-fora-icvm-309.md) | 22 |
 | [icvm-31](norma-fora-icvm-31.md) | 121 |
@@ -510,7 +510,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [icvm-612](norma-fora-icvm-612.md) | 15 |
 | [icvm-617](norma-fora-icvm-617.md) | 16 |
 | [icvm-69](norma-fora-icvm-69.md) | 13 |
-| [icvm-8](norma-fora-icvm-8.md) | 872 |
+| [icvm-8](norma-fora-icvm-8.md) | 873 |
 | [icvm-82](norma-fora-icvm-82.md) | 81 |
 | [icvm-88](norma-fora-icvm-88.md) | 35 |
 | [icvm-89](norma-fora-icvm-89.md) | 55 |
@@ -596,7 +596,7 @@ Este subíndice tem 674 linhas e uma leitura única é cortada em silêncio pert
 | [lei-9783](norma-fora-lei-9783.md) | 47 |
 | [lei-9784](norma-fora-lei-9784.md) | 926 |
 | [lei-9868](norma-fora-lei-9868.md) | 13 |
-| [lei-9873](norma-fora-lei-9873.md) | 638 |
+| [lei-9873](norma-fora-lei-9873.md) | 639 |
 | [lei-9874](norma-fora-lei-9874.md) | 69 |
 | [mp-1637](norma-fora-mp-1637.md) | 30 |
 | [mp-1708](norma-fora-mp-1708.md) | 31 |
