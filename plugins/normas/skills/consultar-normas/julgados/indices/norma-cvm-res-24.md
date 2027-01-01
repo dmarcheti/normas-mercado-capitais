@@ -165,6 +165,7 @@ Norma: [cvm/resolucoes/0024.md](../../normas/cvm/resolucoes/0024.md) (texto vige
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 24/2021; 19957.005079/2024-70 | 2025-04-15 | outro | cvm-col-20250415-d3246 | fichas/colegiado/2025-03.md |
 | decisao-colegiado | 19957.020265/2024-39 | 2024-12-17 | outro | cvm-col-20241217-d3196 | fichas/colegiado/2024-14.md |
 | decisao-colegiado | 19957.008361/2023-28 | 2024-10-29 | conhecimento | cvm-col-20241029-d3162 | fichas/colegiado/2024-12.md |

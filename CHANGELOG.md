@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## Dados de 2027-01-01
+
+- Dados até 2027-01-01: 646 atos, 15051 julgados.
+- Versões: `normas` 2.0.1.
+- **CVM:** Resoluções 247, 250, 251, 252 e 254 aplicadas às normas que alteram (9, 17, 19, 60, 80, 86, 160 e 175). A 252 (em vigor em 2027-01-04) e a 254 ainda não têm consolidado da CVM: foram conferidas só contra o texto do ato. Entra o Ofício-Circular CVM/SSE 04/2026.
+- **Imposto em títulos isentos:** entra a Lei nº 15.588/2026 (arts. 36 a 38), que tributa em 5% o rendimento de CRI, CRA, LCI, LCA e LIG desde 2027-01-01. As Leis nº 11.033 e 8.668 trazem o aviso, porque a página do Planalto ainda mostra a regra anterior.
+- **BCB e CMN:** entram a Resolução Conjunta 22, as Resoluções BCB 609, CMN 5.350 e CMN 5.004 e a Instrução Normativa BCB 800.
+- **ANBIMA e B3:** 10 documentos da ANBIMA (nove em vigor a partir de 2027-01-04) e 7 da B3, nas versões de novembro de 2026.
+- **Atualização automática:** versão nova de documento da B3, mudança de lei e processo sancionador que só tem o extrato de julgamento deixam de parar na revisão manual.
+
 ## 2.0.0 (não lançada)
 
 Mudança de estrutura: um único plugin, `normas`, com normas e julgados. Quem tinha os plugins `julgados-*` precisa removê-los (instruções abaixo).

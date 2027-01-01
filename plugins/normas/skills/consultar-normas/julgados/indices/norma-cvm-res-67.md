@@ -59,6 +59,7 @@ Norma: [cvm/resolucoes/0067.md](../../normas/cvm/resolucoes/0067.md) (texto vige
 | art. 14, inciso III | decisao-colegiado | 51/2021; 19957.002053/2025-51; 19957.008430/2025-65 | 2025-07-30 | outro | cvm-col-20250730-d3330 | fichas/colegiado/2025-07.md |
 | art. 14, inciso III | decisao-colegiado | 19957.007979/2016-41 | 2025-10-15 | outro | cvm-col-20251015-d2097 | fichas/colegiado/2025-10.md |
 | art. 14, inciso III | decisao-colegiado | 19957.002955/2026-78 | 2026-03-05 | outro | cvm-col-20260305-d3101 | fichas/colegiado/2026-01.md |
+| art. 14, inciso V | decisao-colegiado | 50/2021; 19957.009606/2026-87 | 2026-06-30 | outro | cvm-col-20260630-d3564 | fichas/colegiado/2026-03.md |
 | art. 14, inciso VI | decisao-colegiado | 9/2020; 19957.007985/2023-28 | 2025-07-02 | outro | cvm-col-20250702-d3319 | fichas/colegiado/2025-06.md |
 | art. 14, inciso VII | decisao-colegiado | 19957.011042/2022-19 | 2022-08-31 | outro | cvm-col-20220831-d2682 | fichas/colegiado/2022-13.md |
 | art. 14, inciso VII | decisao-colegiado | 51/2021; 19957.011187/2022-10 | 2022-09-20 | outro | cvm-col-20220920-d2687 | fichas/colegiado/2022-14.md |

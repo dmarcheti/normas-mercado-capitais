@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 2647 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2648 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (35); art. 2º (50); art. 3º (77); art. 4º (84); art. 5º (91); art. 7º (98); art. 8º (115)
 art. 9º (134); art. 10 (144); art. 11 (156); art. 12 (162); art. 13 (188); art. 14 (195); art. 15 (203)
@@ -19,18 +19,18 @@ art. 37 (363); art. 38 (370); art. 39 (376); art. 40 (383); art. 40-B (392); art
 art. 44 (424); art. 45 (431); art. 47 (440); art. 48 (459); art. 49 (473); art. 50 (482); art. 51 (490)
 art. 52 (496); art. 53 (503); art. 54 (509); art. 55 (516); art. 56 (526); art. 57 (576); art. 58 (618)
 art. 59 (624); art. 60 (636); art. 61 (667); art. 62 (677); art. 63 (688); art. 64 (707); art. 65 (766)
-art. 65-A (929); art. 65-B (1091); art. 66 (1122); art. 67 (1128); art. 68 (1145); art. 70 (1160)
-art. 71 (1166); art. 72 (1460); art. 73 (1468); art. 74 (1476); art. 75 (1482); art. 76 (1494); art. 77 (1515)
-art. 78 (1526); art. 79 (1533); art. 81 (1542); art. 82 (1548); art. 83 (1554); art. 84 (1568); art. 85 (1584)
-art. 86 (1594); art. 87 (1645); art. 88 (1681); art. 89 (1717); art. 90 (1732); art. 91 (1743); art. 92 (1757)
-art. 93 (1764); art. 94 (1771); art. 95 (1777); art. 95-B (1790); art. 96 (1804); art. 97 (1814)
-art. 98 (1823); art. 99 (1829); art. 100 (1842); art. 101 (1850); art. 102 (1857); art. 103 (1866)
-art. 104 (1874); art. 105 (1892); art. 106 (1908); art. 107 (1918); art. 109 (1925); art. 110 (2003)
-art. 110-A (2024); art. 110-B (2030); art. 111 (2055); art. 111-A (2061); art. 112 (2071); art. 115 (2099)
-art. 115-A (2105); art. 116 (2113); art. 117 (2120); art. 118 (2167); art. 119 (2340); art. 119-A (2353)
-art. 121 (2414); art. 123 (2422); art. 124 (2428); art. 141 (2443); art. 199-A (2449); art. 301 (2455)
-art. 433 (2461); art. 491 (2467); art. 561 (2473); art. 753 (2479); art. 761 (2485); art. 792 (2491)
-Citada sem dispositivo identificado (2497)
+art. 65-A (929); art. 65-B (1091); art. 66 (1123); art. 67 (1129); art. 68 (1146); art. 70 (1161)
+art. 71 (1167); art. 72 (1461); art. 73 (1469); art. 74 (1477); art. 75 (1483); art. 76 (1495); art. 77 (1516)
+art. 78 (1527); art. 79 (1534); art. 81 (1543); art. 82 (1549); art. 83 (1555); art. 84 (1569); art. 85 (1585)
+art. 86 (1595); art. 87 (1646); art. 88 (1682); art. 89 (1718); art. 90 (1733); art. 91 (1744); art. 92 (1758)
+art. 93 (1765); art. 94 (1772); art. 95 (1778); art. 95-B (1791); art. 96 (1805); art. 97 (1815)
+art. 98 (1824); art. 99 (1830); art. 100 (1843); art. 101 (1851); art. 102 (1858); art. 103 (1867)
+art. 104 (1875); art. 105 (1893); art. 106 (1909); art. 107 (1919); art. 109 (1926); art. 110 (2004)
+art. 110-A (2025); art. 110-B (2031); art. 111 (2056); art. 111-A (2062); art. 112 (2072); art. 115 (2100)
+art. 115-A (2106); art. 116 (2114); art. 117 (2121); art. 118 (2168); art. 119 (2341); art. 119-A (2354)
+art. 121 (2415); art. 123 (2423); art. 124 (2429); art. 141 (2444); art. 199-A (2450); art. 301 (2456)
+art. 433 (2462); art. 491 (2468); art. 561 (2474); art. 753 (2480); art. 761 (2486); art. 792 (2492)
+Citada sem dispositivo identificado (2498)
 
 ## art. 1º
 
@@ -1101,6 +1101,7 @@ Citada sem dispositivo identificado (2497)
 | art. 65-B | pas | RJ2012/6987 | 2013-08-13 | condenacao | cvm-pas-rj2012-6987 | fichas/pas/2013-08.md |
 | art. 65-B | pas | RJ2016/6284 | 2018-10-23 | parcial | cvm-pas-rj2016-6284 | fichas/pas/2018-15.md |
 | art. 65-B | pas | 19957.005309/2020-77 | 2023-10-10 | condenacao | cvm-pas-19957-005309-2020-77 | fichas/pas/2023-12.md |
+| art. 65-B | pas | 19957.007581/2020-91 | 2026-12-15 | parcial | cvm-pas-19957-007581-2020-91 | fichas/pas/2026-09.md |
 | art. 65-B, inciso I | acordao-crsfn | RJ2016/6284 | 2024-02-27 | extincao | crsfn-10372-100299-2019-45 | fichas/crsfn/2024-01.md |
 | art. 65-B, inciso I | pas | RJ2016/6284 | 2018-10-23 | parcial | cvm-pas-rj2016-6284 | fichas/pas/2018-15.md |
 | art. 65-B, inciso II | acordao-crsfn | RJ2016/6284 | 2024-02-27 | extincao | crsfn-10372-100299-2019-45 | fichas/crsfn/2024-01.md |

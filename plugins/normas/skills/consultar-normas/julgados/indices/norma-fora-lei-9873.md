@@ -9,28 +9,28 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1463 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 35 |
-| art. 1º-A | 700 |
-| art. 2º | 707 |
-| art. 3º | 1199 |
-| art. 4º | 1207 |
-| art. 5º | 1255 |
-| art. 7º | 1266 |
-| art. 9º | 1272 |
-| art. 10 | 1279 |
-| art. 20 | 1290 |
-| art. 28 | 1296 |
-| art. 29 | 1302 |
-| art. 35 | 1308 |
-| art. 49 | 1314 |
-| art. 109 | 1320 |
-| art. 110 | 1326 |
-| art. 177 | 1332 |
-| Citada sem dispositivo identificado | 1338 |
+| art. 1º-A | 705 |
+| art. 2º | 712 |
+| art. 3º | 1209 |
+| art. 4º | 1217 |
+| art. 5º | 1265 |
+| art. 7º | 1276 |
+| art. 9º | 1282 |
+| art. 10 | 1289 |
+| art. 20 | 1300 |
+| art. 28 | 1306 |
+| art. 29 | 1312 |
+| art. 35 | 1318 |
+| art. 49 | 1324 |
+| art. 109 | 1330 |
+| art. 110 | 1336 |
+| art. 177 | 1342 |
+| Citada sem dispositivo identificado | 1348 |
 
 ## art. 1º
 
@@ -208,9 +208,12 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 1º | acordao-crsfn | 06/2007 | 2025-02-12 | parcial | crsfn-10372-100181-2020-51 | fichas/crsfn/2025-01.md |
 | art. 1º | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
 | art. 1º | acordao-crsfn | 19957.016206/2023-85 | 2025-11-11 | absolvicao | crsfn-19957-016206-2023-85 | fichas/crsfn/2025-07.md |
+| art. 1º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 1º | acordao-crsfn | 19957.009288/2019-25 | 2026-03-17 | parcial | crsfn-10372-000113-2024-16 | fichas/crsfn/2026-01.md |
 | art. 1º | acordao-crsfn | 19957.001254/2023-79 | 2026-09-15 | outro | crsfn-19957-001254-2023-79-2 | fichas/crsfn/2026-03.md |
 | art. 1º | acordao-crsfn | 19957.001254/2023-79 | 2026-07-14 | condenacao | crsfn-19957-001254-2023-79 | fichas/crsfn/2026-02.md |
+| art. 1º | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
+| art. 1º | acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | art. 1º | acordao-crsfn | 19957.003714/2023-01 | 2026-02-10 | condenacao | crsfn-19957-003714-2023-01 | fichas/crsfn/2026-01.md |
 | art. 1º | acordao-crsfn | 19957.016074/2024-72 | 2026-02-10 | parcial | crsfn-19957-016074-2024-72 | fichas/crsfn/2026-01.md |
 | art. 1º | decisao-colegiado | SP2000/0110 | 2005-01-25 | outro | cvm-col-20050125-d13 | fichas/colegiado/2005-02.md |
@@ -526,6 +529,7 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 1º, § 1º | acordao-crsfn | RJ2016/6284 | 2024-02-27 | extincao | crsfn-10372-100299-2019-45 | fichas/crsfn/2024-01.md |
 | art. 1º, § 1º | acordao-crsfn | 06/2007 | 2025-02-12 | parcial | crsfn-10372-100181-2020-51 | fichas/crsfn/2025-01.md |
 | art. 1º, § 1º | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 1º, § 1º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 1º, § 1º | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | art. 1º, § 1º | acordao-crsfn | 19957.003714/2023-01 | 2026-02-10 | condenacao | crsfn-19957-003714-2023-01 | fichas/crsfn/2026-01.md |
 | art. 1º, § 1º | acordao-crsfn | 19957.008183/2024-16 | 2026-02-10 | condenacao | crsfn-19957-008183-2024-16 | fichas/crsfn/2026-01.md |
@@ -661,6 +665,7 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 1º, § 2º | acordao-crsfn | 19957.007862/2018-20 | 2025-02-11 | parcial | crsfn-10372-100110-2023-09 | fichas/crsfn/2025-01.md |
 | art. 1º, § 2º | acordao-crsfn | 06/2007 | 2025-09-16 | outro | crsfn-10372-100181-2020-51-2 | fichas/crsfn/2025-05.md |
 | art. 1º, § 2º | acordao-crsfn | 06/2007 | 2025-02-12 | parcial | crsfn-10372-100181-2020-51 | fichas/crsfn/2025-01.md |
+| art. 1º, § 2º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 1º, § 2º | acordao-crsfn | 19957.009288/2019-25 | 2026-03-17 | parcial | crsfn-10372-000113-2024-16 | fichas/crsfn/2026-01.md |
 | art. 1º, § 2º | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
 | art. 1º, § 2º | termo-compromisso | 29/2005 | 2008-03-04 | rejeitado | cvm-col-20080304-d03 | fichas/tc/2008-01.md |
@@ -828,6 +833,7 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 2º | acordao-crsfn | 19957.007862/2018-20 | 2025-02-11 | parcial | crsfn-10372-100110-2023-09 | fichas/crsfn/2025-01.md |
 | art. 2º | acordao-crsfn | 19957.005248/2021-29 | 2025-11-11 | parcial | crsfn-10372-100147-2023-29 | fichas/crsfn/2025-06.md |
 | art. 2º | acordao-crsfn | 06/2007 | 2025-02-12 | parcial | crsfn-10372-100181-2020-51 | fichas/crsfn/2025-01.md |
+| art. 2º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 2º | acordao-crsfn | 19957.001254/2023-79 | 2026-09-15 | outro | crsfn-19957-001254-2023-79-2 | fichas/crsfn/2026-03.md |
 | art. 2º | acordao-crsfn | 19957.016074/2024-72 | 2026-02-10 | parcial | crsfn-19957-016074-2024-72 | fichas/crsfn/2026-01.md |
 | art. 2º | decisao-colegiado | SP2011/0220 | 2014-09-16 | nao-provido | cvm-col-20140916-d05 | fichas/colegiado/2014-18.md |
@@ -964,6 +970,7 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 2º, inciso I | acordao-crsfn | 19957.003733/2023-20 | 2025-04-08 | condenacao | crsfn-10372-000151-2024-79 | fichas/crsfn/2025-02.md |
 | art. 2º, inciso I | acordao-crsfn | 19957.012344/2022-12 | 2025-06-04 | condenacao | crsfn-10372-000166-2024-37 | fichas/crsfn/2025-03.md |
 | art. 2º, inciso I | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 2º, inciso I | acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | art. 2º, inciso I | acordao-crsfn | 19957.003714/2023-01 | 2026-02-10 | condenacao | crsfn-19957-003714-2023-01 | fichas/crsfn/2026-01.md |
 | art. 2º, inciso I | pas | 24/1998 | 2001-06-07 | parcial | cvm-pas-24-1998 | fichas/pas/2001-03.md |
 | art. 2º, inciso I | pas | 06/2000 | 2002-08-22 | condenacao | cvm-pas-06-2000 | fichas/pas/2002-05.md |
@@ -1064,13 +1071,16 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 | art. 2º, inciso II | acordao-crsfn | RJ2016/6284 | 2024-02-27 | extincao | crsfn-10372-100299-2019-45 | fichas/crsfn/2024-01.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.002220/2021-30 | 2025-06-04 | condenacao | crsfn-10372-000169-2024-71 | fichas/crsfn/2025-04.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 2º, inciso II | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.009288/2019-25 | 2026-03-17 | parcial | crsfn-10372-000113-2024-16 | fichas/crsfn/2026-01.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
+| art. 2º, inciso II | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 2º, inciso II | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 2º, inciso II | decisao-colegiado | SP2016/0053; 19957.011041/2019-79 | 2020-04-14 | parcial | cvm-col-20200414-d0733 | fichas/colegiado/2020-06.md |
 | art. 2º, inciso II | decisao-colegiado | 19957.011041/2019-79 | 2021-11-09 | conhecimento | cvm-col-20211109-d0733 | fichas/colegiado/2021-19.md |
 | art. 2º, inciso II | decisao-colegiado | 19957.000695/2021-91 | 2023-01-10 | nao-provido | cvm-col-20230110-d2418 | fichas/colegiado/2023-01.md |
 | art. 2º, inciso II | termo-compromisso | 19957.001909/2020-66 | 2024-11-05 | rejeitado | cvm-col-20241105-d3167 | fichas/tc/2024-06.md |
+| art. 2º, inciso II | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 2º, inciso II | pas | 06/2000 | 2002-08-22 | condenacao | cvm-pas-06-2000 | fichas/pas/2002-05.md |
 | art. 2º, inciso II | pas | 05/2002 | 2004-08-05 | parcial | cvm-pas-05-2002 | fichas/pas/2004-08.md |
 | art. 2º, inciso II | pas | 10/2000 | 2004-07-08 | parcial | cvm-pas-10-2000 | fichas/pas/2004-06.md |
@@ -1339,6 +1349,8 @@ Este subíndice tem 1451 linhas e uma leitura única é cortada em silêncio per
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-10-13 | parcial | crsfn-10372-100091-2022-21-2 | fichas/crsfn/2026-04.md |
 | acordao-crsfn | 19957.012197/2023-53 | 2025-09-16 | condenacao | crsfn-19957-012197-2023-53 | fichas/crsfn/2025-05.md |
 | pas | 19957.002595/2017-13 | 2024-12-10 | parcial | cvm-pas-19957-002595-2017-13 | fichas/pas/2024-21.md |
 | acordao-crsfn | 19957.005174/2019-14 | 2024-07-16 | parcial | crsfn-10372-100089-2023-33 | fichas/crsfn/2024-05.md |

@@ -9,22 +9,22 @@ Norma: [leis/lei-06385.md](../../normas/leis/lei-06385.md) (texto vigente hoje; 
 
 ## Sumário
 
-Este subíndice tem 15345 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 15446 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
-art. 1º (29); art. 2º (87); art. 3º (486); art. 4º (495); art. 5º (1093); art. 6º (1105); art. 8º (1117)
-art. 9º (1304); art. 9º-A (2490); art. 10 (2496); art. 11 (2512); art. 12 (12311); art. 13 (12441)
-art. 15 (12485); art. 16 (12713); art. 17 (13042); art. 18 (13064); art. 19 (13113); art. 20 (13686)
-art. 21 (13713); art. 21-A (13888); art. 22 (13894); art. 23 (13961); art. 24 (14236); art. 25 (14250)
-art. 26 (14256); art. 27 (14293); art. 27-A (14309); art. 27-C (14316); art. 27-D (14401); art. 27-E (14477)
-art. 28 (14627); art. 31 (14646); art. 32 (14669); art. 33 (14681); art. 34 (14707); art. 40 (14713)
-art. 43 (14719); art. 44 (14725); art. 58 (14731); art. 60 (14737); art. 68 (14743); art. 90 (14749)
-art. 99 (14757); art. 113 (14763); art. 115 (14770); art. 116 (14776); art. 132 (14782); art. 133 (14788)
-art. 140 (14795); art. 142 (14801); art. 151 (14807); art. 152 (14813); art. 153 (14819); art. 155 (14825)
-art. 157 (14833); art. 161 (14840); art. 163 (14846); art. 170 (14852); art. 171 (14858); art. 173 (14864)
-art. 174 (14871); art. 176 (14880); art. 177 (14888); art. 179 (14894); art. 191 (14900); art. 192 (14910)
-art. 193 (14918); art. 214 (14924); art. 231 (14930); art. 232 (14941); art. 233 (14949); art. 235 (14956)
-art. 237 (14964); art. 265 (14970); art. 266 (14976); art. 275 (14982); art. 281 (14988)
-Citada sem dispositivo identificado (14994)
+art. 1º (29); art. 2º (87); art. 3º (486); art. 4º (495); art. 5º (1098); art. 6º (1110); art. 8º (1122)
+art. 9º (1309); art. 9º-A (2499); art. 10 (2505); art. 11 (2521); art. 12 (12390); art. 13 (12528)
+art. 15 (12572); art. 16 (12800); art. 17 (13130); art. 18 (13152); art. 19 (13201); art. 20 (13775)
+art. 21 (13802); art. 21-A (13978); art. 22 (13984); art. 23 (14051); art. 24 (14330); art. 25 (14344)
+art. 26 (14350); art. 27 (14387); art. 27-A (14403); art. 27-C (14410); art. 27-D (14497); art. 27-E (14574)
+art. 28 (14726); art. 31 (14745); art. 32 (14768); art. 33 (14780); art. 34 (14806); art. 40 (14812)
+art. 43 (14818); art. 44 (14824); art. 58 (14830); art. 60 (14836); art. 68 (14842); art. 90 (14848)
+art. 99 (14856); art. 113 (14862); art. 115 (14869); art. 116 (14875); art. 132 (14881); art. 133 (14887)
+art. 140 (14894); art. 142 (14900); art. 151 (14906); art. 152 (14912); art. 153 (14918); art. 155 (14924)
+art. 157 (14932); art. 161 (14939); art. 163 (14945); art. 170 (14951); art. 171 (14957); art. 173 (14963)
+art. 174 (14970); art. 176 (14979); art. 177 (14987); art. 179 (14993); art. 191 (14999); art. 192 (15009)
+art. 193 (15017); art. 214 (15023); art. 231 (15029); art. 232 (15040); art. 233 (15048); art. 235 (15055)
+art. 237 (15063); art. 265 (15069); art. 266 (15075); art. 275 (15081); art. 281 (15087)
+Citada sem dispositivo identificado (15093)
 
 ## art. 1º
 
@@ -965,7 +965,7 @@ Citada sem dispositivo identificado (14994)
 | art. 4º | termo-compromisso | 19957.007976/2020-94 | 2025-12-02 | rejeitado | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
 | art. 4º | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 4º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 4º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 4º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 4º | termo-compromisso | 19957.001811/2025-13 | 2026-02-03 | rejeitado | cvm-col-20260203-d3441 | fichas/tc/2026-01.md |
 | art. 4º | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 4º | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
@@ -977,7 +977,12 @@ Citada sem dispositivo identificado (14994)
 | art. 4º | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
 | art. 4º | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
 | art. 4º | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.009408/2025-32 | 2026-06-30 | aceito | cvm-col-20260630-d3547 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | art. 4º | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 4º | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 4º | decisao-antiga | — | 1979-01-04 | — | cvm-dec-1979-0001 | fichas/decisoes-antigas/1979-03.md |
 | art. 4º | pas | 34/1999 | 2001-07-19 | parcial | cvm-pas-34-1999 | fichas/pas/2001-04.md |
 | art. 4º | pas | RJ2003/5753 | 2004-07-28 | condenacao | cvm-pas-rj2003-5753 | fichas/pas/2004-08.md |
@@ -1424,7 +1429,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º | decisao-colegiado | 19957.005195/2025-70 | 2025-12-04 | nao-provido | cvm-col-20251204-d3436 | fichas/colegiado/2025-12.md |
 | art. 9º | decisao-colegiado | 19957.005195/2025-70 | 2026-05-06 | nao-provido | cvm-col-20260506-d3436 | fichas/colegiado/2026-02.md |
 | art. 9º | decisao-colegiado | 19957.005195/2025-70 | 2026-06-24 | nao-provido | cvm-col-20260624-d4-d3436 | fichas/colegiado/2026-03.md |
-| art. 9º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 9º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 9º | decisao-antiga | — | 1984-01-05 | — | cvm-dec-1984-0001 | fichas/decisoes-antigas/1984-04.md |
 | art. 9º | decisao-antiga | — | 2001-01-09 | — | cvm-dec-2001-0001 | fichas/decisoes-antigas/2001-28.md |
 | art. 9º | pas | 35/1998 | 2000-09-21 | absolvicao | cvm-pas-35-1998 | fichas/pas/2000-03.md |
@@ -2285,6 +2290,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 1º, inciso III | decisao-colegiado | 19957.009101/2017-21 | 2017-09-19 | parcial | cvm-col-20170919-d0799 | fichas/colegiado/2017-16.md |
 | art. 9º, § 1º, inciso III | termo-compromisso | 19957.000123/2018-15 | 2018-12-18 | aceito | cvm-col-20181218-d1250 | fichas/tc/2018-07.md |
 | art. 9º, § 1º, inciso III | decisao-colegiado | 19957.009481/2023-42 | 2024-07-02 | conhecimento | cvm-col-20240702-d3087 | fichas/colegiado/2024-07.md |
+| art. 9º, § 1º, inciso III | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-04.md |
 | art. 9º, § 1º, inciso III | decisao-antiga | — | 1995-01-04 | — | cvm-dec-1995-0001 | fichas/decisoes-antigas/1995-04.md |
 | art. 9º, § 1º, inciso III | pas | RJ2008/10874 | 2009-04-28 | condenacao | cvm-pas-rj2008-10874 | fichas/pas/2009-03.md |
 | art. 9º, § 1º, inciso III | pas | 19957.002172/2018-84 | 2022-02-22 | absolvicao | cvm-pas-19957-002172-2018-84 | fichas/pas/2022-01.md |
@@ -2324,6 +2330,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.009481/2023-42 | 2024-07-02 | conhecimento | cvm-col-20240702-d3087 | fichas/colegiado/2024-07.md |
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 896/2025; 19957.011142/2024-15 | 2025-03-25 | provido | cvm-col-20250325-d3231 | fichas/colegiado/2025-02.md |
 | art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.015252/2025-29 | 2026-04-01 | parcial | cvm-col-20260401-d3475 | fichas/colegiado/2026-02.md |
+| art. 9º, § 1º, inciso IV | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-04.md |
 | art. 9º, § 1º, inciso IV | decisao-antiga | — | 1989-01-04 | — | cvm-dec-1989-0001 | fichas/decisoes-antigas/1989-04.md |
 | art. 9º, § 1º, inciso IV | decisao-antiga | — | 1991-01-04 | — | cvm-dec-1991-0001 | fichas/decisoes-antigas/1991-08.md |
 | art. 9º, § 1º, inciso IV | pas | RJ2005/1443 | 2006-05-10 | parcial | cvm-pas-rj2005-1443 | fichas/pas/2006-09.md |
@@ -2428,6 +2435,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 4º | acordao-crsfn | 19957.014206/2022-60 | 2025-05-13 | condenacao | crsfn-10372-000138-2024-10 | fichas/crsfn/2025-02.md |
 | art. 9º, § 4º | acordao-crsfn | 19957.003999/2021-19 | 2025-05-13 | parcial | crsfn-10372-000178-2024-61 | fichas/crsfn/2025-03.md |
 | art. 9º, § 4º | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 9º, § 4º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 9º, § 4º | decisao-colegiado | RJ2003/5551; SP2003/0294; RJ2003/11969 | 2004-12-23 | nao-provido | cvm-col-20041223-d02 | fichas/colegiado/2004-16.md |
 | art. 9º, § 4º | decisao-colegiado | RJ2002/7471 | 2004-12-23 | nao-provido | cvm-col-20041223-d25 | fichas/colegiado/2004-17.md |
 | art. 9º, § 4º | decisao-colegiado | RJ2005/8359 | 2006-05-18 | nao-provido | cvm-col-20060518-d02 | fichas/colegiado/2006-07.md |
@@ -2445,6 +2453,7 @@ Citada sem dispositivo identificado (14994)
 | art. 9º, § 4º | decisao-colegiado | 19957.015838/2023-21 | 2024-03-27 | nao-provido | cvm-col-20240327-d3025 | fichas/colegiado/2024-04.md |
 | art. 9º, § 4º | decisao-colegiado | 896/2025; 19957.011142/2024-15 | 2025-03-25 | provido | cvm-col-20250325-d3231 | fichas/colegiado/2025-02.md |
 | art. 9º, § 4º | decisao-colegiado | 19957.011142/2024-15 | 2025-08-12 | provido | cvm-col-20250812-d3231 | fichas/colegiado/2025-08.md |
+| art. 9º, § 4º | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | art. 9º, § 4º | pas | RJ2002/6982 | 2003-12-18 | absolvicao | cvm-pas-rj2002-6982 | fichas/pas/2003-10.md |
 | art. 9º, § 4º | pas | RJ2003/4953 | 2003-12-18 | absolvicao | cvm-pas-rj2003-4953 | fichas/pas/2003-10.md |
 | art. 9º, § 4º | pas | RJ2005/9105 | 2006-09-25 | absolvicao | cvm-pas-rj2005-9105 | fichas/pas/2006-18.md |
@@ -2789,8 +2798,10 @@ Citada sem dispositivo identificado (14994)
 | art. 11 | acordao-crsfn | 19957.013476/2024-15 | 2025-12-02 | condenacao | crsfn-19957-013476-2024-15 | fichas/crsfn/2025-07.md |
 | art. 11 | acordao-crsfn | 19957.016206/2023-85 | 2025-11-11 | absolvicao | crsfn-19957-016206-2023-85 | fichas/crsfn/2025-07.md |
 | art. 11 | acordao-crsfn | 19957.002026/2019-30 | 2026-08-11 | condenacao | crsfn-10372-000035-2024-50 | fichas/crsfn/2026-03.md |
+| art. 11 | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 11 | acordao-crsfn | 19957.011109/2019-10 | 2026-03-17 | condenacao | crsfn-10372-000160-2024-60 | fichas/crsfn/2026-01.md |
 | art. 11 | acordao-crsfn | 14/2010 | 2026-07-15 | condenacao | crsfn-10372-100071-2021-70-3 | fichas/crsfn/2026-03.md |
+| art. 11 | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 11 | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 11 | acordao-crsfn | 19957.001254/2023-79 | 2026-07-14 | condenacao | crsfn-19957-001254-2023-79 | fichas/crsfn/2026-02.md |
 | art. 11 | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |
@@ -4253,6 +4264,11 @@ Citada sem dispositivo identificado (14994)
 | art. 11 | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11 | termo-compromisso | 19957.002545/2023-84 | 2026-05-12 | rejeitado | cvm-col-20260512-d3391 | fichas/tc/2026-01.md |
 | art. 11 | termo-compromisso | 19957.011239/2025-09 | 2026-05-19 | rejeitado | cvm-col-20260519-d3531 | fichas/tc/2026-01.md |
+| art. 11 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 11 | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
+| art. 11 | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
+| art. 11 | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-03.md |
+| art. 11 | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 11 | decisao-antiga | — | 1988-01-08 | — | cvm-dec-1988-0001 | fichas/decisoes-antigas/1988-07.md |
 | art. 11 | decisao-antiga | — | 1996-01-12 | — | cvm-dec-1996-0001 | fichas/decisoes-antigas/1996-07.md |
 | art. 11 | decisao-antiga | — | 1997-01-13 | — | cvm-dec-1997-0001 | fichas/decisoes-antigas/1997-12.md |
@@ -4956,21 +4972,38 @@ Citada sem dispositivo identificado (14994)
 | art. 11 | pas | 19957.021470/2024-11 | 2025-12-16 | absolvicao | cvm-pas-19957-021470-2024-11 | fichas/pas/2025-11.md |
 | art. 11 | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 11 | pas | 19957.001045/2025-97 | 2026-05-12 | parcial | cvm-pas-19957-001045-2025-97 | fichas/pas/2026-01.md |
+| art. 11 | pas | 19957.001432/2026-12 | 2026-10-27 | condenacao | cvm-pas-19957-001432-2026-12 | fichas/pas/2026-06.md |
 | art. 11 | pas | 19957.001811/2025-13 | 2026-09-08 | condenacao | cvm-pas-19957-001811-2025-13 | fichas/pas/2026-04.md |
+| art. 11 | pas | 19957.002327/2025-10 | 2026-10-27 | parcial | cvm-pas-19957-002327-2025-10 | fichas/pas/2026-07.md |
+| art. 11 | pas | 19957.002545/2023-84 | 2026-11-17 | condenacao | cvm-pas-19957-002545-2023-84 | fichas/pas/2026-08.md |
 | art. 11 | pas | 19957.002610/2025-33 | 2026-08-25 | condenacao | cvm-pas-19957-002610-2025-33 | fichas/pas/2026-03.md |
 | art. 11 | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
 | art. 11 | pas | 19957.004207/2021-15 | 2026-08-26 | — | cvm-pas-19957-004207-2021-15 | fichas/pas/2026-03.md |
 | art. 11 | pas | 19957.005363/2021-01 | 2026-09-08 | absolvicao | cvm-pas-19957-005363-2021-01 | fichas/pas/2026-04.md |
 | art. 11 | pas | 19957.005514/2025-47 | 2026-06-02 | condenacao | cvm-pas-19957-005514-2025-47 | fichas/pas/2026-01.md |
 | art. 11 | pas | 19957.005810/2024-67 | 2026-10-02 | — | cvm-pas-19957-005810-2024-67 | fichas/pas/2026-05.md |
+| art. 11 | pas | 19957.006202/2025-51 | 2026-11-10 | absolvicao | cvm-pas-19957-006202-2025-51 | fichas/pas/2026-07.md |
+| art. 11 | pas | 19957.007218/2020-76 | 2026-12-03 | parcial | cvm-pas-19957-007218-2020-76 | fichas/pas/2026-08.md |
+| art. 11 | pas | 19957.007581/2020-91 | 2026-12-15 | parcial | cvm-pas-19957-007581-2020-91 | fichas/pas/2026-09.md |
 | art. 11 | pas | 19957.007774/2025-57 | 2026-05-26 | condenacao | cvm-pas-19957-007774-2025-57 | fichas/pas/2026-01.md |
 | art. 11 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
+| art. 11 | pas | 19957.008474/2025-95 | 2026-12-15 | condenacao | cvm-pas-19957-008474-2025-95 | fichas/pas/2026-09.md |
+| art. 11 | pas | 19957.010747/2019-13 | 2026-12-03 | parcial | cvm-pas-19957-010747-2019-13 | fichas/pas/2026-08.md |
 | art. 11 | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
+| art. 11 | pas | 19957.010958/2018-75 | 2026-11-10 | parcial | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
+| art. 11 | pas | 19957.011024/2019-31 | 2026-10-27 | parcial | cvm-pas-19957-011024-2019-31 | fichas/pas/2026-07.md |
 | art. 11 | pas | 19957.011123/2025-61 | 2026-06-02 | condenacao | cvm-pas-19957-011123-2025-61 | fichas/pas/2026-01.md |
 | art. 11 | pas | 19957.011231/2025-34 | 2026-10-02 | — | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
+| art. 11 | pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |
+| art. 11 | pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 | art. 11 | pas | 19957.011331/2025-61 | 2026-07-28 | condenacao | cvm-pas-19957-011331-2025-61 | fichas/pas/2026-03.md |
 | art. 11 | pas | 19957.011363/2024-85 | 2026-07-14 | parcial | cvm-pas-19957-011363-2024-85 | fichas/pas/2026-02.md |
+| art. 11 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |
 | art. 11 | pas | 19957.013932/2025-16 | 2026-08-25 | condenacao | cvm-pas-19957-013932-2025-16 | fichas/pas/2026-03.md |
+| art. 11 | pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
+| art. 11 | pas | 19957.015037/2023-66 | 2026-10-27 | absolvicao | cvm-pas-19957-015037-2023-66 | fichas/pas/2026-07.md |
+| art. 11 | pas | 19957.017563/2025-22 | 2026-11-03 | condenacao | cvm-pas-19957-017563-2025-22 | fichas/pas/2026-07.md |
+| art. 11 | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | art. 11, inciso I | acordao-crsfn | 09/90 | 1996-04-16 | condenacao | crsfn-1323 | fichas/crsfn/1996-01.md |
 | art. 11, inciso I | acordao-crsfn | 13/92; | 1996-03-13 | condenacao | crsfn-1550 | fichas/crsfn/1996-01.md |
 | art. 11, inciso I | acordao-crsfn | 18/93 | 1996-03-13 | parcial | crsfn-1551 | fichas/crsfn/1996-01.md |
@@ -5142,6 +5175,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, inciso I | acordao-crsfn | 19957.007122/2023-51 | 2025-10-15 | condenacao | crsfn-10372-000112-2024-71 | fichas/crsfn/2025-06.md |
 | art. 11, inciso I | acordao-crsfn | 19957.001695/2023-71 | 2025-07-16 | parcial | crsfn-19957-001695-2023-71 | fichas/crsfn/2025-05.md |
 | art. 11, inciso I | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
+| art. 11, inciso I | acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | art. 11, inciso I | decisao-colegiado | RJ2004/6347 | 2005-01-11 | nao-provido | cvm-col-20050111-d10 | fichas/colegiado/2005-01.md |
 | art. 11, inciso I | termo-compromisso | 20/03 | 2005-06-14 | aceito | cvm-col-20050614-d01 | fichas/tc/2005-02.md |
 | art. 11, inciso I | decisao-colegiado | RJ2001/7606 | 2005-07-12 | nao-provido | cvm-col-20050712-d04 | fichas/colegiado/2005-10.md |
@@ -5772,6 +5806,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, inciso II | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
 | art. 11, inciso II | acordao-crsfn | 19957.011109/2019-10 | 2026-03-17 | condenacao | crsfn-10372-000160-2024-60 | fichas/crsfn/2026-01.md |
 | art. 11, inciso II | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |
+| art. 11, inciso II | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 11, inciso II | acordao-crsfn | 19957.008183/2024-16 | 2026-02-10 | condenacao | crsfn-19957-008183-2024-16 | fichas/crsfn/2026-01.md |
 | art. 11, inciso II | acordao-crsfn | 19957.013476/2024-15 | 2026-04-08 | outro | crsfn-19957-013476-2024-15-2 | fichas/crsfn/2026-02.md |
 | art. 11, inciso II | termo-compromisso | IA23/00 | 2003-08-05 | rejeitado | cvm-col-20030805-d04 | fichas/tc/2003.md |
@@ -5843,6 +5878,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, inciso II | termo-compromisso | 19957.016052/2024-11 | 2025-07-01 | aceito | cvm-col-20250701-d3300 | fichas/tc/2025-03.md |
 | art. 11, inciso II | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 11, inciso II | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
+| art. 11, inciso II | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 11, inciso II | decisao-antiga | — | 1999-01-29 | — | cvm-dec-1999-0001 | fichas/decisoes-antigas/1999-28.md |
 | art. 11, inciso II | pas | 01/1998 | 2000-08-07 | parcial | cvm-pas-01-1998 | fichas/pas/2000-02.md |
 | art. 11, inciso II | pas | 05/1998 | 2000-11-16 | parcial | cvm-pas-05-1998-2 | fichas/pas/2000-04.md |
@@ -6304,6 +6340,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, inciso II | pas | 19957.007774/2025-57 | 2026-05-26 | condenacao | cvm-pas-19957-007774-2025-57 | fichas/pas/2026-01.md |
 | art. 11, inciso II | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
 | art. 11, inciso II | pas | 19957.011123/2025-61 | 2026-06-02 | condenacao | cvm-pas-19957-011123-2025-61 | fichas/pas/2026-01.md |
+| art. 11, inciso II | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | art. 11, inciso III | acordao-crsfn | 09/90 | 1996-04-16 | condenacao | crsfn-1323 | fichas/crsfn/1996-01.md |
 | art. 11, inciso III | acordao-crsfn | 18/89 | 1998-11-24 | parcial | crsfn-2522 | fichas/crsfn/1998-04.md |
 | art. 11, inciso III | acordao-crsfn | 001/95 | 1998-11-24 | condenacao | crsfn-2559 | fichas/crsfn/1998-04.md |
@@ -6548,6 +6585,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, inciso VI | pas | 19957.010926/2022-56 | 2023-02-28 | condenacao | cvm-pas-19957-010926-2022-56 | fichas/pas/2023-01.md |
 | art. 11, inciso VI | pas | 19957.007822/2020-01 | 2024-07-04 | condenacao | cvm-pas-19957-007822-2020-01 | fichas/pas/2024-09.md |
 | art. 11, inciso VI | pas | 19957.009359/2021-12 | 2024-06-20 | condenacao | cvm-pas-19957-009359-2021-12 | fichas/pas/2024-08.md |
+| art. 11, inciso VI | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | art. 11, inciso VII | acordao-crsfn | 02-7539 | 2008-04-28 | parcial | crsfn-5590 | fichas/crsfn/2008-02.md |
 | art. 11, inciso VII | acordao-crsfn | SP-2002-493 | 2008-11-19 | parcial | crsfn-9540 | fichas/crsfn/2008-07.md |
 | art. 11, inciso VII | acordao-crsfn | 02/02 | 2011-06-15 | parcial | crsfn-11612 | fichas/crsfn/2011-02.md |
@@ -6704,7 +6742,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 11 | decisao-colegiado | 19957.008084/2021-91 | 2022-06-28 | parcial | cvm-col-20220628-d2632 | fichas/colegiado/2022-10.md |
 | art. 11, § 11 | termo-compromisso | 19957.008084/2021-91 | 2023-08-22 | outro | cvm-col-20230822-d2632 | fichas/tc/2023-05.md |
 | art. 11, § 11 | termo-compromisso | 19957.008084/2021-91 | 2023-11-14 | aceito | cvm-col-20231114-d2632 | fichas/tc/2023-07.md |
-| art. 11, § 11 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 11, § 11 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 11, § 11 | pas | 07/2005 | 2007-04-24 | parcial | cvm-pas-07-2005 | fichas/pas/2007-05.md |
 | art. 11, § 11 | pas | RJ2009/1504 | 2010-08-17 | parcial | cvm-pas-rj2009-1504 | fichas/pas/2010-05.md |
 | art. 11, § 11 | pas | RJ2013/5456 | 2015-10-20 | parcial | cvm-pas-rj2013-5456 | fichas/pas/2015-11.md |
@@ -6899,8 +6937,10 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 1º | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
 | art. 11, § 1º | acordao-crsfn | 19957.007224/2023-76 | 2025-09-16 | parcial | crsfn-19957-007224-2023-76 | fichas/crsfn/2025-05.md |
 | art. 11, § 1º | acordao-crsfn | 19957.013476/2024-15 | 2025-12-02 | condenacao | crsfn-19957-013476-2024-15 | fichas/crsfn/2025-07.md |
+| art. 11, § 1º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 11, § 1º | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
 | art. 11, § 1º | acordao-crsfn | 14/2010 | 2026-07-15 | condenacao | crsfn-10372-100071-2021-70-3 | fichas/crsfn/2026-03.md |
+| art. 11, § 1º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
 | art. 11, § 1º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
 | art. 11, § 1º | decisao-colegiado | RJ2005/3302 | 2005-06-07 | nao-provido | cvm-col-20050607-d12 | fichas/colegiado/2005-09.md |
 | art. 11, § 1º | termo-compromisso | RJ2005/0305 | 2006-06-26 | rejeitado | cvm-col-20060626-d01 | fichas/tc/2006-03.md |
@@ -7170,6 +7210,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 1º, inciso III | acordao-crsfn | 19957.008119/2023-54 | 2025-08-12 | condenacao | crsfn-10372-000010-2025-37 | fichas/crsfn/2025-05.md |
 | art. 11, § 1º, inciso III | acordao-crsfn | 19957.009395/2021-78 | 2025-11-02 | condenacao | crsfn-19957-009395-2021-78 | fichas/crsfn/2025-06.md |
 | art. 11, § 1º, inciso III | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-04-07 | parcial | crsfn-10372-100091-2022-21 | fichas/crsfn/2026-02.md |
+| art. 11, § 1º, inciso III | acordao-crsfn | 19957.004416/2016-00 | 2026-11-17 | outro | crsfn-10372-100118-2023-67-2 | fichas/crsfn/2026-04.md |
 | art. 11, § 1º, inciso III | termo-compromisso | 12/2004 | 2006-08-01 | aceito | cvm-col-20060801-d02 | fichas/tc/2006-03.md |
 | art. 11, § 1º, inciso III | termo-compromisso | RJ2015/10276 | 2016-10-04 | rejeitado | cvm-col-20161004-d0366 | fichas/tc/2016-04.md |
 | art. 11, § 1º, inciso III | decisao-colegiado | 06/2012 | 2018-11-06 | conhecimento | cvm-col-20181106-d9998 | fichas/colegiado/2018-19.md |
@@ -7367,6 +7408,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 3º | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
 | art. 11, § 3º | acordao-crsfn | 19957.005450/2021-51 | 2025-11-11 | condenacao | crsfn-19957-005450-2021-51 | fichas/crsfn/2025-06.md |
 | art. 11, § 3º | acordao-crsfn | 19957.012197/2023-53 | 2025-09-16 | condenacao | crsfn-19957-012197-2023-53 | fichas/crsfn/2025-05.md |
+| art. 11, § 3º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 11, § 3º | acordao-crsfn | 19957.011109/2019-10 | 2026-03-17 | condenacao | crsfn-10372-000160-2024-60 | fichas/crsfn/2026-01.md |
 | art. 11, § 3º | acordao-crsfn | 14/2010 | 2026-07-15 | condenacao | crsfn-10372-100071-2021-70-3 | fichas/crsfn/2026-03.md |
 | art. 11, § 3º | acordao-crsfn | 19957.001254/2023-79 | 2026-07-14 | condenacao | crsfn-19957-001254-2023-79 | fichas/crsfn/2026-02.md |
@@ -7529,6 +7571,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 3º | termo-compromisso | 19957.003051/2024-06 | 2025-10-14 | aceito | cvm-col-20251014-d3380 | fichas/tc/2025-04.md |
 | art. 11, § 3º | termo-compromisso | 19957.006380/2023-10 | 2025-10-14 | aceito | cvm-col-20251014-d3401 | fichas/tc/2025-05.md |
 | art. 11, § 3º | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
+| art. 11, § 3º | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 3º | termo-compromisso | 19957.001811/2025-13 | 2026-02-03 | rejeitado | cvm-col-20260203-d3441 | fichas/tc/2026-01.md |
 | art. 11, § 3º | termo-compromisso | 19957.007592/2025-86 | 2026-05-12 | aceito | cvm-col-20260512-d3528 | fichas/tc/2026-01.md |
 | art. 11, § 3º | termo-compromisso | 19957.005922/2025-07 | 2026-05-19 | rejeitado | cvm-col-20260519-d3522 | fichas/tc/2026-01.md |
@@ -7537,7 +7580,12 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 3º | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
 | art. 11, § 3º | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
 | art. 11, § 3º | termo-compromisso | 19957.011252/2025-50 | 2026-06-23 | rejeitado | cvm-col-20260623-d3533 | fichas/tc/2026-02.md |
+| art. 11, § 3º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 11, § 3º | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
 | art. 11, § 3º | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 11, § 3º | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
+| art. 11, § 3º | termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
+| art. 11, § 3º | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-03.md |
 | art. 11, § 3º | decisao-antiga | — | 1981-01-08 | — | cvm-dec-1981-0001 | fichas/decisoes-antigas/1981-04.md |
 | art. 11, § 3º | decisao-antiga | — | 2001-01-09 | — | cvm-dec-2001-0001 | fichas/decisoes-antigas/2001-28.md |
 | art. 11, § 3º | pas | 15/1999 | 2001-08-02 | parcial | cvm-pas-15-1999 | fichas/pas/2001-04.md |
@@ -7867,6 +7915,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 4º | acordao-crsfn | RJ-2006-5343 | 2013-06-18 | parcial | crsfn-12504 | fichas/crsfn/2013-02.md |
 | art. 11, § 4º | acordao-crsfn | 13/06 | 2014-06-03 | condenacao | crsfn-12947 | fichas/crsfn/2014-04.md |
 | art. 11, § 4º | acordao-crsfn | 19957.010904/2018-18; RJ2018/8378 | 2022-04-12 | condenacao | crsfn-10372-100055-2021-87 | fichas/crsfn/2022-02.md |
+| art. 11, § 4º | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 11, § 4º | decisao-colegiado | RJ2002/7775 | 2003-07-29 | nao-provido | cvm-col-20030729-d05 | fichas/colegiado/2003-10.md |
 | art. 11, § 4º | decisao-colegiado | RJ2005/0331 | 2005-03-01 | nao-provido | cvm-col-20050301-d06 | fichas/colegiado/2005-04.md |
 | art. 11, § 4º | decisao-colegiado | RJ2005/0332 | 2005-03-01 | nao-provido | cvm-col-20050301-d07 | fichas/colegiado/2005-04.md |
@@ -9208,11 +9257,12 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 5º | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.007976/2020-94 | 2025-12-02 | rejeitado | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 5º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 5º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 5º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 5º | termo-compromisso | 19957.006709/2021-81 | 2026-03-24 | rejeitado | cvm-col-20260324-d2718 | fichas/tc/2026-01.md |
 | art. 11, § 5º | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 11, § 5º | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
@@ -9224,7 +9274,10 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
 | art. 11, § 5º | termo-compromisso | 19957.011252/2025-50 | 2026-06-23 | rejeitado | cvm-col-20260623-d3533 | fichas/tc/2026-02.md |
 | art. 11, § 5º | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 11, § 5º | termo-compromisso | 19957.009408/2025-32 | 2026-06-30 | aceito | cvm-col-20260630-d3547 | fichas/tc/2026-02.md |
 | art. 11, § 5º | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 11, § 5º | termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
+| art. 11, § 5º | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 11, § 5º | decisao-antiga | — | 1998-01-09 | — | cvm-dec-1998-0001 | fichas/decisoes-antigas/1998-15.md |
 | art. 11, § 5º | decisao-antiga | — | 1999-01-29 | — | cvm-dec-1999-0001 | fichas/decisoes-antigas/1999-28.md |
 | art. 11, § 5º | decisao-antiga | — | 2000-01-07 | — | cvm-dec-2000-0001 | fichas/decisoes-antigas/2000-30.md |
@@ -9837,11 +9890,12 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.007976/2020-94 | 2025-12-02 | rejeitado | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 5º, inciso I | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.001811/2025-13 | 2026-02-03 | rejeitado | cvm-col-20260203-d3441 | fichas/tc/2026-01.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.006709/2021-81 | 2026-03-24 | rejeitado | cvm-col-20260324-d2718 | fichas/tc/2026-01.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
@@ -9857,7 +9911,17 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.011252/2025-50 | 2026-06-23 | rejeitado | cvm-col-20260623-d3533 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.009408/2025-32 | 2026-06-30 | aceito | cvm-col-20260630-d3547 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso I | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso I | termo-compromisso | 19957.006870/2026-69 | 2026-11-03 | rejeitado | cvm-col-20261103-d3651 | fichas/tc/2026-03.md |
 | art. 11, § 5º, inciso I | decisao-antiga | — | 1999-01-29 | — | cvm-dec-1999-0001 | fichas/decisoes-antigas/1999-28.md |
 | art. 11, § 5º, inciso I | pas | RJ2002/1822 | 2005-05-06 | condenacao | cvm-pas-rj2002-1822 | fichas/pas/2005-07.md |
 | art. 11, § 5º, inciso I | pas | 19957.006332/2019-45 | 2022-12-22 | condenacao | cvm-pas-19957-006332-2019-45 | fichas/pas/2022-13.md |
@@ -10523,11 +10587,12 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.007976/2020-94 | 2025-12-02 | rejeitado | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 5º, inciso II | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.001811/2025-13 | 2026-02-03 | rejeitado | cvm-col-20260203-d3441 | fichas/tc/2026-01.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.006709/2021-81 | 2026-03-24 | rejeitado | cvm-col-20260324-d2718 | fichas/tc/2026-01.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
@@ -10544,7 +10609,17 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.011252/2025-50 | 2026-06-23 | rejeitado | cvm-col-20260623-d3533 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.009408/2025-32 | 2026-06-30 | aceito | cvm-col-20260630-d3547 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | art. 11, § 5º, inciso II | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.010124/2025-99 | 2026-10-27 | outro | cvm-col-20261027-d3584 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
+| art. 11, § 5º, inciso II | termo-compromisso | 19957.006870/2026-69 | 2026-11-03 | rejeitado | cvm-col-20261103-d3651 | fichas/tc/2026-03.md |
 | art. 11, § 5º, inciso II | pas | RJ2002/1822 | 2005-05-06 | condenacao | cvm-pas-rj2002-1822 | fichas/pas/2005-07.md |
 | art. 11, § 5º, inciso II | pas | 12/2001 | 2006-01-12 | condenacao | cvm-pas-12-2001 | fichas/pas/2006-01.md |
 | art. 11, § 5º, inciso II | pas | RJ2003/12406 | 2006-01-19 | condenacao | cvm-pas-rj2003-12406 | fichas/pas/2006-02.md |
@@ -11375,10 +11450,11 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 6º | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 6º | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 6º | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 6º | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 6º | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 6º | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 6º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 6º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 6º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 6º | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 11, § 6º | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
 | art. 11, § 6º | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
@@ -11386,6 +11462,7 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 6º | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
 | art. 11, § 6º | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
 | art. 11, § 6º | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+| art. 11, § 6º | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 11, § 6º | pas | RJ2016/5733 | 2019-12-03 | parcial | cvm-pas-rj2016-5733 | fichas/pas/2019-21.md |
 | art. 11, § 6º | pas | 19957.016074/2024-72 | 2025-10-21 | condenacao | cvm-pas-19957-016074-2024-72 | fichas/pas/2025-08.md |
 | art. 11, § 6º | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
@@ -11747,10 +11824,11 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 7º | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 7º | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 7º | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 7º | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 7º | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 7º | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 7º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 7º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 7º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 7º | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 11, § 7º | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
 | art. 11, § 7º | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
@@ -12250,10 +12328,11 @@ Citada sem dispositivo identificado (14994)
 | art. 11, § 8º | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 11, § 8º | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 11, § 8º | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
+| art. 11, § 8º | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 11, § 8º | termo-compromisso | 19957.003588/2023-87 | 2025-12-02 | aceito | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | art. 11, § 8º | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 11, § 8º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 11, § 8º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 11, § 8º | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 11, § 8º | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
 | art. 11, § 8º | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
 | art. 11, § 8º | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
@@ -12433,10 +12512,18 @@ Citada sem dispositivo identificado (14994)
 | art. 12 | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
 | art. 12 | pas | 19957.005017/2025-49 | 2026-08-26 | — | cvm-pas-19957-005017-2025-49 | fichas/pas/2026-04.md |
 | art. 12 | pas | 19957.005514/2025-47 | 2026-06-02 | condenacao | cvm-pas-19957-005514-2025-47 | fichas/pas/2026-01.md |
+| art. 12 | pas | 19957.007218/2020-76 | 2026-12-03 | parcial | cvm-pas-19957-007218-2020-76 | fichas/pas/2026-08.md |
 | art. 12 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
+| art. 12 | pas | 19957.008474/2025-95 | 2026-12-15 | condenacao | cvm-pas-19957-008474-2025-95 | fichas/pas/2026-09.md |
+| art. 12 | pas | 19957.010747/2019-13 | 2026-12-03 | parcial | cvm-pas-19957-010747-2019-13 | fichas/pas/2026-08.md |
 | art. 12 | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
+| art. 12 | pas | 19957.010958/2018-75 | 2026-11-10 | parcial | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
+| art. 12 | pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |
 | art. 12 | pas | 19957.011331/2025-61 | 2026-07-28 | condenacao | cvm-pas-19957-011331-2025-61 | fichas/pas/2026-03.md |
+| art. 12 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |
 | art. 12 | pas | 19957.013932/2025-16 | 2026-08-25 | condenacao | cvm-pas-19957-013932-2025-16 | fichas/pas/2026-03.md |
+| art. 12 | pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
+| art. 12 | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 
 ## art. 13
 
@@ -12877,6 +12964,7 @@ Citada sem dispositivo identificado (14994)
 | art. 16 | pas | 19957.005524/2022-30 | 2024-07-16 | condenacao | cvm-pas-19957-005524-2022-30 | fichas/pas/2024-10.md |
 | art. 16 | pas | 19957.007254/2021-11 | 2024-03-05 | parcial | cvm-pas-19957-007254-2021-11 | fichas/pas/2024-02.md |
 | art. 16 | pas | 19957.005726/2025-24 | 2025-12-18 | absolvicao | cvm-pas-19957-005726-2025-24 | fichas/pas/2025-12.md |
+| art. 16 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |
 | art. 16, inciso I | acordao-crsfn | SP2003/0446 | 2009-02-16 | condenacao | crsfn-6188 | fichas/crsfn/2009-01.md |
 | art. 16, inciso I | decisao-colegiado | 19957.000238/2019-82 | 2020-12-22 | conhecimento | cvm-col-20201222-d1665 | fichas/colegiado/2020-21.md |
 | art. 16, inciso I | termo-compromisso | 19957.001049/2020-61 | 2021-05-18 | aceito | cvm-col-20210518-d2168 | fichas/tc/2021-03.md |
@@ -13259,7 +13347,7 @@ Citada sem dispositivo identificado (14994)
 | art. 19 | termo-compromisso | 19957.006709/2021-81 | 2026-03-24 | rejeitado | cvm-col-20260324-d2718 | fichas/tc/2026-01.md |
 | art. 19 | decisao-colegiado | 19957.015252/2025-29 | 2026-04-01 | parcial | cvm-col-20260401-d3475 | fichas/colegiado/2026-02.md |
 | art. 19 | termo-compromisso | 19957.005922/2025-07 | 2026-05-19 | rejeitado | cvm-col-20260519-d3522 | fichas/tc/2026-01.md |
-| art. 19 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 19 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 19 | decisao-antiga | — | 1986-01-13 | — | cvm-dec-1986-0001 | fichas/decisoes-antigas/1986-07.md |
 | art. 19 | decisao-antiga | — | 1987-01-06 | — | cvm-dec-1987-0001 | fichas/decisoes-antigas/1987-08.md |
 | art. 19 | decisao-antiga | — | 1988-01-08 | — | cvm-dec-1988-0001 | fichas/decisoes-antigas/1988-07.md |
@@ -13349,6 +13437,7 @@ Citada sem dispositivo identificado (14994)
 | art. 19 | pas | 19957.009486/2023-75 | 2025-08-26 | parcial | cvm-pas-19957-009486-2023-75 | fichas/pas/2025-07.md |
 | art. 19 | pas | 19957.012104/2022-18 | 2025-08-12 | condenacao | cvm-pas-19957-012104-2022-18 | fichas/pas/2025-07.md |
 | art. 19 | pas | 19957.005810/2024-67 | 2026-10-02 | — | cvm-pas-19957-005810-2024-67 | fichas/pas/2026-05.md |
+| art. 19 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |
 | art. 19 | pas | 19957.013932/2025-16 | 2026-08-25 | condenacao | cvm-pas-19957-013932-2025-16 | fichas/pas/2026-03.md |
 | art. 19, inciso I | decisao-colegiado | 19957.011454/2017-91 | 2017-12-19 | outro | cvm-col-20171219-d0882 | fichas/colegiado/2017-20.md |
 | art. 19, inciso IX | pas | RJ2016/8381; 19957.008445/2016-32 | 2020-02-18 | condenacao | cvm-pas-19957-008445-2016-32 | fichas/pas/2020-01.md |
@@ -13797,7 +13886,7 @@ Citada sem dispositivo identificado (14994)
 | art. 21 | decisao-colegiado | 19957.014007/2022-51 | 2023-01-17 | — | cvm-col-20230117-d2788 | fichas/colegiado/2023-02.md |
 | art. 21 | decisao-colegiado | 19957.012051/2023-16 | 2024-01-16 | nao-provido | cvm-col-20240116-d2998 | fichas/colegiado/2024-01.md |
 | art. 21 | decisao-colegiado | 19957.001691/2025-54 | 2025-09-16 | provido | cvm-col-20250916-d3313 | fichas/colegiado/2025-09.md |
-| art. 21 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 21 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 21 | decisao-antiga | — | 1991-01-04 | — | cvm-dec-1991-0001 | fichas/decisoes-antigas/1991-08.md |
 | art. 21 | decisao-antiga | — | 1992-01-02 | — | cvm-dec-1992-0001 | fichas/decisoes-antigas/1992-12.md |
 | art. 21 | decisao-antiga | — | 1998-01-09 | — | cvm-dec-1998-0001 | fichas/decisoes-antigas/1998-15.md |
@@ -13847,6 +13936,7 @@ Citada sem dispositivo identificado (14994)
 | art. 21, § 1º | pas | 19957.004286/2022-45 | 2023-12-21 | condenacao | cvm-pas-19957-004286-2022-45 | fichas/pas/2023-18.md |
 | art. 21, § 2º | decisao-colegiado | 19957.003411/2019-02 | 2019-04-09 | conhecimento | cvm-col-20190409-d1284 | fichas/colegiado/2019-06.md |
 | art. 21, § 2º | decisao-colegiado | 19957.003410/2019-50 | 2019-04-09 | conhecimento | cvm-col-20190409-d1285 | fichas/colegiado/2019-06.md |
+| art. 21, § 2º | decisao-colegiado | 19957.016195/2026-86 | 2026-10-27 | deferido | cvm-col-20261027-d3644 | fichas/colegiado/2026-04.md |
 | art. 21, § 3º | acordao-crsfn | – | 2007-04-25 | parcial | crsfn-5532 | fichas/crsfn/2007-01.md |
 | art. 21, § 3º | acordao-crsfn | 04/2012 | 2018-12-11 | parcial | crsfn-14227 | fichas/crsfn/2018-10.md |
 | art. 21, § 3º | decisao-colegiado | SP2006/0180 | 2007-08-14 | provido | cvm-col-20070814-d02 | fichas/colegiado/2007-14.md |
@@ -14007,6 +14097,7 @@ Citada sem dispositivo identificado (14994)
 | art. 23 | acordao-crsfn | 19957.001127/2024-51 | 2025-07-15 | condenacao | crsfn-19957-001127-2024-51 | fichas/crsfn/2025-04.md |
 | art. 23 | acordao-crsfn | 19957.002296/2020-84 | 2025-07-16 | condenacao | crsfn-19957-002296-2020-84 | fichas/crsfn/2025-05.md |
 | art. 23 | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
+| art. 23 | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 23 | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | art. 23 | decisao-colegiado | RJ2002/3792 | 2003-04-08 | provido | cvm-col-20030408-d01 | fichas/colegiado/2003-04.md |
 | art. 23 | decisao-colegiado | — | 2004-03-09 | outro | cvm-col-20040309-d07 | fichas/colegiado/2004-03.md |
@@ -14204,9 +14295,12 @@ Citada sem dispositivo identificado (14994)
 | art. 23 | pas | 19957.004453/2025-09 | 2026-10-21 | — | cvm-pas-19957-004453-2025-09 | fichas/pas/2026-05.md |
 | art. 23 | pas | 19957.005514/2025-47 | 2026-06-02 | condenacao | cvm-pas-19957-005514-2025-47 | fichas/pas/2026-01.md |
 | art. 23 | pas | 19957.007774/2025-57 | 2026-05-26 | condenacao | cvm-pas-19957-007774-2025-57 | fichas/pas/2026-01.md |
+| art. 23 | pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |
+| art. 23 | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | art. 23, inciso I | decisao-colegiado | 04/2016 | 2020-06-09 | outro | cvm-col-20200609-d1115 | fichas/colegiado/2020-09.md |
 | art. 23, § 1º | acordao-crsfn | RJ2016/7995 | 2021-09-15 | absolvicao | crsfn-10372-100112-2020-47 | fichas/crsfn/2021-04.md |
 | art. 23, § 1º | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
+| art. 23, § 1º | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 23, § 1º | acordao-crsfn | 19957.015425/2024-28 | 2026-09-15 | condenacao | crsfn-19957-015425-2024-28 | fichas/crsfn/2026-03.md |
 | art. 23, § 1º | termo-compromisso | 35/00 | 2004-08-24 | rejeitado | cvm-col-20040824-d01 | fichas/tc/2004-01.md |
 | art. 23, § 1º | termo-compromisso | 19957.003158/2020-12 | 2023-04-18 | rejeitado | cvm-col-20230418-d2837 | fichas/tc/2023-03.md |
@@ -14345,6 +14439,7 @@ Citada sem dispositivo identificado (14994)
 | art. 27-C | acordao-crsfn | 06/2007 | 2025-09-16 | outro | crsfn-10372-100181-2020-51-2 | fichas/crsfn/2025-05.md |
 | art. 27-C | acordao-crsfn | 06/2007 | 2025-02-12 | parcial | crsfn-10372-100181-2020-51 | fichas/crsfn/2025-01.md |
 | art. 27-C | acordao-crsfn | 19957.009395/2021-78 | 2025-11-02 | condenacao | crsfn-19957-009395-2021-78 | fichas/crsfn/2025-06.md |
+| art. 27-C | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 27-C | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |
 | art. 27-C | termo-compromisso | 19957.001903/2015-21; 02/2014 | 2017-10-17 | rejeitado | cvm-col-20171017-d0718 | fichas/tc/2017-05.md |
 | art. 27-C | termo-compromisso | 19957.005390/2017-90; 19957.005388/2017-11; 19957.001225/2018-40 | 2018-09-25 | rejeitado | cvm-col-20180925-d1168 | fichas/tc/2018-05.md |
@@ -14364,6 +14459,7 @@ Citada sem dispositivo identificado (14994)
 | art. 27-C | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | art. 27-C | termo-compromisso | 19957.007976/2020-94 | 2025-12-02 | rejeitado | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
 | art. 27-C | termo-compromisso | 19957.008954/2024-75 | 2026-06-23 | outro | cvm-col-20260623-d3203 | fichas/tc/2026-01.md |
+| art. 27-C | termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
 | art. 27-C | pas | RJ2005/7389 | 2006-10-10 | parcial | cvm-pas-rj2005-7389 | fichas/pas/2006-20.md |
 | art. 27-C | pas | SP2007/0114 | 2008-09-23 | parcial | cvm-pas-sp2007-0114 | fichas/pas/2008-06.md |
 | art. 27-C | pas | 13/2005 | 2012-06-25 | parcial | cvm-pas-13-2005 | fichas/pas/2012-02.md |
@@ -14421,6 +14517,7 @@ Citada sem dispositivo identificado (14994)
 | art. 27-D | acordao-crsfn | RJ2015/13651 | 2021-06-14 | parcial | crsfn-10372-100002-2019-41 | fichas/crsfn/2021-01.md |
 | art. 27-D | acordao-crsfn | 19957.007486/2018-73; RJ2018/4967 | 2023-09-12 | parcial | crsfn-10372-100170-2021-51 | fichas/crsfn/2023-07.md |
 | art. 27-D | acordao-crsfn | 19957.007727/2018-84 | 2025-05-14 | absolvicao | crsfn-10372-000162-2024-59 | fichas/crsfn/2025-03.md |
+| art. 27-D | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 27-D | termo-compromisso | 22/2004 | 2007-01-30 | rejeitado | cvm-col-20070130-d02 | fichas/tc/2007-01.md |
 | art. 27-D | decisao-colegiado | 02/2003 | 2007-04-17 | nao-provido | cvm-col-20070417-d09 | fichas/colegiado/2007-06.md |
 | art. 27-D | decisao-colegiado | 02/2003 | 2007-07-31 | conhecimento | cvm-col-20070731-d02 | fichas/colegiado/2007-14.md |
@@ -14504,8 +14601,10 @@ Citada sem dispositivo identificado (14994)
 | art. 27-E | acordao-crsfn | 19957.004040/2020-10 | 2024-10-09 | condenacao | crsfn-10372-000071-2024-13 | fichas/crsfn/2024-07.md |
 | art. 27-E | acordao-crsfn | 19957.012126/2022-70 | 2024-02-07 | condenacao | crsfn-10372-100127-2023-58 | fichas/crsfn/2024-01.md |
 | art. 27-E | acordao-crsfn | 19957.003158/2020-12 | 2025-09-16 | condenacao | crsfn-19957-003158-2020-12 | fichas/crsfn/2025-05.md |
+| art. 27-E | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 27-E | acordao-crsfn | 19957.009288/2019-25 | 2026-03-17 | parcial | crsfn-10372-000113-2024-16 | fichas/crsfn/2026-01.md |
 | art. 27-E | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |
+| art. 27-E | acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-05.md |
 | art. 27-E | decisao-colegiado | RJ2002/3227 | 2004-06-24 | nao-provido | cvm-col-20040624-d09 | fichas/colegiado/2004-07.md |
 | art. 27-E | decisao-colegiado | RJ2001/9445; RJ2002/2418; RJ2003/1813 | 2004-10-25 | outro | cvm-col-20041025-d02 | fichas/colegiado/2004-12.md |
 | art. 27-E | termo-compromisso | RJ2006/1216 | 2006-08-29 | rejeitado | cvm-col-20060829-d05 | fichas/tc/2006-04.md |
@@ -14995,6 +15094,8 @@ Citada sem dispositivo identificado (14994)
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | acordao-crsfn | 19957.013886/2022-02 | 2026-08-11 | parcial | crsfn-19957-013886-2022-02 | fichas/crsfn/2026-03.md |
 | decisao-colegiado | 19957.006296/2026-49 | 2026-04-20 | indeferido | cvm-col-20260420-d3523 | fichas/colegiado/2026-02.md |
 | acordao-crsfn | 19957.004415/2016-57 | 2026-04-08 | condenacao | crsfn-10372-100149-2023-18 | fichas/crsfn/2026-02.md |

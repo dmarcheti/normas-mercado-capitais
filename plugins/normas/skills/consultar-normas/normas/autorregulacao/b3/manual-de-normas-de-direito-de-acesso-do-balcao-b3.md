@@ -3,7 +3,7 @@ id: b3-manual-de-normas-de-direito-de-acesso-do-balcao-b3
 orgao: b3
 tipo: manual
 numero:
-data: 2026-07-20
+data: 2026-11-16
 publicacao_dou:
 ementa: Manual de Normas de Direito de Acesso do Balcão B3
 situacao: vigente
@@ -11,12 +11,12 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/3B/E6/EB/84/4818F910FC0436F9AC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2020072026%20-%20sem%20marcas.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/3B/E6/EB/84/4818F910FC0436F9AC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2020072026%20-%20sem%20marcas.pdf
-sha256_fonte: 62c6209c2818019ebde6c3022faefe099153ba0ebdace2090998994715fd4ebc
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (versão de 2026-07-20), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/9B/22/99/EC/716E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2016112026%20-%20sem%20marcas.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/9B/22/99/EC/716E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2016112026%20-%20sem%20marcas.pdf
+sha256_fonte: b6f36f71edd41e6f8121adeb8d6bdefdff940563bc9aaea66bb75f30f84c322a
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (versão de 2026-11-16), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -30,7 +30,7 @@ ACESSO DO
 
 BALCÃO B3
 
-VERSÃO – 20/julho/2026
+VERSÃO – 16/novembro/2026
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -40,137 +40,135 @@ MANUAL DE NORMAS DE DIREITO DE ACESSO DO BALCÃO B3
 
 REGISTRO DE VERSÕES
 
-3
+4
 
-__________________________________________________
+_____________________________________________________
 
 CAPÍTULO I – DO OBJETIVO
 
-4
+5
 
-_______________________________________________
+________________________________________________
 
-CAPÍTULO II – DAS DEFINIÇÕES ___________________________________________
+CAPÍTULO II – DAS DEFINIÇÕES _____________________________________________
 
-4
+5
 
 CAPÍTULO III – DOS TIPOS DE DIREITO DE ACESSO
 
-4
+5
 
-________________________
+___________________________
 
-CAPÍTULO IV – DOS PROCEDIMENTOS PARA SOLICITAÇÃO DE DIREITO DE
+CAPÍTULO IV – DOS PROCEDIMENTOS PARA SOLICITAÇÃO DE DIREITO DE ACESSO
 
-ACESSO
+9
 
-8
-
-__________________________________________________________________
+__________________________________________________________________________
 
 CAPÍTULO V – DA INDICAÇÃO DE PARTICIPANTE PARA PRESTAR SERVIÇO NO
 
 ÂMBITO DO BALCÃO B3
 
-10
+11
 
-__________________________________________________
+___________________________________________________
 
-Seção I – Da indicação de Agente de Pagamento ________________________________
-
-10
-
-Seção II – Da indicação de Agente de Cálculo ___________________________________
-
-10
-
-Seção III – Da indicação de Acelerador _________________________________________
-
-10
-
-Seção IV – Da indicação de Digitador e de Administrador de Custódia ____________
+Seção I – Da indicação de Agente de Pagamento _________________________________
 
 11
 
-Seção V – Da indicação de Banco Liquidante ___________________________________
+Seção II – Da indicação de Agente de Cálculo ____________________________________
 
-13
+12
 
-Seção VI – Da indicação de Agente de Liquidação _______________________________
+Seção III – Da indicação de Acelerador __________________________________________
 
-14
+12
 
-Seção VII – Da indicação de Banco Mandatário, de Instituição Liquidante de Emissão,
+Seção IV – Da indicação de Digitador e de Administrador de Custódia _____________
 
-de Instituição Mandatária, de Custodiante do Emissor, de Custodiante do Investidor e
+12
 
-de Escriturador
-
-15
-
-_______________________________________________________________
-
-CAPÍTULO VI – DA ABERTURA DE CONTA
+Seção V – Da indicação de Banco Liquidante _____________________________________
 
 15
 
-_________________________________
+Seção VI – Da indicação de Agente de Liquidação ________________________________
 
-Seção I – Das Contas e Subcontas do Balcão B3
+16
 
-15
+Seção VII – Da indicação de Banco Mandatário, de Instituição Liquidante de Emissão, de
 
-________________________________
+Instituição Mandatária, de Custodiante do Emissor, de Custodiante do Investidor e de
 
-Seção II – Da Abertura de Conta para Participante e de Conta e de Subconta para
-
-Cliente
+Escriturador
 
 17
 
-_______________________________________________________________________
+__________________________________________________________________
+
+CAPÍTULO VI – DA ABERTURA DE CONTA
+
+18
+
+___________________________________
+
+Seção I – Das Contas e Subcontas do Balcão B3
+
+18
+
+__________________________________
+
+Seção II – Da Abertura de Conta para Participante e de Conta e de Subconta para Cliente
+
+19
+
+______________________________________________________________________________
 
 CAPÍTULO VII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE GESTOR POR
 
-PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO
+PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-DO BALCÃO B3 PARA GESTOR
+BALCÃO B3 PARA GESTOR
 
-23
+26
 
-___________________________________________
+________________________________________________
 
-CAPÍTULO VIII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE DIGITADOR
+CAPÍTULO VIII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE DIGITADOR POR
 
-POR PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE
+PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-NEGOCIAÇÃO DO BALCÃO B3 OU COM DIREITO DE ACESSO À PLATAFORMA
+BALCÃO B3 OU COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-DE NEGOCIAÇÃO DO BALCÃO B3 PARA GESTOR _________________________
+BALCÃO B3 PARA GESTOR
 
-23
+27
+
+________________________________________________
 
 CAPÍTULO IX – DO CREDENCIAMENTO, DA SUBSTITUIÇÃO E DO
 
 DESCREDENCIAMENTO DE USUÁRIO
 
-24
+28
 
-_____________________________________
+_______________________________________
 
-CAPÍTULO X – DA EXTINÇÃO DA PRESTAÇÃO DE SERVIÇO POR PARTICIPANTE
+CAPÍTULO X – DA EXTINÇÃO DA PRESTAÇÃO DE SERVIÇO POR PARTICIPANTE 28
 
-25
+CAPÍTULO XI – DA DOCUMENTAÇÃO _______________________________________
 
-_________________________________________________________________________
+29
 
-CAPÍTULO XI – DA DOCUMENTAÇÃO ______________________________________
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-25
+CAPÍTULO XII – DAS DISPOSIÇÕES FINAIS __________________________________
 
-CAPÍTULO XII – DAS DISPOSIÇÕES FINAIS ________________________________
+29
 
-26
+3
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -178,11 +176,11 @@ REGISTRO DE VERSÕES
 
 (a partir de 02/05/2019)
 
-Número da
+1 01/07/2019 2 16/09/2019 3 03/08/2020 4 21/12/2020 5 01/02/2021 Número da
 
 alteração
 
-Data de entrada em
+31/07/2023 11/03/2024 02/05/2024 Data de entrada em
 
 vigor do normativo
 
@@ -190,15 +188,15 @@ Ofício Circular que divulgou a
 
 alteração normativa*
 
-1 01/07/2019 045/2019-PRE
+045/2019-PRE
 
-2 16/09/2019 063/2019-PRE
+063/2019-PRE
 
-3 03/08/2020 091/2020-PRE
+091/2020-PRE
 
-4 21/12/2020 181/2020-PRE
+181/2020-PRE
 
-5 01/02/2021 005/2021-PRE
+005/2021-PRE
 
 6 09/03/2022 029/2022-PRE
 
@@ -208,11 +206,11 @@ alteração normativa*
 
 9 12/06/2023 089/2023-PRE
 
-10 31/07/2023 127/2023-PRE
+10 127/2023-PRE
 
-10 11/03/2024 029/2024-PRE
+10 029/2024-PRE
 
-11 02/05/2024 063/2024-PRE
+11 063/2024-PRE
 
 12 08/07/2024 088/2024-PRE
 
@@ -224,9 +222,11 @@ alteração normativa*
 
 16 20/07/2025 014/2026-VPE
 
+17 16/11/2026 024/2026-VPE
+
 *Ofício Circular por meio do qual a alteração foi divulgada.
 
-3
+4
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -284,11 +284,11 @@ V - ao Subsistema de Registro para registro de Unidades de Recebíveis;
 
 VI - ao Módulo de Derivativos Realizados no Exterior;
 
+5
+
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-VII - para Consulta aos Subsistemas de Registro e de Depósito
-
-Centralizado;
+VII - para Consulta aos Subsistemas de Registro e de Depósito Centralizado;
 
 VIII - à Plataforma de Negociação do Balcão B3;
 
@@ -296,19 +296,19 @@ IX - à Plataforma de Negociação do Balcão B3 para Gestor;
 
 X - para Sistema Externo.
 
-§1º – O Vice-Presidente de Operações – Emissores, Depositária e Balcão poderá
+§1º – O Vice-Presidente de Operações – Emissores, Depositária e Balcão poderá permitir
 
-permitir a um não Participante, bem como a Participante que não tenha o Direito de
+a um não Participante, bem como a Participante que não tenha o Direito de Acesso
 
-Acesso referido no inciso VII ou no inciso VIII, realizar leilão no Módulo de Negociação
+referido no inciso VII ou no inciso VIII, realizar leilão no Módulo de Negociação por
 
-por Leilão, integrante de Plataforma específica para esta atividade, desde que o
+Leilão, integrante de Plataforma específica para esta atividade, desde que o interessado
 
-interessado atenda às condições estabelecidas pela B3 para cada leilão.
+atenda às condições estabelecidas pela B3 para cada leilão.
 
-§2º – A B3 informa a realização de leilão, bem como as regras e os procedimentos a
+§2º – A B3 informa a realização de leilão, bem como as regras e os procedimentos a ele
 
-ele aplicáveis, por meio de Ofício Circular.
+aplicáveis, por meio de Ofício Circular.
 
 Artigo 4º
 
@@ -320,9 +320,9 @@ I - pessoa jurídica, de qualquer natureza, residente no Brasil;
 
 II - investidor não-residente;
 
-III - fundo de investimento constituído sob a forma de condomínio aberto ou
+III - fundo de investimento constituído sob a forma de condomínio aberto
 
-fechado com estrutura de classe única;
+ou fechado com estrutura de classe única;
 
 IV - classe de cotas de fundos de investimento com estrutura de
 
@@ -336,9 +336,7 @@ Parágrafo único – O Direito de Acesso referido neste Artigo permite ao seu d
 
 observado o disposto no Regulamento do Balcão B3 efetuar Lançamentos e consultas
 
-nos Subsistemas de Registro, de Depósito Centralizado e de Compensação e
-
-Liquidação.
+nos Subsistemas de Registro, de Depósito Centralizado e de Compensação e Liquidação.
 
 Artigo 5º
 
@@ -346,19 +344,21 @@ O Direito de Acesso aos Subsistemas de Registro, de Depósito Centralizado e de
 
 Compensação e Liquidação, de Forma Restrita, pode ser solicitado por:
 
+6
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 I - fundo de investimento constituído sob a forma de condomínio fechado
 
 com estrutura de classe única, exclusivamente para Lançamentos e
 
 consultas relativos às Cotas de sua emissão;
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 II - classe de cotas de fundos de investimento com estrutura de
 
-multiclasses, exclusivamente para Lançamentos e consultas relativos
+multiclasses, exclusivamente para Lançamentos e consultas relativos às
 
-às Cotas de sua emissão; ou
+Cotas de sua emissão; ou
 
 III - emissor de debênture, de certificado de investimento audiovisual, de
 
@@ -390,9 +390,9 @@ Liquidação Financeira pode ser solicitado por:
 
 I - pessoa jurídica, de qualquer natureza, residente no Brasil;
 
-II - fundo de investimento constituído sob a forma de condomínio aberto ou
+II - fundo de investimento constituído sob a forma de condomínio aberto
 
-fechado com estrutura de classe única;
+ou fechado com estrutura de classe única;
 
 III - classe de cotas de fundos de investimento com estrutura de
 
@@ -410,27 +410,29 @@ Liquidação Financeira.
 
 Artigo 8º
 
-O Direito de Acesso ao Subsistema de Registro para registro de Unidades de
+O Direito de Acesso ao Subsistema de Registro para registro de Unidades de Recebíveis
 
-Recebíveis pode ser solicitado por:
+pode ser solicitado por:
+
+7
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 I - pessoa jurídica, de qualquer natureza, residente no Brasil;
 
-II - fundo de investimento constituído sob a forma de condomínio aberto ou
+II - fundo de investimento constituído sob a forma de condomínio aberto
 
-fechado com estrutura de classe única; ou
+ou fechado com estrutura de classe única; ou
 
 III - classe de cotas de fundos de investimento com estrutura de
 
 multiclasses.
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 §1º – O Direito de Acesso referido neste artigo permite ao seu detentor, observado o
 
-disposto no Regulamento do Balcão B3, efetuar Lançamentos e consultas no
+disposto no Regulamento do Balcão B3, efetuar Lançamentos e consultas no Subsistema
 
-Subsistema de Registro exclusivamente em relação às Unidades de Recebíveis.
+de Registro exclusivamente em relação às Unidades de Recebíveis.
 
 §2º – A Entidade Registradora não Participante terá acesso ao Subsistema de Registro
 
@@ -438,11 +440,11 @@ por meio de interoperabilidade.
 
 Artigo 9º
 
-O Direito de Acesso ao Módulo de Derivativos Realizados no Exterior pode ser
+O Direito de Acesso ao Módulo de Derivativos Realizados no Exterior pode ser solicitado
 
-solicitado por sociedade corretora de câmbio, e permite ao seu detentor efetuar
+por qualquer Participante e permite ao seu detentor efetuar Lançamentos e consultas
 
-Lançamentos e consultas exclusivamente nesse Módulo.
+exclusivamente nesse Módulo.
 
 Artigo 10
 
@@ -464,9 +466,9 @@ Fundo, assim como dos Ativos integrantes da sua carteira; ou
 
 III - Participante que utilize os serviços de Administrador de Custódia de
 
-Terceiros ou de Digitador, para consulta das suas operações e dos
+Terceiros ou de Digitador, para consulta das suas operações e dos seus
 
-seus Ativos.
+Ativos.
 
 Artigo 11
 
@@ -475,6 +477,10 @@ O Direito de Acesso à Plataforma de Negociação do Balcão B3 somente pode ser
 solicitado por Participante detentor de Direito de Acesso aos Subsistemas de Registro,
 
 de Depósito Centralizado e de Compensação e Liquidação.
+
+8
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Parágrafo único – O Direito de Acesso referido neste Artigo permite ao seu detentor,
 
@@ -492,13 +498,11 @@ para os Participantes que utilizem seus serviços.
 
 Parágrafo único – O Direito de Acesso referido neste Artigo permite ao Gestor efetuar
 
-Lançamentos e consultas nos subsistemas integrantes da Plataforma de Negociação
+Lançamentos e consultas nos subsistemas integrantes da Plataforma de Negociação do
 
-do Balcão B3 para os Participantes para os quais atue como Gestor.
+Balcão B3 para os Participantes para os quais atue como Gestor.
 
 Artigo 13
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 O Direito de Acesso para Sistema Externo pode ser solicitado somente por Sistemas
 
@@ -522,9 +526,9 @@ Sistema do Balcão B3, observados os requisitos estabelecidos pela
 
 regulamentação em vigor e/ou especificidades acordadas entre a B3 e
 
-o(s) respectivo(s) Sistema(s) Externo(s) por meio de documento
+o(s) respectivo(s) Sistema(s) Externo(s) por meio de documento próprio;
 
-próprio; e
+e
 
 II - a acordo de interoperabilidade.
 
@@ -538,21 +542,23 @@ ACESSO
 
 Artigo 14
 
+9
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O interessado em obter o Direito de Acesso deve cumprir os seguintes procedimentos:
 
-I - efetuar solicitação formal ao Vice-Presidente de Operações –
+I - efetuar solicitação formal ao Vice-Presidente de Operações – Emissores,
 
-Emissores, Depositária e Balcão;
+Depositária e Balcão;
 
-II - apresentar a documentação requerida pela B3 no Manual de
+II - apresentar a documentação requerida pela B3 no Manual de Operações
 
-Operações – Cadastro de Participantes;
+– Cadastro de Participantes;
 
 III - comprovar a regularidade da sua situação jurídico societária nas juntas
 
-comerciais e de sua inscrição no Cadastro Nacional de Pessoa
-
-Jurídica;
+comerciais e de sua inscrição no Cadastro Nacional de Pessoa Jurídica;
 
 IV - indicar diretor estatutário, tecnicamente qualificado, responsável pelos
 
@@ -560,23 +566,21 @@ atos a serem praticados:
 
 a) no Subsistema de Registro ou no Subsistema de Depósito
 
-Centralizado, no caso dos Direitos de Acesso referidos nos
+Centralizado, no caso dos Direitos de Acesso referidos nos incisos
 
-incisos I, II, VI - ou X do Artigo 3º;
+I, II, VI - ou X do Artigo 3º;
 
 b) no Subsistema de Registro, no caso dos Direitos de Acesso
 
 referidos nos incisos III, IV , V - ou X do Artigo 3º;
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 c) no Subsistema de Compensação e Liquidação, no caso dos
 
 Direitos de Acesso referidos nos incisos I, II ou X do Artigo 3º; ou
 
-d) na Plataforma de Negociação de Balcão B3, no caso do Direito
+d) na Plataforma de Negociação de Balcão B3, no caso do Direito de
 
-de Acesso referido no inciso IX - do Artigo 3º;
+Acesso referido no inciso IX - do Artigo 3º;
 
 V - manifestar, expressa e formalmente, sua irrevogável e irretratável
 
@@ -607,6 +611,10 @@ representação específica, o diretor estatutário referido no inciso IV do cap
 responsável direto pela representação do Participante, a ele incumbindo, dentre outras
 
 atividades:
+
+10
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 I - assegurar que todas as informações prestadas à B3 sejam mantidas
 
@@ -646,8 +654,6 @@ substituição perante a B3.
 
 Acesso.
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Artigo 15
 
 O Participante interessado em obter o Direito de Acesso referido no inciso VIII - do
@@ -674,13 +680,17 @@ Seção I – Da indicação de Agente de Pagamento
 
 Artigo 17
 
+11
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O Agente de Registro ou o Agente de Depósito com o Direito de Acesso referido no
 
 inciso I do Artigo 3º, que não for o Emissor do Ativo, deve atuar como Agente de
 
-Pagamento ou, nas hipóteses expressamente previstas em Manual de Normas de
+Pagamento ou, nas hipóteses expressamente previstas em Manual de Normas de Ativo,
 
-Ativo, indicar um Agente de Pagamento.
+indicar um Agente de Pagamento.
 
 Seção II – Da indicação de Agente de Cálculo
 
@@ -722,8 +732,6 @@ Acelerador, do Manual de Normas de Gestão de Garantias e/ou do Manual de
 
 Operações - Swap.
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Seção IV – Da indicação de Digitador e de Administrador de Custódia
 
 Artigo 20
@@ -739,6 +747,10 @@ I - de Digitador; e/ou
 II - de Administrador de Custódia.
 
 Artigo 21
+
+12
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 As regras para utilização dos serviços de Digitador por Participante com o Direito de
 
@@ -794,21 +806,21 @@ Os Participantes com os Direitos de Acesso referidos nos incisos III, VII - e X 
 
 Artigo 23
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 As regras relativas à utilização dos serviços de Administrador de Custódia por
 
-Participante com Direito de Acesso referido nos incisos I, II, IV e VI - do Artigo 3º são
+Participante com Direito de Acesso referido nos incisos I, II, IV e VI - do Artigo 3º são as
 
-as seguintes:
+seguintes:
 
 I - o Clube de Investimento e o Participante que seja pessoa jurídica não
 
 financeira com o Direito de Acesso referido no inciso I ou IV do Artigo
 
-3º podem utilizar os serviços de Administrador de Custódia de
+3º podem utilizar os serviços de Administrador de Custódia de Terceiros;
 
-Terceiros;
+13
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 II - o Fundo de Investimento ou a Classe de Cotas de Fundo com o Direito
 
@@ -850,9 +862,9 @@ VI - o Investidor não Residente com o Direito de Acesso referido no inciso I
 
 do Artigo 3º deve contratar o serviço de Administrador de Custódia de
 
-Investidor não Residente ou de Administrador de Custódia de
+Investidor não Residente ou de Administrador de Custódia de Terceiros;
 
-Terceiros; e
+e
 
 VII - o Gestor com Direito de Acesso referido no inciso I do Artigo 3º que
 
@@ -876,11 +888,13 @@ Lançamentos exatamente como lhes tenham sido transmitidos pelos Participantes q
 
 os contrataram, sendo responsáveis por eventuais divergências.
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 §1º – O Digitador e o Administrador de Custódia não são responsáveis pela legalidade
 
 ou regularidade dos Lançamentos que lhe tenham sido solicitados, não tendo o dever
+
+14
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 de examinar, para esses efeitos, as instruções que lhe tenham sido transmitidas pelos
 
@@ -894,9 +908,9 @@ Administrador de Custódia;
 
 Lançamento efetuado por Digitador ou por Administrador de Custódia, a BSM poderá
 
-adotar medidas de enforcement, nos termos de seu Regulamento Processual em face
+adotar medidas de enforcement, nos termos de seu Regulamento Processual em face do
 
-do Participante contratante ou, no caso de o Participante contratante ser Fundo de
+Participante contratante ou, no caso de o Participante contratante ser Fundo de
 
 Investimento ou Classe de Cotas de Fundo, em face do seu Administrador Legal,
 
@@ -922,9 +936,7 @@ O Participante com o Direito de Acesso referido no inciso I ou II do Artigo 3º,
 
 for Instituição Liquidante:
 
-I - deve indicar Banco Liquidante Principal, observado o disposto no §2º;
-
-e
+I - deve indicar Banco Liquidante Principal, observado o disposto no §2º; e
 
 II - pode indicar um ou mais Bancos Liquidantes Secundários.
 
@@ -946,13 +958,15 @@ Artigo 3º, os quais utilizam os serviços de Instituição Liquidante de
 
 Emissão, de Instituição Mandatária ou de Banco Mandatário;
 
+15
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 III - ao Gestor que atue na distribuição das cotas de fundos de investimento
 
 de que seja administrador ou gestor, observadas as normas específicas
 
 expedidas pela CVM e pela B3 relacionadas a essa atividade; e
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 IV - ao Gestor que atue exclusivamente no Registro de direitos creditórios
 
@@ -972,11 +986,9 @@ Liquidação e está condicionada à:
 
 I - entrega à B3, pelo Banco Liquidante, de documentação cadastral
 
-estabelecida no Manual de Operações – Cadastro de Participantes e
+estabelecida no Manual de Operações – Cadastro de Participantes e de
 
-de manifestação formal do Participante contratante dos seus serviços;
-
-e
+manifestação formal do Participante contratante dos seus serviços; e
 
 II - conclusão do processo de qualificação junto à B3 para esta atuação.
 
@@ -1014,11 +1026,15 @@ integrante do mesmo grupo econômico.
 
 Parágrafo único – Os tipos de obrigação que devem ser liquidadas financeiramente pelo
 
-Agente de Liquidação estão definidas no Manual de Normas do Subsistema de
+Agente de Liquidação estão definidas no Manual de Normas do Subsistema de Registro,
 
-Registro, do Subsistema de Depósito Centralizado e do Subsistema de Compensação
+16
 
-e Liquidação.
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+do Subsistema de Depósito Centralizado e do Subsistema de Compensação e
+
+Liquidação.
 
 Artigo 29
 
@@ -1028,23 +1044,19 @@ Acesso aos Subsistemas de Registro, de Depósito Centralizado e de Compensação
 
 Liquidação e está condicionada à:
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 I - entrega à B3, pelo Agente de Liquidação, da documentação cadastral
 
-estabelecida no Manual de Operações – Cadastro de Participantes e
+estabelecida no Manual de Operações – Cadastro de Participantes e de
 
-de manifestação formal do Participante contratante dos seus serviços;
-
-e
+manifestação formal do Participante contratante dos seus serviços; e
 
 II - conclusão do processo de qualificação junto à B3 para esta atuação.
 
 Seção VII – Da indicação de Banco Mandatário, de Instituição Liquidante de
 
-Emissão, de Instituição Mandatária, de Custodiante do Emissor, de Custodiante
+Emissão, de Instituição Mandatária, de Custodiante do Emissor, de Custodiante do
 
-do Investidor e de Escriturador
+Investidor e de Escriturador
 
 Artigo 30
 
@@ -1080,6 +1092,10 @@ para a emissão constará do Manual de Normas do Ativo.
 
 Artigo 31
 
+17
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O Participante que não for Custodiante do Investidor e que pretender ser titular de Valor
 
 Mobiliário Depositado ou prestar serviços para Clientes titulares de Valor Mobiliário
@@ -1097,8 +1113,6 @@ CAPÍTULO VI – DA ABERTURA DE CONTA
 Seção I – Das Contas e Subcontas do Balcão B3
 
 Artigo 32
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A B3 disponibiliza as seguintes estruturas de Contas e Subcontas no Balcão B3, cujas
 
@@ -1134,6 +1148,10 @@ g) Contas Específicas:
 
 • Conta Própria para operação compromissada retroativa;
 
+18
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 • Conta de Administração de Custódia de Investidor não
 
 Residente;
@@ -1155,8 +1173,6 @@ II - Estrutura de Subcontas:
 a) Subcontas Específicas:
 
 • Subconta Alocação; e
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 • Subconta Garantia.
 
@@ -1196,6 +1212,10 @@ títulos e valores mobiliários, que possa atuar para Cliente
 
 titular de Ativo Financeiro Depositado; e/ou
 
+19
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 • que seja instituição habilitada a atuar como integrante do
 
 sistema de distribuição, por conta própria e de terceiros, na
@@ -1206,15 +1226,15 @@ regulamentados de valores mobiliários, observadas,
 
 inclusive, as permissões e restrições para instituições
 
-financeiras e autorizadas a funcionar pelo BCB
+financeiras e autorizadas a funcionar pelo BCB estabelecidas
 
-estabelecidas pelo Conselho Monetário Nacional, que presta
+pelo Conselho Monetário Nacional, que presta serviço para
 
-serviço para Cliente titular de Valor Mobiliário Registrado
+Cliente titular de Valor Mobiliário Registrado e/ou parte de
 
-e/ou parte de Operação com Derivativo contratada sem
+Operação com Derivativo contratada sem contraparte central
 
-contraparte central garantidora;
+garantidora;
 
 b) Conta de Intermediação – para Participante com uma das
 
@@ -1230,8 +1250,6 @@ seguintes naturezas, observado o disposto no §4º:
 
 • sociedade distribuidora de títulos e valores mobiliários;
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 c) Conta de Agente de Registro – para Participante que, na forma do
 
 disposto em Norma do Balcão B3, possa atuar como Agente de
@@ -1240,17 +1258,17 @@ Registro ou como Agente de Pagamento;
 
 d) Conta de Agente de Depósito – para Participante que, na forma
 
-do disposto em Norma do Balcão B3, possa atuar como Agente
+do disposto em Norma do Balcão B3, possa atuar como Agente de
 
-de Depósito ou como Agente de Pagamento;
+Depósito ou como Agente de Pagamento;
 
-e) Conta Garantia – para todas as naturezas de Participante, exceto
+e) Conta Garantia – para todas as naturezas de Participante, exceto a
 
-a Conta Garantia utilizada no serviço de Gestão de Garantias,
+Conta Garantia utilizada no serviço de Gestão de Garantias,
 
-hipótese em que sua abertura deve ser solicitada pelo
+hipótese em que sua abertura deve ser solicitada pelo Participante,
 
-Participante, conforme o caput e o inciso IV do Artigo 35;
+conforme o caput e o inciso IV do Artigo 35;
 
 f) Conta Margem – para câmara e prestador de serviços de
 
@@ -1262,19 +1280,21 @@ ressalvadas as hipóteses referidas na alínea “b” do inciso II e no
 
 inciso III; e
 
+20
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 h) Conta Própria para Títulos a Serem Mantidos até o Vencimento –
 
-para Participante cujos órgãos reguladores facultem a
+para Participante cujos órgãos reguladores facultem a classificação
 
-classificação “Mantidos até o Vencimento” para os títulos que
+“Mantidos até o Vencimento” para os títulos que integrem suas
 
-integrem suas carteiras;
+carteiras;
 
 II - no caso de Participante com Direito de Acesso aos Subsistemas de Registro,
 
-de Depósito Centralizado e de Compensação e Liquidação, de Forma
-
-Restrita:
+de Depósito Centralizado e de Compensação e Liquidação, de Forma Restrita:
 
 a) Conta Própria – para Fundo de Investimento e Classe de Cotas
 
@@ -1292,15 +1312,15 @@ de recebíveis do agronegócio, de certificado de direitos
 
 creditórios do agronegócio e de letra financeira; e
 
-III - no caso de Participante com Direito de Acesso ao Subsistema de Registro
+III - no caso de Participante com Direito de Acesso ao Subsistema de Registro para
 
-para registro de Operações com Derivativo contratadas com contraparte
+registro de Operações com Derivativo contratadas com contraparte central
 
-central garantidora, Conta CCP;
+garantidora, Conta CCP;
 
-IV - no caso de Participante com Direito de Acesso ao Subsistema de Registro
+IV - no caso de Participante com Direito de Acesso ao Subsistema de Registro para
 
-para registro de Ativos Financeiros sem Liquidação Financeira:
+registro de Ativos Financeiros sem Liquidação Financeira:
 
 a) Conta de Cliente – para Cliente de Participante:
 
@@ -1310,21 +1330,19 @@ Operações, que possa atuar para Cliente titular de Ativo
 
 Financeiro Registrado;
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 b) Conta de Agente de Registro – para Participante que, na forma do
 
 disposto em Norma do Balcão B3, possa atuar como Agente de
 
 Registro;
 
-c) Conta Garantia – para todas as naturezas de Participante, exceto
+c) Conta Garantia – para todas as naturezas de Participante, exceto a
 
-a Conta Garantia utilizada no serviço de Gestão de Garantias,
+Conta Garantia utilizada no serviço de Gestão de Garantias,
 
-hipótese em que sua abertura deve ser solicitada pelo
+hipótese em que sua abertura deve ser solicitada pelo Participante,
 
-Participante, conforme o caput e o inciso IV do Artigo 35;
+conforme o caput e o inciso IV do Artigo 35;
 
 d) Conta Própria – para todas as naturezas de Participante,
 
@@ -1332,21 +1350,25 @@ ressalvadas as hipóteses referidas na alínea “b” do inciso II e no
 
 inciso III; e
 
+21
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 e) Conta Própria para Títulos a Serem Mantidos até o Vencimento –
 
-para Participante cujos órgãos reguladores facultem a
+para Participante cujos órgãos reguladores facultem a classificação
 
-classificação “Mantidos até o Vencimento” para os títulos que
+“Mantidos até o Vencimento” para os títulos que integrem suas
 
-integrem suas carteiras;
+carteiras;
 
-V - no caso de Participante com Direito de Acesso ao Subsistema de Registro
+V - no caso de Participante com Direito de Acesso ao Subsistema de Registro para
 
-para registro de Unidades de Recebíveis, Conta de Unidade de Recebíveis;
+registro de Unidades de Recebíveis, Conta de Unidade de Recebíveis;
 
-VI - no caso de Participante sociedade corretora de câmbio com Direito de
+VI - no caso de Participante com Direito de Acesso ao Módulo de Derivativos
 
-Acesso ao Módulo de Derivativos Realizados no Exterior:
+Realizados no Exterior:
 
 a) Conta Própria; e
 
@@ -1356,15 +1378,13 @@ b) Conta de Cliente.
 
 Conta no Balcão B3.
 
-§2º – A Conta Própria e a Conta de Cliente mantidas por sociedade corretora de
+§2º – A Conta Própria e a Conta de Cliente mantidas por Participante integrante do
 
-câmbio, referidas no inciso VI, destinam-se exclusivamente ao registro de informações
+sistema de distribuição, referidas no inciso VI -
 
-e condições relativas às operações de proteção realizadas pela sociedade e por seu
+, destinam-se exclusivamente ao registro
 
-Cliente com instituição financeira do exterior ou em bolsa estrangeira, tratadas em
-
-regulamentação expedida pelo Conselho Monetário Nacional.
+de informações e condições relativas ao ingresso de DCE.
 
 §3º – A Conta de Cliente também é automaticamente aberta para Clientes de
 
@@ -1384,8 +1404,6 @@ c) companhia hipotecária;
 
 d) sociedade de arrendamento mercantil;
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 e) sociedade de crédito, financiamento e investimento; e
 
 f) sociedade de crédito imobiliário.
@@ -1395,6 +1413,10 @@ f) sociedade de crédito imobiliário.
 Própria da câmara ou prestador de serviços de compensação e liquidação, que assume
 
 total responsabilidade por tais Ativos enquanto mantidos na referida conta.
+
+22
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 §5º – A abertura de Conta de Intermediação também pode ser solicitada por
 
@@ -1406,15 +1428,15 @@ da regulamentação em vigor, atuar na distribuição das cotas desses fundos.
 
 §6º – A abertura de Conta de Intermediação pode ser solicitada por coordenador de
 
-oferta pública de valores mobiliários, pessoa jurídica, com registro na CVM, para uso
+oferta pública de valores mobiliários, pessoa jurídica, com registro na CVM, para uso em
 
-em oferta públicas realizadas exclusivamente por meio do Módulo de Distribuição de
+oferta públicas realizadas exclusivamente por meio do Módulo de Distribuição de Ativos
 
-Ativos – MDA. §7º – A abertura de Conta CCP será instruída pelo Participante de
+– MDA. §7º – A abertura de Conta CCP será instruída pelo Participante de Registro,
 
-Registro, observando os procedimentos estabelecidos no Manual de Operações –
+observando os procedimentos estabelecidos no Manual de Operações – Cadastro de
 
-Cadastro de Participantes.
+Participantes.
 
 §8º – A Conta de Agente de Registro mantida por Gestor que atue para Classe de Cotas
 
@@ -1428,27 +1450,27 @@ de Fundo de Investimento.
 
 por conta própria e de terceiros, na negociação de valores mobiliários em mercados
 
-regulamentados de valores mobiliários, observadas, inclusive, as permissões e
+regulamentados de valores mobiliários, observadas, inclusive, as permissões e restrições
 
-restrições para instituições financeiras e autorizadas a funcionar pelo BCB
+para instituições financeiras e autorizadas a funcionar pelo BCB estabelecidas pelo
 
-estabelecidas pelo Conselho Monetário Nacional, pode prestar serviço para Cliente
+Conselho Monetário Nacional, pode prestar serviço para Cliente titular de Valor
 
-titular de Valor Mobiliário Registrado e/ou parte de Operação com Derivativo contratada
+Mobiliário Registrado e/ou parte de Operação com Derivativo contratada sem
 
-sem contraparte central garantidora e, para tanto, efetuando Lançamentos diretamente
+contraparte central garantidora e, para tanto, efetuando Lançamentos diretamente no
 
-no Sistema do Balcão B3 ou por Digitador contratado.
+Sistema do Balcão B3 ou por Digitador contratado.
 
 Artigo 34
 
 Caso o objeto do gravame seja Ativo Gravado ou Conta Gravame Universal, uma das
 
-Contas Específicas a seguir é automaticamente aberta para Participante ou para
+Contas Específicas a seguir é automaticamente aberta para Participante ou para Cliente
 
-Cliente que seja parte do correspondente Instrumento de Constituição de Gravame, por
+que seja parte do correspondente Instrumento de Constituição de Gravame, por ocasião
 
-ocasião do seu registro no Subsistema de Depósito Centralizado:
+do seu registro no Subsistema de Depósito Centralizado:
 
 I - Conta Gravame; ou
 
@@ -1464,9 +1486,11 @@ I - Conta Alocação – disponibilizada para todas as naturezas de
 
 Participante com Direito de Acesso aos Subsistemas de Registro, de
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Depósito Centralizado e de Compensação e Liquidação e com Direito
+
+23
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 de Acesso ao Subsistema de Registro para registro de Ativos
 
@@ -1498,15 +1522,15 @@ d) sociedade corretora de títulos e valores mobiliários; e
 
 e) sociedade distribuidora de títulos e valores mobiliários.
 
-III - Conta de Reserva Técnica – disponibilizada para Participante, com
+III - Conta de Reserva Técnica – disponibilizada para Participante, com uma
 
-uma das naturezas a seguir, com Direito de Acesso aos Subsistemas
+das naturezas a seguir, com Direito de Acesso aos Subsistemas de
 
-de Registro, de Depósito Centralizado, e de Compensação e
+Registro, de Depósito Centralizado, e de Compensação e Liquidação e
 
-Liquidação e com Direito de Acesso ao Subsistema de Registro para
+com Direito de Acesso ao Subsistema de Registro para registro de
 
-registro de Ativos Financeiros sem Liquidação Financeira:
+Ativos Financeiros sem Liquidação Financeira:
 
 a) entidade aberta de previdência complementar;
 
@@ -1526,21 +1550,23 @@ garantia objeto do serviço de Gestão de Garantias – disponibilizada
 
 para Participante, de qualquer natureza, com Direito de Acesso aos
 
-Subsistemas de Registro, de Depósito Centralizado e de
+Subsistemas de Registro, de Depósito Centralizado e de Compensação
 
-Compensação e Liquidação ou com Direito de Acesso ao Subsistema
+e Liquidação ou com Direito de Acesso ao Subsistema de Registro para
 
-de Registro para registro de Ativos Financeiros sem Liquidação
+24
 
-Financeira, interessado em utilizar o serviço de Gestão de Garantias;
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+registro de Ativos Financeiros sem Liquidação Financeira, interessado
+
+em utilizar o serviço de Gestão de Garantias;
 
 V - Conta Própria para operação compromissada retroativa – destinada ao
 
 registro retroativo de contratação e de liquidação antecipada de
 
 operação de Venda com Recompra de Debênture objeto de
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 distribuição pública, realizada por Participante que seja banco
 
@@ -1574,11 +1600,11 @@ f) caixa econômica; e
 
 g) sociedade de crédito, financiamento e investimento.
 
-§1º – Poderá ser permitida a abertura de Conta de Administração de Custódia para
+§1º – Poderá ser permitida a abertura de Conta de Administração de Custódia para outra
 
-outra natureza de Participante que não uma daquelas mencionadas no inciso II, desde
+natureza de Participante que não uma daquelas mencionadas no inciso II, desde que
 
-que previamente aprovada pela B3.
+previamente aprovada pela B3.
 
 §2º – É facultado a Administrador de Custódia, vincular sua Conta de Administração de
 
@@ -1592,33 +1618,35 @@ Administração de Custódia de Terceiros para seus Clientes pessoas naturais.
 
 §4º – O Administrador de Custódia é responsável pela manutenção dos registros
 
-analíticos relativos aos Ativos e às operações registradas no Subsistema de Registro
+analíticos relativos aos Ativos e às operações registradas no Subsistema de Registro ou
 
-ou no Subsistema de Depósito Centralizado, conforme aplicável, na forma dos
+no Subsistema de Depósito Centralizado, conforme aplicável, na forma dos parágrafos
 
-parágrafos segundo e terceiro.
+segundo e terceiro.
 
-§5º – É facultado ao órgão fiscalizador das sociedades e entidades referidas no inciso
-
-III monitorar as posições de Ativos, assim como as operações e informações
-
-registradas em Contas de Reserva Técnica.
-
-§6º – O Participante titular de Conta Vinculada à Redução de Compulsório é
-
-responsável por verificar se o Ativo que transferir para essa Conta atende às condições
-
-estabelecidas na regulamentação expedida pelo Banco Central do Brasil para dedução
-
-de valores da base de cálculo do recolhimento compulsório.
-
-Artigo 36
+25
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-A abertura das Subcontas Específicas abaixo relacionadas requer a solicitação formal
+§5º – É facultado ao órgão fiscalizador das sociedades e entidades referidas no inciso III
 
-do Participante com Direito de Acesso aos Subsistemas de Registro, de Depósito
+monitorar as posições de Ativos, assim como as operações e informações registradas
+
+em Contas de Reserva Técnica.
+
+§6º – O Participante titular de Conta Vinculada à Redução de Compulsório é responsável
+
+por verificar se o Ativo que transferir para essa Conta atende às condições estabelecidas
+
+na regulamentação expedida pelo Banco Central do Brasil para dedução de valores da
+
+base de cálculo do recolhimento compulsório.
+
+Artigo 36
+
+A abertura das Subcontas Específicas abaixo relacionadas requer a solicitação formal do
+
+Participante com Direito de Acesso aos Subsistemas de Registro, de Depósito
 
 Centralizado e de Compensação e Liquidação ou com Direito de Acesso ao Subsistema
 
@@ -1632,9 +1660,9 @@ II - Subconta Garantia.
 
 CAPÍTULO VII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE GESTOR POR
 
-PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO
+PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-DO BALCÃO B3 PARA GESTOR
+BALCÃO B3 PARA GESTOR
 
 Artigo 37
 
@@ -1644,45 +1672,47 @@ atuar na Plataforma de Negociação do Balcão B3 diretamente ou por meio de Ges
 
 que tenha o Direito de Acesso à Plataforma de Negociação do Balcão B3 para Gestor.
 
-§1º – O Gestor e o Participante referidos no caput são solidariamente responsáveis
+§1º – O Gestor e o Participante referidos no caput são solidariamente responsáveis pela
 
-pela legalidade e regularidade das operações realizadas na Plataforma de Negociação
+legalidade e regularidade das operações realizadas na Plataforma de Negociação do
 
-do Balcão B3.
+Balcão B3.
 
 §2º - A BSM poderá verificar as operações realizadas na Plataforma de Negociação do
 
-Balcão B3.§3º – Verificada, durante fiscalização da BSM, ilegalidade ou irregularidade
+Balcão B3.§3º – Verificada, durante fiscalização da BSM, ilegalidade ou irregularidade em
 
-em operação efetuada por Gestor que atue na forma do caput, a BSM poderá adotar
+operação efetuada por Gestor que atue na forma do caput, a BSM poderá adotar
 
-medidas de enforcement, nos termos de seu Regulamento Processual, em face do
+medidas de enforcement, nos termos de seu Regulamento Processual, em face do Gestor
 
-Gestor e do Participante contratante, ou, no caso do Participante contratante ser Fundo
+e do Participante contratante, ou, no caso do Participante contratante ser Fundo de
 
-de Investimento ou Classe de Cotas de Fundo, em face do seu Administrador Legal,
+Investimento ou Classe de Cotas de Fundo, em face do seu Administrador Legal,
 
-observado o disposto no §4º
-
-.
+observado o disposto no §4º.
 
 §3º – Na hipótese tratada no §3º, se o Administrador Legal não for Participante, o Vice-
 
 Presidente de Operações – Emissores, Depositária e Balcão poderá determinar a
 
+26
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 suspensão do Direito de Acesso do Fundo de Investimento ou da Classe de Cotas de
 
-Fundo e enviará as informações e a documentação pertinentes à apuração da
+Fundo e enviará as informações e a documentação pertinentes à apuração da ilegalidade
 
-ilegalidade ou irregularidade e eventual punição ao órgão regulador competente.
+ou irregularidade e eventual punição ao órgão regulador competente.
 
-CAPÍTULO VIII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE DIGITADOR
+CAPÍTULO VIII – DAS REGRAS DE UTILIZAÇÃO DOS SERVIÇOS DE DIGITADOR POR
 
-POR PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE
+PARTICIPANTE COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-NEGOCIAÇÃO DO BALCÃO B3 OU COM DIREITO DE ACESSO À PLATAFORMA
+BALCÃO B3 OU COM DIREITO DE ACESSO À PLATAFORMA DE NEGOCIAÇÃO DO
 
-DE NEGOCIAÇÃO DO BALCÃO B3 PARA GESTOR
+BALCÃO B3 PARA GESTOR
 
 Artigo 38
 
@@ -1692,21 +1722,19 @@ independentemente de sua natureza, pode efetuar seus Lançamentos diretamente ou
 
 utilizar os serviços de Digitador, ressalvado o disposto no parágrafo único.
 
-Parágrafo único – O Participante com Direito de Acesso à Plataforma de Negociação
+Parágrafo único – O Participante com Direito de Acesso à Plataforma de Negociação do
 
-do Balcão B3 que utilize os serviços de Gestor somente pode ter seus Lançamentos e
+Balcão B3 que utilize os serviços de Gestor somente pode ter seus Lançamentos e
 
 consultas efetuados na Plataforma de Negociação do Balcão B3 por meio do Gestor.
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Artigo 39
 
-O Gestor com o Direito de Acesso à Plataforma de Negociação do Balcão B3 para
+O Gestor com o Direito de Acesso à Plataforma de Negociação do Balcão B3 para Gestor
 
-Gestor deve efetuar os Lançamentos diretamente, não lhe sendo permitida a
+deve efetuar os Lançamentos diretamente, não lhe sendo permitida a contratação de
 
-contratação de Digitador.
+Digitador.
 
 Artigo 40
 
@@ -1718,9 +1746,9 @@ contratou, sendo o Digitador responsável por eventuais divergências.
 
 §1º – O Digitador não é responsável pela legalidade ou regularidade dos Lançamentos
 
-que lhes tenham sido solicitados, não tendo o dever de examinar, para esses efeitos,
+que lhes tenham sido solicitados, não tendo o dever de examinar, para esses efeitos, as
 
-as instruções que lhe tenham sido transmitidas.
+instruções que lhe tenham sido transmitidas.
 
 §2º - A BSM poderá verificar os lançamentos realizados na Plataforma de Negociação
 
@@ -1730,23 +1758,25 @@ do Balcão B3 pelo Digitador;
 
 Lançamento efetuado pelo Digitador, a BSM poderá adotar medidas de enfocerment,
 
-nos termos de seu Regulamento Processual, em face do Participante contratante ou,
+nos termos de seu Regulamento Processual, em face do Participante contratante ou, no
 
-no caso deste ser Fundo de Investimento ou Classe de Cotas de Fundo, em face do
+caso deste ser Fundo de Investimento ou Classe de Cotas de Fundo, em face do seu
 
-seu Administrador Legal, observado o disposto no §4º
+Administrador Legal, observado o disposto no §4º.
 
-.
+27
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 §4º – Na hipótese tratada no §3º, se o Administrador Legal não for Participante, o Vice-
 
 Presidente de Operações – Emissores, Depositária e Balcão poderá determinar a
 
-suspensão do Direito de Acesso do Fundo de Investimento ou Classe de Cotas de
+suspensão do Direito de Acesso do Fundo de Investimento ou Classe de Cotas de Fundo
 
-Fundo e enviará as informações e a documentação pertinentes à apuração e eventual
+e enviará as informações e a documentação pertinentes à apuração e eventual punição
 
-punição da ilegalidade ou irregularidade ao órgão regulador competente.
+da ilegalidade ou irregularidade ao órgão regulador competente.
 
 CAPÍTULO IX – DO CREDENCIAMENTO, DA SUBSTITUIÇÃO E DO
 
@@ -1776,27 +1806,23 @@ O acesso de Usuário aos subsistemas do Sistema do Balcão B3 está subordinado 
 
 procedimentos de segurança instituídos pela B3, envolvendo senhas e códigos
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 numéricos individuais para validação adicional de acesso, bem como, quando cabível,
 
 definições de competências pelo Participante.
 
 Artigo 44
 
-O acesso de Sistema Externo aos subsistemas do Sistema do Balcão B3 é realizado
+O acesso de Sistema Externo aos subsistemas do Sistema do Balcão B3 é realizado por
 
-por meio de canal de comunicação específico, não sendo necessária a criação de
+meio de canal de comunicação específico, não sendo necessária a criação de Usuário
 
-Usuário Administrador, código ou senha de acesso, salvo exceção prevista em contrato
+Administrador, código ou senha de acesso, salvo exceção prevista em contrato de
 
-de prestação de serviços firmado com a B3 ou em acordo de interoperabilidade do qual
+prestação de serviços firmado com a B3 ou em acordo de interoperabilidade do qual a
 
-a B3 seja parte.
+B3 seja parte.
 
-CAPÍTULO X – DA EXTINÇÃO DA PRESTAÇÃO DE SERVIÇO POR
-
-PARTICIPANTE
+CAPÍTULO X – DA EXTINÇÃO DA PRESTAÇÃO DE SERVIÇO POR PARTICIPANTE
 
 Artigo 45
 
@@ -1805,6 +1831,10 @@ A destituição ou a renúncia de Participante que preste serviço para outro Pa
 deve ser comunicada à B3, conforme o caso, pelo Participante contratante ou pelo
 
 Participante contratado, com antecedência mínima de 15 (quinze) dias úteis da data
+
+28
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 fixada para a cessação do serviço, observado o disposto no Manual de Operações –
 
@@ -1844,13 +1874,9 @@ Artigo 47
 
 A documentação a ser apresentada para efeito das solicitações e indicações tratadas
 
-neste Manual de Normas, bem como os prazos a serem observados, são divulgados
+neste Manual de Normas, bem como os prazos a serem observados, são divulgados no
 
-no Manual de Operações – Cadastro de Participantes e/ou no site da B3
-
-(www.b3.com.br).
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+Manual de Operações – Cadastro de Participantes e/ou no site da B3 (www.b3.com.br).
 
 CAPÍTULO XII – DAS DISPOSIÇÕES FINAIS
 
@@ -1858,9 +1884,9 @@ Artigo 48
 
 Na hipótese de ambiguidade entre as disposições contidas neste Manual de Normas e
 
-nas demais Normas do Balcão B3 relacionada às disposições específicas aplicáveis
+nas demais Normas do Balcão B3 relacionada às disposições específicas aplicáveis aos
 
-aos Ativos, às Atividades de Registro, de Depósito Centralizado, de Compensação e
+Ativos, às Atividades de Registro, de Depósito Centralizado, de Compensação e
 
 Liquidação e ao Mercado de Balcão Organizado, deve prevalecer o normativo mais
 
@@ -1873,6 +1899,10 @@ Atividades de Registro, de Depósito Centralizado, de Compensação e Liquidaç�
 Mercado de Balcão Organizado, deve prevalecer o Regulamento do Balcão B3.
 
 Artigo 49
+
+29
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A Diretoria Colegiada é competente para dirimir eventuais dúvidas decorrentes do
 
@@ -1892,19 +1922,21 @@ editada por estes.
 
 Artigo 51
 
-O presente Manual de Normas cancela e substitui o Manual de Normas emitido em 07
+O presente Manual de Normas cancela e substitui o Manual de Normas emitido em 20
 
-de agosto de 2025.
+de julho de 2026.
 
 Artigo 52
 
-Este Manual de Normas entra em vigor na data de 20 de julho de 2026.
+Este Manual de Normas entra em vigor na data de 16 de novembro de 2026.
+
+30
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-ANEXO I – RELAÇÃO DE PARTICIPANTES DETENTORES DO DIREITO DE
+ANEXO I – RELAÇÃO DE PARTICIPANTES DETENTORES DO DIREITO DE ACESSO
 
-ACESSO PARA SISTEMA EXTERNO
+PARA SISTEMA EXTERNO
 
 Interconexões com Participante detentor do Direito de Acesso para Sistema Externo,
 
@@ -1917,5 +1949,7 @@ Interconexões com Participante detentor do Direito de Acesso para Sistema Exter
 especificamente para prestação de serviços de Depósito Centralizado pela B3:
 
 • SL Tools S.A. - CNPJ nº 97.521.479/0001-43
+
+31
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION

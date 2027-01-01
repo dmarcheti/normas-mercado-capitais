@@ -35,6 +35,7 @@ Norma: fora do acervo.
 | art. 8º | acordao-crsfn | 02/2008 | 2020-03-11 | outro | crsfn-edcl-13703 | fichas/crsfn/2020-03.md |
 | art. 8º | acordao-crsfn | 22/2013 | 2022-12-08 | condenacao | crsfn-10372-100108-2019-45 | fichas/crsfn/2022-10.md |
 | art. 8º | acordao-crsfn | 21/2010 | 2023-05-09 | condenacao | crsfn-10372-100066-2020-86 | fichas/crsfn/2023-04.md |
+| art. 8º | acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-10-13 | parcial | crsfn-10372-100091-2022-21-2 | fichas/crsfn/2026-04.md |
 | art. 8º | pas | 11/2002 | 2013-02-26 | parcial | cvm-pas-11-2002 | fichas/pas/2013-01.md |
 | art. 8º | pas | 12/2013 | 2016-05-24 | parcial | cvm-pas-12-2013 | fichas/pas/2016-03.md |
 

@@ -100,6 +100,60 @@
    "chave": "glossario do balcao b3"
   },
   {
+   "url": "https://www.b3.com.br/data/files/12/22/E2/EC/716E1A108E6A2C1AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marca",
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marcas"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/central-depositaria.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/distribuicao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/garantias-bilaterais.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/negociacao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/registro-e-liquidacao.htm"
+   ],
+   "http": 200,
+   "bytes": 697814,
+   "last_modified": "Mon, 16 Nov 2026 20:41:23 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Glossário das Normas do Balcão B3",
+   "chave": "glossario do balcao b3"
+  },
+  {
+   "url": "https://www.b3.com.br/data/files/D6/52/42/8A/E16E1A108E6A2C1AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marca",
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marcas"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/central-depositaria.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/distribuicao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/garantias-bilaterais.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/negociacao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/registro-e-liquidacao.htm"
+   ],
+   "http": 200,
+   "bytes": 697814,
+   "last_modified": "Mon, 16 Nov 2026 20:48:53 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
+   "titulo": "Glossário das Normas do Balcão B3",
+   "chave": "glossario do balcao b3"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/2F/A2/FC/A9/34E50A105BF9020AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2031082026%20-%20sem%20marcas.pdf",
    "arquivo": "Glossario do Balcao B3 - 31082026 - sem marcas.pdf",
    "rotulos": [
@@ -121,8 +175,8 @@
    "data_nome": "2026-08-31",
    "formato": "pdf",
    "categoria": "acesso",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
    "titulo": "Glossário das Normas do Balcão B3",
    "chave": "glossario do balcao b3"
   },
@@ -255,6 +309,48 @@
    "chave": "manual de normas de direito de acesso"
   },
   {
+   "url": "https://www.b3.com.br/data/files/9B/22/99/EC/716E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "MANUAL DE NORMAS DE DIREITO DE ACESSO DO BALCÃO B3 - Sem Marca (.PDF, 763KB)"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm"
+   ],
+   "http": 200,
+   "bytes": 706910,
+   "last_modified": "Mon, 16 Nov 2026 20:41:23 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de Normas de Direito de Acesso do Balcão B3",
+   "chave": "manual de normas de direito de acesso"
+  },
+  {
+   "url": "https://www.b3.com.br/data/files/F1/52/5E/7A/E16E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "MANUAL DE NORMAS DE DIREITO DE ACESSO DO BALCÃO B3 - Sem Marca (.PDF, 763KB)"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm"
+   ],
+   "http": 200,
+   "bytes": 706910,
+   "last_modified": "Mon, 16 Nov 2026 20:48:53 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
+   "titulo": "Manual de Normas de Direito de Acesso do Balcão B3",
+   "chave": "manual de normas de direito de acesso"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/3B/E6/EB/84/4818F910FC0436F9AC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2020072026%20-%20sem%20marcas.pdf",
    "arquivo": "Manual de Normas de Direito de Acesso - 20072026 - sem marcas.pdf",
    "rotulos": [
@@ -270,8 +366,8 @@
    "data_nome": "2026-07-20",
    "formato": "pdf",
    "categoria": "acesso",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
    "titulo": "Manual de Normas de Direito de Acesso do Balcão B3",
    "chave": "manual de normas de direito de acesso"
   },
@@ -1525,6 +1621,27 @@
    "chave": "mpo da camara b3"
   },
   {
+   "url": "https://www.b3.com.br/data/files/23/04/ED/06/335C1A108E6A2C1AAC094EA8/MPO%20da%20Camara%20B3.pdf",
+   "arquivo": "MPO da Camara B3.pdf",
+   "rotulos": [
+    "Manual de procedimentos ope racionais da Câmara B3 - Sem Marca"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/pos-negociacao/"
+   ],
+   "http": 200,
+   "bytes": 3111174,
+   "last_modified": "Tue, 10 Nov 2026 11:24:01 GMT",
+   "marcas": "sem",
+   "data_nome": null,
+   "formato": "pdf",
+   "categoria": "central-depositaria",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de procedimentos operacionais da Câmara B3",
+   "chave": "mpo da camara b3"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/24/66/4B/07/42871A10F2BF771AAC094EA8/MPO%20da%20Camara%20B3.pdf",
    "arquivo": "MPO da Camara B3.pdf",
    "rotulos": [
@@ -1540,8 +1657,8 @@
    "data_nome": null,
    "formato": "pdf",
    "categoria": "central-depositaria",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de MPO da Camara B3.pdf",
    "titulo": "Manual de procedimentos operacionais da Câmara B3",
    "chave": "mpo da camara b3"
   },
@@ -1691,6 +1808,27 @@
    "chave": "manual de administracao de risco da camara b3"
   },
   {
+   "url": "https://www.b3.com.br/data/files/40/F5/17/4E/25C22A100E75222AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf",
+   "arquivo": "Manual de Administracao de Risco da Camara B3.pdf",
+   "rotulos": [
+    "Manual de administração de risco da Câmara B3 - Sem marca"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/pos-negociacao/"
+   ],
+   "http": 200,
+   "bytes": 6879415,
+   "last_modified": "Mon, 30 Nov 2026 11:59:22 GMT",
+   "marcas": "sem",
+   "data_nome": null,
+   "formato": "pdf",
+   "categoria": "central-depositaria",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de administração de risco da Câmara B3",
+   "chave": "manual de administracao de risco da camara b3"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/AA/56/63/07/42871A10F2BF771AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf",
    "arquivo": "Manual de Administracao de Risco da Camara B3.pdf",
    "rotulos": [
@@ -1706,8 +1844,8 @@
    "data_nome": null,
    "formato": "pdf",
    "categoria": "central-depositaria",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Administracao de Risco da Camara B3.pdf",
    "titulo": "Manual de administração de risco da Câmara B3",
    "chave": "manual de administracao de risco da camara b3"
   },
@@ -2049,6 +2187,27 @@
    "chave": "manual de normas dce"
   },
   {
+   "url": "https://www.b3.com.br/data/files/9B/52/27/8A/E16E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20DCE%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Manual de Normas DCE - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "Registro de Informações e Condições de Instrumento Financeiro Derivativo Contratado no Exterior - Sem Marca"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/manuais-de-normas-8AA8D0CC9D71B1D8019D7AB75A9146AE/"
+   ],
+   "http": 200,
+   "bytes": 408489,
+   "last_modified": "Mon, 16 Nov 2026 20:48:53 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "central-depositaria",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de Normas de Registro de Informações e Condições de Instrumento Financeiro Derivativo Contratado no Exterior",
+   "chave": "manual de normas dce"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/DE/D2/81/DE/5C93F8100E866AE8AC094EA8/Manual%20de%20Normas%20DCE%20-%2002052024%20-%20Sem%20marca.pdf",
    "arquivo": "Manual de Normas DCE - 02052024 - Sem marca.pdf",
    "rotulos": [
@@ -2064,8 +2223,8 @@
    "data_nome": "2024-05-02",
    "formato": "pdf",
    "categoria": "central-depositaria",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Normas DCE - 16112026 - sem marcas.pdf",
    "titulo": "Manual de Normas de Registro de Informações e Condições de Instrumento Financeiro Derivativo Contratado no Exterior",
    "chave": "manual de normas dce"
   },
@@ -3080,6 +3239,27 @@
    "chave": "manual de operacoes da camara de cambio b3"
   },
   {
+   "url": "https://www.b3.com.br/data/files/05/F5/8D/4E/25C22A100E75222AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf",
+   "arquivo": "Manual de Operacoes da Camara de Cambio B3.pdf",
+   "rotulos": [
+    "Manual de operações da Câmara de Câmbio B3 - Sem Marca"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/pos-negociacao/"
+   ],
+   "http": 200,
+   "bytes": 1349899,
+   "last_modified": "Mon, 30 Nov 2026 11:59:22 GMT",
+   "marcas": "sem",
+   "data_nome": null,
+   "formato": "pdf",
+   "categoria": "central-depositaria",
+   "entra": true,
+   "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de operações da Câmara de Câmbio B3",
+   "chave": "manual de operacoes da camara de cambio b3"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/6F/56/97/07/42871A10F2BF771AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf",
    "arquivo": "Manual de Operacoes da Camara de Cambio B3.pdf",
    "rotulos": [
@@ -3095,8 +3275,8 @@
    "data_nome": null,
    "formato": "pdf",
    "categoria": "central-depositaria",
-   "entra": true,
-   "motivo": "regulamento, manual de normas ou procedimento",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Operacoes da Camara de Cambio B3.pdf",
    "titulo": "Manual de operações da Câmara de Câmbio B3",
    "chave": "manual de operacoes da camara de cambio b3"
   },
@@ -4146,8 +4326,8 @@
     "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/estrutura-normativa/operacoes/"
    ],
    "http": 200,
-   "bytes": 546262,
-   "last_modified": "Tue, 20 Oct 2026 17:09:22 GMT",
+   "bytes": 547015,
+   "last_modified": "Sat, 14 Nov 2026 01:39:16 GMT",
    "marcas": "n/a",
    "data_nome": null,
    "formato": "pdf",

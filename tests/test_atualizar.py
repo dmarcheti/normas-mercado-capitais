@@ -29,6 +29,8 @@ URL_CONS = "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/a
 URL_PO = "https://conteudo.cvm.gov.br/legislacao/pareceres-orientacao/pare042.html"
 URL_PDF_VELHO = "https://www.anbima.com.br/data/files/velho.pdf"
 URL_PDF_NOVO = "https://www.anbima.com.br/data/files/novo.pdf"
+URL_B3_VELHO = "https://www.b3.com.br/data/files/AA/velho.pdf"
+URL_B3_NOVO = "https://www.b3.com.br/data/files/BB/novo.pdf"
 URL_SEI = "https://colaboragov.sei.gov.br/sei/publicacoes/controlador_publicacoes.php?id_documento=1"
 CRSFN = "julgados/crsfn/2026"
 NORMAS = "plugins/normas/skills/consultar-normas/normas"
@@ -447,6 +449,92 @@ class TestClasses(Base):
         self.assertEqual([(d["url"], d["situacao"]) for d in docs],
                          [(URL_PDF_NOVO, "vigente"), (URL_PDF_VELHO, "anterior")])
         self.assertEqual(docs[0]["vigente_desde"], "2024-11-01")
+
+    def acervo_b3(self):
+        gravar(self.raiz, "fontes/acervo-b3.json", {"lido_em": "2026-10-29", "documentos": [
+            {"url": URL_B3_VELHO, "arquivo": "Manual de Risco - 20072026.pdf", "rotulos": ["Manual de Risco"],
+             "paginas": ["https://www.b3.com.br/p.htm"], "bytes": 1000, "last_modified": "", "data_nome": "2026-07-20",
+             "entra": True, "motivo": "manual", "titulo": "Manual de Risco", "chave": "manual de risco"}]})
+
+    def i_b3(self, tamanho, url=URL_B3_NOVO, **dados):
+        self.acervo_b3()
+        self.rotas[url] = ok(b"%PDF novo", {"content-length": str(tamanho),
+                                            "last-modified": "Mon, 16 Nov 2026 00:00:00 GMT"})
+        return item("I", "b3-manual-de-risco", ["b3-manual-de-risco"], url, "2026-11-16",
+                    dict({"arquivo": "Manual de Risco - 16112026.pdf"}, **dados), fonte="b3")
+
+    def test_i_b3_versao_nova_converte_e_antiga_sai_do_perimetro(self):
+        _, r = self.um([self.i_b3(2000, anterior=URL_B3_VELHO)])
+        self.assertTrue(r["automatico"], r)
+        docs = ler(self.raiz, "fontes/acervo-b3.json")["documentos"]
+        self.assertEqual([(d["url"], d["entra"]) for d in docs], [(URL_B3_NOVO, True), (URL_B3_VELHO, False)])
+        self.assertEqual((docs[0]["data_nome"], docs[0]["bytes"], docs[0]["titulo"]),
+                         ("2026-11-16", 2000, "Manual de Risco"))
+        self.assertIn("versão anterior", docs[1]["motivo"])
+        self.assertNotIn("vigente_desde", docs[0])
+
+    def test_i_b3_so_troca_de_url_atualiza_registro_sem_converter(self):
+        _, r = self.um([self.i_b3(1000, anterior=URL_B3_VELHO)])
+        self.assertEqual(r["estado"], "sem-mudanca")
+        docs = ler(self.raiz, "fontes/acervo-b3.json")["documentos"]
+        self.assertEqual([(d["url"], d["entra"]) for d in docs], [(URL_B3_NOVO, True)])
+        self.assertNotIn("texto_vigente.py", [c[0] for c in self.sim.chamadas])
+
+    def test_i_b3_mesmo_arquivo_em_dois_enderecos_vira_copia(self):
+        # a B3 liga o mesmo PDF por dois endereços; trocar um pelo outro geraria aviso a cada rodada
+        it = self.i_b3(1000, anterior=URL_B3_VELHO)
+        self.rotas[URL_B3_VELHO] = ok(b"%PDF", {"content-length": "1000"})
+        _, r = self.um([it])
+        self.assertEqual(r["estado"], "sem-mudanca")
+        docs = ler(self.raiz, "fontes/acervo-b3.json")["documentos"]
+        self.assertEqual([(d["url"], d["entra"]) for d in docs], [(URL_B3_VELHO, True), (URL_B3_NOVO, False)])
+        self.assertIn("cópia de", docs[1]["motivo"])
+
+    def test_i_b3_mesma_url_com_conteudo_novo_troca_o_pdf_do_cache(self):
+        velho = os.path.join(self.raiz, at.tv._cache_pdf(URL_B3_VELHO, at.tv.CACHE_PDF["b3"]))
+        os.makedirs(os.path.dirname(velho), exist_ok=True)
+        with open(velho, "wb") as f:
+            f.write(b"%PDF antigo")
+        _, r = self.um([self.i_b3(2000, url=URL_B3_VELHO)])
+        self.assertTrue(r["automatico"], r)
+        docs = ler(self.raiz, "fontes/acervo-b3.json")["documentos"]
+        self.assertEqual([(d["url"], d["entra"], d["bytes"]) for d in docs], [(URL_B3_VELHO, True, 2000)])
+        self.assertFalse(os.path.exists(velho))
+        guardados = [n for n in os.listdir(os.path.dirname(velho)) if "anterior" in n]
+        self.assertEqual(len(guardados), 1)
+
+    def test_i_documento_desconhecido_continua_com_diogo(self):
+        _, r = self.um([self.i_b3(2000, anterior="https://www.b3.com.br/data/files/ZZ/outro.pdf")])
+        self.assertFalse(r["automatico"])
+        self.assertIn("acervo-b3.json", r["motivo"])
+
+    def test_j_pas_so_com_extrato_usa_o_texto_do_extrato(self):
+        # o conversor só lê o extrato do SEI na origem `noticia` (como em julgados_inventario.montar)
+        sei = "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?id_documento=1"
+        d = {"tipo": "pas", "processo": "19957.000001/2026-01", "data": "2026-12-30", "url": sei, "sei_urls": [sei]}
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", url=sei, dados=dict(d, origem="extrato")))
+        self.assertEqual((e["origem"], e["noticia"], e["sei_urls"]), ("noticia", "", [sei]))
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=dict(d, origem="noticia", url="n")))
+        self.assertEqual((e["origem"], e["noticia"]), ("noticia", "n"))
+
+    def pas_de_noticia(self, data):
+        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/julgamento"
+        self.sim.cobertura_j["cvm-pas-19957-000001-2026-01"] = []
+        return item("J", "cvm-pas-19957-000001-2026-01", (), url, data,
+                    {"tipo": "pas", "processo": "19957.000001/2026-01", "data": data, "origem": "noticia",
+                     "url": url, "sei_urls": []}, fonte="pas")
+
+    def test_j_pas_sem_extrato_espera_a_proxima_rodada(self):
+        # sessão suspensa por vista ou extrato ainda não publicado: não há o que conferir nem gravar
+        _, r = self.um([self.pas_de_noticia(at.jc.hoje_sp())])
+        self.assertEqual((r["estado"], r["automatico"]), ("sem-mudanca", True), r)
+        self.assertIn("extrato", r["motivo"])
+        self.assertEqual([n for _, _, ns in os.walk(os.path.join(self.raiz, "julgados")) for n in ns if "000001-2026" in n], [])
+        self.assertEqual(ler(self.raiz, "fontes/julgados-inventario.json"), [])
+
+    def test_j_pas_sem_extrato_ha_mais_de_90_dias_vai_ao_diogo(self):
+        _, r = self.um([self.pas_de_noticia("2020-01-01")])
+        self.assertEqual(r["estado"], "diogo")
 
     def test_j_julgado_novo_completo(self):
         crit, r = self.um([j("cvm-col-20261103-d3649")])

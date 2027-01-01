@@ -41,7 +41,7 @@ Este subíndice tem 402 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | Por unanimidade, o Colegiado proveu recurso contra entendimento da SRE de não exigibilidade de OPA estatutária da Oncoclínicas, fixando… | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | Por unanimidade, o Colegiado proveu recurso contra entendimento da SRE de não exigibilidade de OPA estatutária da Oncoclínicas, fixando… | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.009862/2026-74 | 2026-07-14 | provido | Por maioria, o Colegiado proveu recurso da Itaú Corretora e da Ecopetrol contra entendimento da SRE de que a OPA da Brava Energia feria o… | cvm-col-20260714-d3573 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.007639/2025-10 | 2025-09-02 | deferido | O Colegiado concedeu dispensa excepcional do art. 8º, III, da RCVM 77 à Wilson Sons para recomprar até 1.954.000 ações durante a OPA, a… | cvm-col-20250902-d3340 | fichas/colegiado/2025-09.md |
 | decisao-colegiado | 19957.005349/2025-23 | 2025-08-05 | — | O Colegiado iniciou a discussão de recurso contra entendimento da SRE no âmbito de OPA para cancelamento de registro da Serena Energia S.A… | cvm-col-20250805-d3322 | fichas/colegiado/2025-07.md |

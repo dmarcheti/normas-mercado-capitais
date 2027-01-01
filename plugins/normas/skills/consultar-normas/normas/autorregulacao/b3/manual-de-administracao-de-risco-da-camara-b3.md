@@ -3,7 +3,7 @@ id: b3-manual-de-administracao-de-risco-da-camara-b3
 orgao: b3
 tipo: manual
 numero:
-data: 2026-10-26
+data: 2026-11-30
 publicacao_dou:
 ementa: Manual de administração de risco da Câmara B3
 situacao: vigente
@@ -11,12 +11,12 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/AA/56/63/07/42871A10F2BF771AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/AA/56/63/07/42871A10F2BF771AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf
-sha256_fonte: 9926567e95524c17b5ba059275b5397be39c395dd687934831683b91d539d431
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (data 2026-10-26 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/40/F5/17/4E/25C22A100E75222AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/40/F5/17/4E/25C22A100E75222AAC094EA8/Manual%20de%20Administracao%20de%20Risco%20da%20Camara%20B3.pdf
+sha256_fonte: 264638a5b7c98e798563cb7f29fe4a168ee0b99d1f0a69c5b1dc0d9b80898676
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (data 2026-11-30 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -28,7 +28,7 @@ DE RISCO DA
 
 CÂMARA B3
 
-26/10/2026
+30/11/2026
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -82,7 +82,7 @@ inadimplente 79
 
 3.1 Tratamento de falha de entrega de ativos no mercado de renda variável 80
 
-2/435
+2/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -140,17 +140,17 @@ Capítulo 6 - Administração de garantias 167
 
 6.2 Valorização de ativos aceitos em garantia 191
 
-3/435
+3/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 6.3 Limites de aceitação de ativos para constituição de garantia 192
 
-6.4 Monitoramento e atendimento das chamadas de garantia 225
+6.4 Monitoramento e atendimento das chamadas de garantia 226
 
 6.5 Procedimentos de depósito e retirada de garantia 229
 
-6.6 Procedimentos para transferência e distribuição de garantia 264
+6.6 Procedimentos para transferência e distribuição de garantia 265
 
 6.7 Tratamento de eventos corporativos sobre ativos que constituem garantia 269
 
@@ -172,29 +172,29 @@ Capítulo 7 - Cálculo de risco 273
 
 7.7 Módulo CORE0 – cálculo de risco de posições alocadas e sob a modalidade de colateralização pelo
 
-comitente 375
+comitente 377
 
-7.8 Módulo CORE1 – cálculo de risco de operações não alocadas 384
+7.8 Módulo CORE1 – cálculo de risco de operações não alocadas 386
 
 7.9 Módulo CORE2 – risco de posições alocadas e colateralizadas pelo participante de negociação pleno
 
-ou participante de liquidação 387
+ou participante de liquidação 389
 
-7.10 Instrumentos com tratamento diferenciado no CORE 393
+7.10 Instrumentos com tratamento diferenciado no CORE 395
 
 Anexo 1 - Atribuição do valor da falha financeira de um participante aos participantes sob sua
 
-responsabilidade 398
+responsabilidade 400
 
-Anexo 2 - Exemplos numéricos sobre monitoramento de risco intradiário 402
+Anexo 2 - Exemplos numéricos sobre monitoramento de risco intradiário 404
 
-Anexo 3 - Exemplos numéricos sobre limite de concentração de posição em aberto 413
+Anexo 3 - Exemplos numéricos sobre limite de concentração de posição em aberto 415
 
 Anexo 4 – Demonstração da validade da regra prática aplicável ao cálculo de risco no módulo CORE2
 
-433
+435
 
-4/435
+4/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -210,7 +210,9 @@ inadimplente
 
 05 30/06/2025 Capítulo 4 - Monitoramento de risco intradiário 20 23/02/2026 Capítulo 5 - Limites de concentração de posição em
 
-aberto 15 27/04/2026 Capítulo 6 - Administração de garantias 37 26/10/2026 Capítulo 7 - Cálculo de risco 24 06/07/2026 Anexo 1 - Atribuição do valor da falha financeira de um
+aberto 15 27/04/2026 Capítulo 6 - Administração de garantias 37 26/10/2026 Capítulo 7 - Cálculo de risco 25 30/11/2026
+
+Anexo 1 - Atribuição do valor da falha financeira de um
 
 participante aos participantes sob sua responsabilidade 04 30/06/2025 Anexo 2 - Exemplos numéricos sobre monitoramento
 
@@ -220,7 +222,7 @@ concentração de posição em aberto 05 03/06/2024 Anexo 4 - Demonstração da 
 
 aplicável ao cálculo de risco no módulo CORE2 03 12/09/2022 * Ofício Circular por meio do qual a alteração foi divulgada.
 
-5/435
+5/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -242,7 +244,11 @@ Ofício Circular*
 
 051/2026-VNC
 
-040/2026-VNC
+059/2026-VNC
+
+e
+
+060/2026-VNC
 
 008/2025-VPE
 
@@ -310,7 +316,7 @@ participante ser altamente suscetível a aumentar quando a qualidade creditícia
 
 deteriora.
 
-6/435
+6/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -376,7 +382,7 @@ manual dispõem sobre as salvaguardas da B3, enquanto o capítulo 2 apresenta a 
 
 responsabilidades e os procedimentos aplicáveis pela B3 em evento de inadimplência de participantes ou
 
-7/435
+7/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -444,7 +450,7 @@ segregados gerencialmente, lastreados no capital social da B3 e não podem ser u
 
 inadimplência de participante ou cobrir outros riscos financeiros.
 
-8/435
+8/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -496,7 +502,7 @@ O presente manual é aprovado pela Diretoria Colegiada da B3 e, conforme aplicá
 
 reguladores competentes, nos termos da regulamentação editada por estes.
 
-9/435
+9/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -540,11 +546,11 @@ x se x y
 
 
 
-− 
-
 abs : função valor absoluto, ou função módulo, ( ) 0
 
 ( )
+
+− 
 
 x se x
 
@@ -614,7 +620,7 @@ i
 
 1
 
-10/435
+10/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -666,7 +672,7 @@ O valor mínimo que o participante deve manter depositado como garantia junto à
 
 salvaguardas é denominado garantia requerida. Uma vez que o valor da garantia requerida pode ser
 
-11/435
+11/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -728,7 +734,7 @@ A adoção da modalidade de colateralização pelo participante de negociação 
 
 de liquidação poderá ser condicionada a critérios e limites estabelecidos pela B3, a seu exclusivo
 
-12/435
+12/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -790,7 +796,7 @@ posições (p ) do comitente sob o cenário i
 
  sem considerar as garantias depositadas (g ), e por
 
-13/435
+13/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -870,7 +876,7 @@ margem do comitente é expressa por:
 
 Res C Chamada de Margem Risco Saldo    = = − (1.5)
 
-14/435
+14/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -936,7 +942,7 @@ corresponde ao risco das operações ainda não alocadas e das operações do me
 
 e objeto de colateralização pelo participante P. Assim como no cálculo da margem requerida do
 
-15/435
+15/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -962,9 +968,9 @@ margem.
 
 Sob tais definições e considerando-se a notação introduzida na seção anterior para o conjunto de
 
-cenários  , sejam ( )NA i Result p, e ( )A P i Result p
+  cenários  , sejam ( )NA i Result p, e ( )A P i Result p
 
-  ,
+,
 
 os resultados financeiros dos processos de
 
@@ -986,7 +992,7 @@ de negociação pleno ou participante de liquidação, alocadas para um subgrupo
 
 Os resultados estão indicados na tabela a seguir, bem como os valores das garantias depositadas pelo
 
-participante P e/ou pelo membro de compensação MC sob cada cenário, GAR.
+participante P e/ou pelo membro de compensação MC sob cada cenário, GAR .
 
 ( )
 
@@ -998,17 +1004,17 @@ Cenário
 
 Resultado do encerramento de posições sob o cenário i
 
+pertencente
+
 depositadas
 
-pertencente
+por P e/ou
 
 a 
 
 Operações não alocadas Operações alocadas com
 
 colateralização pelo participante P
-
-por P e/ou
 
 MC
 
@@ -1024,11 +1030,11 @@ MC
 
 GAR 1
 
-2 ( )NA Result p,2 ,
-
-( )A P Result p
+2 ( )NA Result p,2 ( )A P Result p
 
 
+
+,
 
  2 ( )
 
@@ -1054,7 +1060,7 @@ M
 
 Tabela 1.2 – Resultados potenciais do encerramento das operações e valor das garantias
 
-16/435
+16/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1130,7 +1136,7 @@ de consolidação de margem, indicando as contas objeto de consolidação e a co
 
 conterá a carteira consolidada para fins de cálculo de margem). Caso sejam indicadas contas com
 
-17/435
+17/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1184,7 +1190,7 @@ As garantias do comitente podem ser utilizadas:
 
 (i) Pelo participante de negociação ou participante estrangeiro, com o objetivo de assegurar
 
-18/435
+18/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1250,7 +1256,7 @@ Pela câmara, com o objetivo de assegurar o cumprimento das obrigações assumid
 
 respectivo membro de compensação perante a câmara, referentes às operações do
 
-19/435
+19/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1314,7 +1320,7 @@ estrangeiro para o participante de negociação pleno não sejam a este
 
 transferidos e, em decorrência, os recursos devidos pelo participante de
 
-20/435
+20/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1376,7 +1382,7 @@ de compensação não sejam transferidos pelo membro de compensação para a
 
 câmara, no prazo e na forma por ela estabelecidos; ou
 
-21/435
+21/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1442,7 +1448,7 @@ que estiverem livres, a critério destes outros participantes, poderão ser util
 
 ressarcimento de perdas incorridas por quaisquer participantes da câmara ou pela própria câmara
 
-22/435
+22/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1498,7 +1504,7 @@ determinação do Conselho de Administração da B3 e observado o disposto na se
 
 contribuição e submeter, se for o caso, sua recomendação de alteração para deliberação do Conselho
 
-23/435
+23/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1558,7 +1564,7 @@ tanto da sua inadimplência como da inadimplência de outros membros de compensa
 
 acordo com o disposto na seção 1.3.5 (Regras de utilização do fundo de liquidação).
 
-24/435
+24/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1616,7 +1622,7 @@ A utilização do fundo de liquidação no caso de inadimplência de determinado
 
 compensação MC segue a ordem estabelecida a seguir, até que não persistam mais perdas ou que
 
-25/435
+25/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1676,7 +1682,7 @@ Se adotada sequência distinta da definida na Regra 4, resultando na utilizaçã
 
 seriam caso fosse obedecida a Regra 4, a B3 tomará as medidas necessárias para restabelecer aos
 
-26/435
+26/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1736,7 +1742,7 @@ aloca o valor apurado entre os contribuintes do fundo de liquidação de forma a
 
 disposto na Regra 4 e na Regra 5.
 
-27/435
+27/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1796,7 +1802,7 @@ participantes de negociação plenos, participantes de liquidação e membros de
 
 compensação a liquidar em tal data específica; e
 
-28/435
+28/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1856,7 +1862,7 @@ O risco de liquidez pode ser entendido de duas maneiras:
 
 (i) Risco de descasamento entre as datas de liquidação de direitos e obrigações; e
 
-29/435
+29/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1920,7 +1926,7 @@ garantia ao fundo, constituída por ativos liquidados pela câmara ou por ela ac
 
 dos participantes. Os títulos públicos tomados em empréstimo pela câmara são, então, por
 
-30/435
+30/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -1982,7 +1988,7 @@ Conforme apresentado no capítulo 6 (Administração de garantias) deste manual,
 
 e dos tipos de colateralização das linhas de assistência à liquidez contratadas pela B3, a câmara
 
-31/435
+31/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2046,7 +2052,7 @@ compensação;
 
 As contribuições do participante de negociação pleno ou do participante de liquidação para o
 
-32/435
+32/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2104,7 +2110,7 @@ liquidação, a exclusivo critério da câmara. Independentemente da ordem de ut
 
 perdas entre os participantes, se houver, deve respeitar a sequência originalmente prevista.
 
-33/435
+33/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2166,7 +2172,7 @@ cenário em questão (ii) e o restante da estrutura de salvaguardas, se positiva
 
 neste cenário, para assegurar a cobertura integral da inadimplência simultânea dos mesmos. O pior déficit da
 
-34/435
+34/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2232,7 +2238,7 @@ multilaterais (SLM) devedores, considerando cenários de estresse de mercado com
 
 Administração da B3; e
 
-35/435
+35/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2298,7 +2304,7 @@ de Riscos e Financeiro, deliberar sobre alterações referentes ao valor do fund
 
 próprio da B3 dedicado à câmara.
 
-36/435
+36/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2360,7 +2366,7 @@ em fatores como o tamanho das posições em questão, ou da exposição que dela
 
 de crédito do comitente e/ou do emissor do ativo, entre outros.
 
-37/435
+37/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2424,7 +2430,7 @@ Os valores aportados pelos participantes durante a grade horária de depósito d
 
 antecede a janela de liquidação pelo saldo líquido multilateral em moeda nacional, são deduzidos
 
-38/435
+38/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2478,7 +2484,7 @@ membros de compensação relativas ao fundo de liquidação seguem o disposto no
 
 câmara.
 
-39/435
+39/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2530,7 +2536,7 @@ A data de ressarcimento dos recursos recebidos, conforme estabelecido no regulam
 
 é determinada e informada pela B3.
 
-40/435
+40/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2586,7 +2592,7 @@ mercadoria, na forma e nos prazos definidos nas especificações contratuais e n
 
 procedimentos operacionais da câmara; e
 
-41/435
+41/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2642,7 +2648,7 @@ diretamente ou por participantes que utilizam seus serviços de compensação e 
 
 e
 
-42/435
+42/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2704,7 +2710,7 @@ estabelecidos, das obrigações decorrentes das operações atribuídas a eles e
 
 a eles vinculados;
 
-43/435
+43/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2758,7 +2764,7 @@ obrigações assumidas perante o participante de negociação pleno mesmo em cas
 
 incapacidade de pagamento e de entrega dos comitentes a ele vinculados.
 
-44/435
+44/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2820,7 +2826,7 @@ No caso das modalidades de liquidação em que a transferência de recursos ocor
 
 a câmara e o comitente (quais sejam a liquidação do contrato a termo, futuro e de opções de
 
-45/435
+45/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2852,7 +2858,7 @@ procedimentos operacionais da câmara relacionados ao tema, conforme o comitente
 
 ou não vinculado a um participante de negociação, respectivamente:
 
-46/435
+46/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2910,7 +2916,7 @@ declarado inadimplente e redução dos limites de negociação atribuídos às s
 
 contas.
 
-47/435
+47/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -2968,7 +2974,7 @@ conforme seção 2.2.4.
 
 do processo de liquidação da câmara, do comitente declarado inadimplente - inclusive
 
-48/435
+48/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3026,7 +3032,7 @@ participante de liquidação sob o qual ocorreu a inadimplência; ou
 
 (iii) Pela B3.
 
-49/435
+49/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3090,7 +3096,7 @@ São passíveis de execução as garantias depositadas por ou para o comitente s
 
 responsabilidade do participante de negociação pleno ou participante de liquidação
 
-50/435
+50/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3148,7 +3154,7 @@ deve ser retirada conforme procedimento de retirada descrito no capítulo 6 (Adm
 
 garantias) deste manual.
 
-51/435
+51/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3206,7 +3212,7 @@ Em caso de inadimplência de participante de negociação ou participante estran
 
 adotar as seguintes providências:
 
-52/435
+52/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3264,7 +3270,7 @@ garantias.
 
 (viii) Bloqueio da movimentação das seguintes garantias:
 
-53/435
+53/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3328,7 +3334,7 @@ responsabilidade pelas posições que se pretende transferir, no prazo estabelec
 
 esta pode determinar o encerramento das mesmas.
 
-54/435
+54/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3388,7 +3394,7 @@ posições, garantias, ativos e direitos do participante de negociação ou part
 
 dos comitentes sob sua responsabilidade, ou seja, as providências de bloqueio de acesso, proibição
 
-55/435
+55/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3446,7 +3452,7 @@ de participante de negociação pleno indicado pelo membro de compensação; ou
 
 (iv) Pela B3.
 
-56/435
+56/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3506,7 +3512,7 @@ de execução de garantias, outros ativos passíveis de execução podem ser ind
 
 solicitante por meio de pedido adicional de execução de garantias.
 
-57/435
+57/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3572,7 +3578,7 @@ As garantias depositadas pelo banco emissor de garantias para a finalidade de am
 
 seu limite de emissão, referente ao volume de títulos de sua emissão depositados como
 
-58/435
+58/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3628,7 +3634,7 @@ ou dos correspondentes riscos, as quais serão comandadas pelo membro de compens
 
 câmara, a critério desta.
 
-59/435
+59/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3686,7 +3692,7 @@ Bloqueio da movimentação das garantias vinculadas ao participante de negociaç
 
 ou participante de liquidação declarado inadimplente, quais sejam:
 
-60/435
+60/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3744,7 +3750,7 @@ Encerramento das posições sob responsabilidade do participante de negociação
 
 participante de liquidação declarado inadimplente, conforme seção 2.4.3.
 
-61/435
+61/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3804,7 +3810,7 @@ de negociação pleno ou participante de liquidação em questão em outras cade
 
 ou seja, relativamente a acessos, contas, operações, posições, garantias, ativos e direitos do
 
-62/435
+62/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3866,7 +3872,7 @@ A critério da câmara o encerramento das posições é realizado:
 
 participante de negociação pleno adimplente de sua preferência; ou
 
-63/435
+63/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3926,7 +3932,7 @@ Caso seja identificado, conforme seção 2.2.1, o comitente que motivou a inadim
 
 participante de negociação pleno ou participante de liquidação, então:
 
-64/435
+64/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -3986,7 +3992,7 @@ compensação que declarou inadimplente o participante de negociação pleno ou 
 
 liquidação. Caso as garantias sejam monetizadas pela B3, os recursos financeiros assim obtidos são
 
-65/435
+65/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4044,7 +4050,7 @@ da B3.
 
 responsabilidade do membro de compensação declarado inadimplente, ou em nome
 
-66/435
+66/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4100,7 +4106,7 @@ compensação declarado inadimplente;
 
 ▪ As garantias depositadas para o fundo de liquidação; e
 
-67/435
+67/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4160,7 +4166,7 @@ das obrigações deste participante perante a câmara, podendo tal utilização 
 
 monetização de tais ativos e mercadorias.
 
-68/435
+68/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4218,7 +4224,7 @@ de negociação, participante estrangeiro, participante de negociação pleno ou
 
 de liquidação, são passíveis de encerramento compulsório; e
 
-69/435
+69/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4276,7 +4282,7 @@ inadimplência em questão, então:
 
 e
 
-70/435
+70/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4338,7 +4344,7 @@ estrangeiros e pelos comitentes, sob responsabilidade destes, cujas garantias se
 
 passíveis de utilização; e
 
-71/435
+71/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4394,7 +4400,7 @@ negociação ou participante estrangeiro, são passíveis de utilização as gar
 
 comitentes com saldo líquido multilateral devedor, na data da inadimplência, sob o participante
 
-72/435
+72/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4458,7 +4464,7 @@ multilateral devedor (inclusive contas de participantes de negociação e partic
 
 estrangeiro com saldo líquido multilateral devedor na qualidade de comitente), na data da
 
-73/435
+73/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4522,7 +4528,7 @@ estrangeiro, conforme os procedimentos descritos no anexo 1, excluídos os comit
 
 cujos saldos líquidos multilaterais devedores tenham sido liquidados diretamente com
 
-74/435
+74/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4588,7 +4594,7 @@ conta CELP, conforme os procedimentos descritos no anexo 1, excluídos os comite
 
 cujos saldos líquidos multilaterais devedores tenham sido liquidados diretamente com
 
-75/435
+75/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4652,7 +4658,7 @@ negociação, participantes estrangeiros e comitentes sob referidos participante
 
 negociação plenos e participantes de liquidação; e
 
-76/435
+76/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4710,7 +4716,7 @@ Conforme estabelecido no regulamento da câmara, a falha de um participante no c
 
 obrigações pode ser caracterizada como situação de devedor operacional ou como inadimplência. As
 
-77/435
+77/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4736,7 +4742,7 @@ câmara. Sem prejuízo desta disposição, a alocação final de perdas entre os
 
 respeitar a sequência originalmente prevista.
 
-78/435
+78/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4800,7 +4806,7 @@ manutenção da posição de recompra, conforme o ativo, durante alguns dias –
 
 adiamento da liquidação originalmente contratada - idealmente até que a entrega possa ser cumprida. No
 
-79/435
+79/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4866,7 +4872,7 @@ comitentes que não receberão a quantidade esperada do ativo) e definição da 
 
 cada um não receberá em D. Esta seleção de comitentes e a definição das quantidades não
 
-80/435
+80/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -4926,13 +4932,15 @@ se houver, correspondente à quantidade Q do ativo; e
 
 empréstimo do ativo: o lançamento de débito, no seu saldo líquido multilateral em
 
-81/435
+81/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 (viii) moeda nacional, a liquidar no mesmo dia, do valor dado pelo produto q p  , onde
 
-q é a quantidade objeto do contrato de empréstimo ainda não entregue e p é o
+q
+
+é a quantidade objeto do contrato de empréstimo ainda não entregue e p é o
 
 preço de fechamento do ativo no dia anterior.
 
@@ -5004,7 +5012,7 @@ a câmara não tenha determinado o prosseguimento à etapa (x),
 
 o processo retorna à etapa (i), porém sem uma nova execução da etapa (v).
 
-82/435
+82/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5068,7 +5076,7 @@ negociação pleno ou participante de liquidação, a depender da modalidade de
 
 colateralização de operações do mercado à vista sob a qual o comitente atue;
 
-83/435
+83/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5098,7 +5106,7 @@ especial e o tratamento usual, são apresentados os fluxogramas do procedimento 
 
 Figura 3.1.- Fluxograma das etapas (i) a (ix) do tratamento especial de falha de entrega
 
-84/435
+84/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5126,7 +5134,7 @@ seja alcançada
 
 O procedimento para execução da ordem de recompra é descrito a seguir:
 
-85/435
+85/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5154,9 +5162,9 @@ da última posição de
 
 participante de liquidação responsável pelo
 
-comitente credor.
-
 falha de entrega)
+
+comitente credor.
 
 Execução da ordem de recompra
 
@@ -5222,7 +5230,7 @@ líquido multilateral em moeda nacional dos membros de compensação das partes 
 
 vendedora de tais operações. Adicionalmente, as despesas da parte compradora, decorrentes de tais
 
-86/435
+86/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5240,9 +5248,11 @@ max , Credor Exec Credor V Q P P =  − 0 (3.1)
 
  
 
+max , , Devedor Exec Devedor Credor Devedor V Q P P P P =  − − 0
+
  
 
-max , , Devedor Exec Devedor Credor Devedor V Q P P P P =  − − 0 (3.2)
+(3.2)
 
 onde
 
@@ -5282,7 +5292,7 @@ concordarem com o cancelamento; e
 
 (ii) O ativo devido estiver disponível para entrega.
 
-87/435
+87/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5380,7 +5390,7 @@ Em caso de deferimento, que requer o cumprimento
 
 de todas as etapas anteriores, a câmara cancela a
 
-88/435
+88/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5440,7 +5450,7 @@ A reversão é realizada pela câmara em Última falha D + 4, e resulta no ressa
 
 qual foi emitida a correspondente ordem de recompra, de eventuais custos e prejuízos correspondentes ao
 
-89/435
+89/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5456,9 +5466,11 @@ max , Credor Fechamento Credor V Q P P =  − 0 (3.3)
 
  
 
+max , , Devedor Fechamento Devedor Credor Devedor V Q P P P P =  − − 0
+
  
 
-max , , Devedor Fechamento Devedor Credor Devedor V Q P P P P =  − − 0 (3.4)
+(3.4)
 
 onde
 
@@ -5504,7 +5516,7 @@ apresentada, as seguintes providências:
 
 Apuração da quantidade de cotas de ETF de renda fixa ainda não entregue.
 
-90/435
+90/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5516,9 +5528,9 @@ estrangeiro, participante de negociação pleno ou participante de liquidação 
 
 compensação responsáveis pela falha de entrega, junto ao sistema de contratação de
 
-empréstimo de ativos mantido pela B3, cumprindo-se a entrega de quantidade Q de cotas de
+empréstimo de ativos mantido pela B3, cumprindo-se a entrega de quantidade Q de cotas de ETF
 
-ETF de renda fixa obtidas por meio desta operação (Q Q  ).
+de renda fixa obtidas por meio desta operação (Q Q  ).
 
 Caso Q Q
 
@@ -5572,7 +5584,7 @@ operacionais.
 
 saldo líquido multilateral do dia, do valor financeiro dado pelo produto da quantidade
 
-91/435
+91/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5648,7 +5660,7 @@ A posição de recompra do comitente devedor é considerada no cálculo de risco
 
 atualização da margem requerida do comitente.
 
-92/435
+92/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5724,7 +5736,7 @@ etapa (x) antes de se completar o período de encerramento da carteira do comite
 
 ainda que a obrigação de entrega não tenha sido cumprida integralmente.
 
-93/435
+93/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5762,7 +5774,7 @@ reversão da recompra, tal etapa é acionada após dez dias úteis da falha orig
 
 exemplo.
 
-94/435
+94/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5836,7 +5848,7 @@ câmara.
 
 Tabela 3.3 – Procedimentos para execução da ordem de recompra
 
-95/435
+95/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5872,9 +5884,11 @@ max , Credor Exec Credor V Q P P =  − 0 (3.5)
 
  
 
+max , , Devedor Exec Devedor Credor Devedor V Q P P P P =  − − 0
+
  
 
-max , , Devedor Exec Devedor Credor Devedor V Q P P P P =  − − 0 (3.6)
+(3.6)
 
 onde
 
@@ -5898,7 +5912,7 @@ todos os negócios e posições, referenciados no ativo, do comitente devedor fa
 
 previsão de liquidação por entrega na ocasião da falha de entrega; e
 
-96/435
+96/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -5978,7 +5992,7 @@ disponível para o agente de custódia do comitente
 
 devedor faltoso.
 
-97/435
+97/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6066,7 +6080,7 @@ No dia útil seguinte à data do registro da solicitação de cancelamento da or
 
 contrário.
 
-98/435
+98/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6096,9 +6110,11 @@ max , Credor Fechamento Credor V Q P P =  − 0 (3.7)
 
  
 
+max , , Devedor Fechamento Devedor Credor Devedor V Q P P P P =  − − 0
+
  
 
-max , , Devedor Fechamento Devedor Credor Devedor V Q P P P P =  − − 0 (3.8)
+(3.8)
 
 onde
 
@@ -6128,7 +6144,7 @@ de todos os negócios e posições, referenciados no ativo, do comitente devedor
 
 previsão de liquidação por entrega na ocasião da falha de entrega.
 
-99/435
+99/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6196,7 +6212,7 @@ BCB por meio de instituições credenciadas.
 
 (viii) Registro de posições de recompra:
 
-100/435
+100/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6274,7 +6290,7 @@ moeda nacional, a liquidar no mesmo dia, do valor dado pelo produto q p
 
 fechamento do ativo no dia anterior.
 
-101/435
+101/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6352,7 +6368,7 @@ Caso contrário (ou seja, caso não se verifique alguma das condições a, b e c
 
 inadimplente, ainda que a obrigação de entrega não tenha ainda sido cumprida integralmente.
 
-102/435
+102/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6384,7 +6400,7 @@ virtude de inadimplência, falhe na entrega de certa quantidade do ativo que nã
 
 ofertas de empréstimo ou no mercado de balcão organizado. Suponha, também, que não ocorra o
 
-103/435
+103/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6450,7 +6466,7 @@ negociação pleno.
 
 Tabela 3.5 – Procedimentos para execução da ordem de recompra – mercado de renda fixa pública
 
-104/435
+104/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6510,7 +6526,7 @@ de todos os negócios e posições, do comitente credor prejudicado, com previs�
 
 quando da falha de entrega.
 
-105/435
+105/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6608,7 +6624,7 @@ câmara, seu consentimento quanto ao cancelamento
 
 da ordem de recompra.
 
-106/435
+106/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6680,7 +6696,7 @@ recompra, de eventuais custos e prejuízos correspondentes ao ativo não entregu
 
 dos custos incorridos pela parte credora, os seguintes valores são creditados e debitados dos saldos líquidos
 
-107/435
+107/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6722,7 +6738,7 @@ de todos os negócios e posições, do comitente devedor faltoso, com previsão 
 
 na ocasião da falha de entrega.
 
-108/435
+108/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6782,7 +6798,7 @@ Não havendo garantias suficientes ou implicando as operações desenquadramento
 
 limites de concentração de posição em aberto, a câmara comunica ao ambiente de registro a não
 
-109/435
+109/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6842,7 +6858,7 @@ posições totais em contratos de empréstimo do ativo i, considerando-se as pos
 
 nível do comitente sob determinado participante de negociação pleno ou participante de
 
-110/435
+110/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6910,7 +6926,7 @@ realizadas no dia e alocadas, até o momento da apuração do risco, para
 
 suas contas sob responsabilidade de P, todas sob a modalidade de
 
-111/435
+111/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -6968,7 +6984,7 @@ liquidação responsável pelo comitente em questão, e (ii) decidir sobre o def
 
 A análise da solicitação pelo Comitê Interno de Risco de Contraparte Central se baseará, entre outros, em
 
-112/435
+112/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7032,7 +7048,7 @@ livro de ofertas no momento da avaliação;
 
 de investidor não residente, conforme o caso) e a mesma conta da oferta avaliada; e
 
-113/435
+113/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7094,7 +7110,7 @@ instrumento-equivalente são agregadas em uma posição única no instrumento-eq
 
 conforme o mesmo critério de ponderação de risco que o define.
 
-114/435
+114/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7156,7 +7172,7 @@ de compensação o depósito de garantias adicionais; e
 
 ▪ Adotar outras medidas prudenciais visando a mitigação de riscos operacionais e de contraparte.
 
-115/435
+115/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7220,7 +7236,7 @@ compensação; e
 
 (iv) nos negócios realizados em nome do comitente, na data da avaliação.
 
-116/435
+116/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7288,7 +7304,7 @@ existente, se:
 
 ou
 
-117/435
+117/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7350,7 +7366,7 @@ notória reputação e credibilidade, aprovado pela B3. A B3 deve possuir acesso
 
 sistema de administração de risco pré-negociação utilizado pela entidade administradora de
 
-118/435
+118/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7408,7 +7424,7 @@ parâmetros de taxa de empréstimo;
 
 (iii) Mecanismo de controle do número de mensagens por segundo (throttle).
 
-119/435
+119/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7470,7 +7486,7 @@ pelo membro de compensação, uma vez que este figura como responsável, em últ
 
 pela liquidação das operações, cabendo a ele o depósito de garantias exigidas do participante.
 
-120/435
+120/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7506,9 +7522,9 @@ função do limite de risco intradiário a ele atribuído, das garantias deposit
 
 às suas operações, sendo representado algebricamente conforme a seguinte equação:
 
-= + + − (4.2)
-
 P P MC P P P SO LRI Garantias Garantias Risco
+
+= + + − (4.2)
 
 ,
 
@@ -7538,7 +7554,7 @@ P Garantias : volume de garantias depositadas pelo participante de negociação 
 
 participante de liquidação P para a finalidade saldo operacional
 
-121/435
+121/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7594,7 +7610,7 @@ A seguir apresenta-se o detalhamento do cálculo de cada componente do risco do 
 
 negociação pleno ou participante de liquidação.
 
-122/435
+122/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7654,11 +7670,11 @@ CORE
 
 A SemGar Risco
 
-1 , calculada pelo módulo CORE1 da metodologia CORE descrita no capítulo 7 (Cálculo de
+1 , calculada pelo módulo CORE1 da metodologia CORE descrita no capítulo 7 (Cálculo
 
 ,
 
-risco).
+de risco).
 
 (c) Risco residual de operações alocadas e sob a modalidade de colateralização pelo
 
@@ -7670,7 +7686,7 @@ participante de negociação pleno ou participante de liquidação P e sob a mod
 
 colateralização pelo comitente (componente Op alocadas col comit RiscoRes da equação (4.3)) é dada pela
 
-123/435
+123/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7746,7 +7762,7 @@ colateralização pelo comitente; e
 
 ou seja, para a finalidade garantia de operações; e
 
-124/435
+124/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7796,7 +7812,7 @@ destino), se o repasse não for rejeitado; e
 
 origem) a partir da rejeição do repasse da operação.
 
-125/435
+125/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7854,7 +7870,7 @@ Caso o valor de risco da operação cuja alocação se pretende cancelar - tomad
 
 o valor de garantia requerida se considerada isoladamente (ou seja, como a única
 
-126/435
+126/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7868,7 +7884,9 @@ submetida à verificação da regra 2.
 
 Regra 2: Sejam
 
-▪ P SO e P SO os valores de saldo operacional do participante de negociação
+▪ P SO e P SO
+
+os valores de saldo operacional do participante de negociação
 
 pleno ou participante de liquidação obtidos considerando-se, respectivamente,
 
@@ -7902,9 +7920,7 @@ ou sem alteração de titularidade, depende de análise de risco pela câmara.
 
 Sejam
 
-▪
-
-C Origem RiscoRes
+▪ C Origem RiscoRes
 
 e C Origem RiscoRes
 
@@ -7918,9 +7934,7 @@ conta de origem da posição considerando, respectivamente, a manutenção da
 
 posição nesta conta e a efetivação da transferência; e
 
-▪
-
-C Destino RiscoRes
+▪ C Destino RiscoRes
 
 e C Destino RiscoRes
 
@@ -7934,7 +7948,7 @@ conta de destino da posição e calculados conforme a equação (4.6)
 
 considerando-se, respectivamente, sua posição original (ou seja, sem a posição
 
-127/435
+127/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -7982,7 +7996,9 @@ em aumento do risco do comitente e/ou violação do saldo operacional do corresp
 
 participante de negociação pleno ou participante de liquidação.
 
-Sejam C RiscoRes e C RiscoRes os valores de risco residual do comitente, calculados conforme a
+Sejam C RiscoRes e C RiscoRes
+
+os valores de risco residual do comitente, calculados conforme a
 
 equação (4.6) considerando-se, respectivamente, a manutenção da cobertura de
 
@@ -8012,7 +8028,7 @@ do risco do comitente e/ou violação do saldo operacional do correspondente par
 
 negociação pleno ou participante de liquidação.
 
-128/435
+128/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8076,7 +8092,7 @@ operacionais, dos parâmetros e das demais informações utilizadas em seu cálc
 
 liquidação conhecer o funcionamento do monitoramento de risco intradiário e os correspondentes
 
-129/435
+129/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8152,7 +8168,7 @@ participante de liquidação, ou seja, caso o percentual de utilização do sald
 
 valor superior a 100% (cem por cento), são adotadas as seguintes medidas:
 
-130/435
+130/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8212,7 +8228,7 @@ enquadramento de seu limite decorra de problemas operacionais alheios à sua
 
 vontade;
 
-131/435
+131/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8274,7 +8290,7 @@ O critério de cálculo da multa referida no item (iv)(b) será estabelecido e d
 
 ofício circular, podendo o valor da multa ser definido em função do valor do desenquadramento do
 
-132/435
+132/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8296,7 +8312,7 @@ A B3 informará ao BCB, à CVM e à BSM sobre a aplicação das penalidades prev
 
 anteriores.
 
-133/435
+133/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8356,7 +8372,7 @@ compra ou opção de venda), dentre outros.
 
 O Limite 1 é aplicado aos seguintes níveis de agregação de participantes:
 
-134/435
+134/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8436,7 +8452,7 @@ Caso o limite de concentração de posição em aberto para o total de posiçõe
 
 termo e de empréstimo de ativos seja atingido ou violado, a B3 adotará os seguintes procedimentos:
 
-135/435
+135/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8500,7 +8516,7 @@ A B3 monitora diariamente as posições agregadas de grupos de comitentes, forma
 
 por ela definidos, em relação aos limites de concentração de posição em aberto. A exigência de
 
-136/435
+136/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8566,7 +8582,7 @@ forma particularizada para um ou mais participantes ou para o mercado como um to
 
 inclusive, para a natureza do risco do conjunto de operações do portfólio dos participantes;
 
-137/435
+137/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8606,13 +8622,13 @@ caso 0
 
 i Q 
 
-, sendo denominada, respectivamente em cada caso, e
-
-i cp Q
+, sendo denominada, respectivamente em cada caso, i cp Q
 
 ,
 
 , i vd Q.
+
+e
 
 Para contratos de swap e a termo de moeda do mercado de balcão organizado, os quais envolvem
 
@@ -8638,7 +8654,7 @@ Para os contratos de opção do mercado de derivativos financeiros e de commodit
 
 instrumento varia conforme a opção tenha ou não tipo definido.
 
-138/435
+138/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8738,7 +8754,7 @@ i Q Total
 
 contratos.
 
-139/435
+139/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -8874,7 +8890,7 @@ i i i
 
  
 
-140/435
+140/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9028,7 +9044,7 @@ negociados no mercado de renda variável com liquidação financeira, um instrum
 
 cada ativo-objeto.
 
-141/435
+141/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9156,7 +9172,7 @@ Para os contratos de empréstimo e de operações compromissadas sobre ativos ne
 
 mercado de renda fixa pública, um instrumento é definido pelo conjunto dos contratos de
 
-142/435
+142/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9262,7 +9278,7 @@ e de commodities com liquidação financeira, um instrumento i é definido pelo 
 
 sobre o mesmo par de ativos-objeto e pertencentes à mesma faixa de vencimentos.
 
-143/435
+143/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9348,17 +9364,17 @@ n, n = 1 ou 2;
 
 L i n ( ),
 
-Total
+i Q Total
 
-i Q : posição total em aberto no mercado do instrumento i.
+: posição total em aberto no mercado do instrumento i.
 
 A B3 pode, a seu exclusivo critério, adotar diferentes valores para os parâmetros ( )
 
-L i n
-
 P i n , e ( ),
 
-, de acordo com o tipo da posição e o nível de agregação dos participantes.
+L i n ,
+
+de acordo com o tipo da posição e o nível de agregação dos participantes.
 
 Para contratos de swap e contratos a termo de moeda, i Q Total
 
@@ -9390,7 +9406,7 @@ l CNTR
 
 onde:
 
-144/435
+144/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9528,7 +9544,7 @@ i
 
 onde:
 
-145/435
+145/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9542,11 +9558,11 @@ i Circ : quantidade do ativo-objeto i em circulação;
 
 P i n , ( )
 
-L i n ( ),
-
 : parâmetro, em valor percentual, definido pela B3 para o instrumento i, para os limites
 
 n, n = 1 ou 2;
+
+L i n ( ),
 
 : quantidade fixa, definida pela B3 para o instrumento i, para os limites n, n = 1 ou 2;
 
@@ -9598,7 +9614,7 @@ objeto de negociação do mercado de renda variável e renda fixa privada, são 
 
 seguintes equações:
 
-146/435
+146/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9674,7 +9690,7 @@ AG1 e AG2 pode permitir compensação entre quantidades compradas e vendidas de 
 
 mesmo comitente, dependendo do tipo de contrato.
 
-147/435
+147/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9766,7 +9782,7 @@ Comit G
 
 (5.13)
 
-148/435
+148/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9850,7 +9866,7 @@ Posições compradas e vendidas em determinado instrumento não são compensadas
 
 nível de agregação de participantes.
 
-149/435
+149/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -9944,7 +9960,7 @@ o somatório das quantidades do ativo-objeto i A associadas a todas as posiçõe
 
 aberto no mercado.
 
-150/435
+150/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -10038,6 +10054,10 @@ As quantidades agregadas compradas para os níveis de agregação AG3, AG4 e AG5
 
 respectivamente, pelas equações 5.13, 5.14 e 5.15.
 
+151/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 As quantidades agregadas vendidas para os mesmos níveis de agregação de participantes são
 
 determinadas de modo equivalente, considerando-se ( ),
@@ -10045,10 +10065,6 @@ determinadas de modo equivalente, considerando-se ( ),
 i k Q Comit P como a quantidade vendida
 
 ,
-
-151/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 do comitente Comit na opção pertencente ao instrumento i, com preço de exercício k, sob a
 
@@ -10130,13 +10146,13 @@ são definidas, respectivamente, pelas equações 5.13, 5.14 e 5.15, substituind
 
 As quantidades agregadas delta-equivalentes vendidas são determinadas de modo equivalente.
 
+152/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Para as opções com exercício contínuo, adicionalmente às agregações supracitadas, as quantidades
 
 serão agregadas em valor absoluto.
-
-152/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 5.2.4 Quantidade agregada para opções sobre ativos negociados nos mercados de renda variável e
 
@@ -10200,6 +10216,10 @@ j K
 
 Figura 5.1: Conjunto de preços do ativo-objeto
 
+153/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Para cada j
 
 S , são determinadas duas quantidades do ativo-subjacente:
@@ -10209,10 +10229,6 @@ E : a quantidade potencial de obrigação de entrega do ativo-objeto em T, dada 
 j
 
 das quantidades de ativo-objeto referentes às posições vendidas sem cobertura em opção
-
-153/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 de compra com preço de exercício menor do que j
 
@@ -10304,6 +10320,10 @@ responsabilidade do participante de negociação pleno ou participante de liquid
 
 de agregação AG1 são determinadas, respectivamente, pelas seguintes equações:
 
+154/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 AG
 
 i cp j j cp Q Comit P Q=
@@ -10323,10 +10343,6 @@ i vd j j vd Q Comit P Q=
 1 (5.25)
 
 , min
-
-154/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A quantidade agregada comprada no instrumento i do comitente Comit , no nível de agregação
 
@@ -10372,15 +10388,15 @@ As quantidades agregadas vendidas no grupo de instrumentos GA para todos os nív
 
 de participantes são calculadas de modo equivalente às quantidades agregadas compradas.
 
+155/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Quantidade total em aberto no mercado para um ativo-objeto
 
 A quantidade total em aberto no mercado de opções sobre ativos negociados nos mercados de
 
 renda variável e renda fixa privada é obtida considerando-se o grupo de instrumentos de um
-
-155/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 mesmo ativo-objeto e é medida em quantidade do ativo-objeto das opções desse grupo de
 
@@ -10432,6 +10448,10 @@ A quantidade agregada do comitente Comit no instrumento i, sob a responsabilidad
 
 participante de negociação pleno ou participante de liquidação P, no nível de agregação AG1,
 
+156/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 AG Comit P
 
 Q ,
@@ -10447,10 +10467,6 @@ vendidos de titularidade deste comitente sob responsabilidade de P. Para swaps d
 base comprado ou vendido deve ser dividido pela respectiva cotação inicial de cada contrato, e assim,
 
 convertido em quantidades de ações.
-
-156/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A quantidade agregada do comitente Comit no instrumento i, no nível de agregação AG2, é dada
 
@@ -10512,17 +10528,19 @@ i CNTR : conjunto de contratos de opção flexível que definem o instrumento i;
 
 : delta do l-ésimo contrato de opção flexível pertencente ao instrumento i, ou seja, a
 
-i CNTR .
+i CNTR
+
+.
+
+157/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A quantidade agregada no instrumento i do comitente Comit , sob a responsabilidade do
 
 participante de negociação pleno ou participante de liquidação P, no nível de agregação AG1, é
 
 definida pela equação:
-
-157/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 AG
 
@@ -10590,6 +10608,10 @@ Comit , sob a responsabilidade do participante de negociação pleno ou particip
 
 liquidação P, no nível de agregação AG1, é dada pela equação:
 
+158/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 = AG AG
 
 Q Comit P Q Comit P
@@ -10613,10 +10635,6 @@ onde TA é o grupo de instrumentos composto por todas as opções de um mesmo ti
 funcionalidade sobre um mesmo ativo-objeto A.
 
 A quantidade agregada delta-equivalente vendida é determinada de modo equivalente.
-
-158/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A quantidade agregada delta-equivalente comprada no grupo de instrumentos TA do comitente
 
@@ -10678,6 +10696,10 @@ A Opc A Termo A Emp A Q Q Q Q = + + (5.31)
 
 , , , i i i i
 
+159/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 5.2.8 Quantidade agregada para grupos de contratos derivativos e de empréstimo de ativos com
 
 exposição comum a um determinado fator primitivo de risco (FPR)
@@ -10687,10 +10709,6 @@ A adequação das posições em um grupo de instrumentos com exposição comum a
 fator primitivo de risco (FPR) aos limites de concentração de posição em aberto é avaliada em relação
 
 ao somatório das quantidades equivalentes de instrumento pivô do grupo.
-
-159/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 As posições de termo de ações ou de empréstimo de ativos que tenham sido objeto de solicitação
 
@@ -10748,6 +10766,10 @@ responsabilidade do participante de negociação pleno ou participante de liquid
 
 de agregação AG2, é dada pela equação:
 
+160/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 QGF
 
 AG2(Comit)=∑ QGF
@@ -10763,10 +10785,6 @@ As quantidades agregadas compradas totais do grupo GF dos contratos detidos pelo
 pertencentes ao grupo de comitentes G, nos níveis de agregação AG3 e AG4, são dadas,
 
 respectivamente, pelas equações:
-
-160/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 QGF,cp
 
@@ -10830,6 +10848,10 @@ ExcessoLimi,2 =max[QP−Limite2 ,0]
 
 onde:
 
+161/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 i P MargemAdic ,
 
 : margem adicional requerida do participante P;
@@ -10841,10 +10863,6 @@ quantidade agregada de um instrumento ou grupo de instrumentos;
 ProRataExcessoi: proporção de cada instrumento em relação à quantidade total agregada do
 
 participante P;
-
-161/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Qi: quantidade de contratos do instrumento i. Nos casos de grupos de instrumentos
 
@@ -10906,6 +10924,10 @@ associadas não prejudiquem a qualidade do processo de formação de preços seg
 
 da B3; e
 
+162/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 (iii) tal manutenção não represente risco à estabilidade do funcionamento da câmara.
 
 O pedido de dispensa deve ser formalizado pelo participante à B3 por meio de solicitação contendo a
@@ -10917,10 +10939,6 @@ enquadramento pleiteada, o prazo de vigência da dispensa, a descrição detalha
 de posição superior ao limite e, caso seja requerido pela B3, quaisquer outros elementos comprobatórios ou
 
 declaratórios de tal necessidade. Caso o pedido de dispensa abranja contratos com vencimentos distintos
-
-162/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 sobre um mesmo ativo-objeto, com potencial necessidade de rolagem de posição entre estes instrumentos,
 
@@ -10950,41 +10968,41 @@ definem o valor do limite ou redução da liquidez do instrumento em questão;
 
 outras operações com valores mobiliários do mesmo emissor, operações que tenham o mesmo
 
-ativo subjacente ou operações que tenham ativo subjacente altamente correlacionado, a critério da
+163/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+(c) (d) (e) (f) (g) (h) ativo subjacente ou operações que tenham ativo subjacente altamente correlacionado, a critério da
 
 B3, detidas pelo comitente;
 
-(c) Desenquadramento de posição em decorrência do exercício da atividade do comitente como
+Desenquadramento de posição em decorrência do exercício da atividade do comitente como
 
 formador de mercado para o contrato em questão;
 
-(d) Desenquadramento de posição em decorrência de operações estruturadas ou operações de
+Desenquadramento de posição em decorrência de operações estruturadas ou operações de
 
 portfólio que visem sintetizar resultados financeiros e que apresentem, de forma agregada, risco
 
 inferior a uma ou mais de suas partes;
 
-(e) Desenquadramento de posição em decorrência de contratação de empréstimo diferenciado,
+Desenquadramento de posição em decorrência de contratação de empréstimo diferenciado,
 
 utilizado pelo agente estabilizador de oferta pública de distribuição de valores mobiliários;
 
-(f) Desenquadramento de posição em decorrência de contratação de empréstimo na modalidade
+Desenquadramento de posição em decorrência de contratação de empréstimo na modalidade
 
 tomador ou doador para evitar falha de entrega de ativos;
 
-(g) Desenquadramento de posição por comitente em decorrência de posições sob responsabilidade
+Desenquadramento de posição por comitente em decorrência de posições sob responsabilidade
 
 de diferentes centros decisórios para fins de realização de operações nos mercados financeiro e/ou
-
-163/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 de capitais ou motivadas por diferentes estratégias de investimento, desde que tais operações
 
 sejam devidamente segregadas em contas distintas; e
 
-(h) Desenquadramento de posição em contrato do mercado de derivativos de commodities que seja,
+Desenquadramento de posição em contrato do mercado de derivativos de commodities que seja,
 
 comprovadamente, necessária para fins de hedge de:
 
@@ -11016,6 +11034,10 @@ comitente, o risco do seu portfólio, a capacidade financeira do comitente e dos
 
 de responsabilidades, a qualidade das atividades de controles internos e conformidade do comitente,
 
+164/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 segundo avaliação da B3, a motivação da posição e de sua manutenção, os impactos potenciais decorrentes
 
 do deferimento e do indeferimento do pedido e condições de negociação do instrumento envolvido. O
@@ -11041,10 +11063,6 @@ ocorrer de forma ordenada, respeitando a liquidez dos instrumentos e sem impacta
 formação de preço no mercado de derivativos, conforme plano constante da solicitação de
 
 dispensa aprovada pela B3;
-
-164/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 (ii) No caso de contrato com liquidação por entrega física, o comitente responsável pela entrega
 
@@ -11077,6 +11095,10 @@ a ela associadas não prejudiquem a qualidade do processo de formação de preç
 O não cumprimento do previsto acima implicará advertência ou cobrança de multa, a ser aplicada ao
 
 comitente e aos participantes de negociação pleno e participantes de liquidação por ele responsáveis, a
+
+165/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 qual será debitada do saldo líquido multilateral do membro de compensação. O valor da multa será
 
@@ -11114,10 +11136,6 @@ N  : conjunto dos N comitentes cujas posições em excesso dos respectivos Li
 
 nível 2 representam os maiores riscos, sendo N parâmetro estabelecido pela B3;
 
-165/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 j
 
 C RiscoExcesso : j-ésimo maior risco, dentre os comitentes, das posições que excedem o Limite
@@ -11148,7 +11166,7 @@ i Saldo 0 é calculado de acordo com o módulo CORE0 da metodologia CORE descrit
 
 do instrumento i.
 
-166/435
+166/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11212,7 +11230,7 @@ insolvência, negligência, fraude, má administração ou falha operacional do 
 
 no qual estejam depositados.
 
-167/435
+167/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11274,7 +11292,7 @@ O depósito de garantias deve ser efetuado em moeda nacional, podendo ser substi
 
 depósito de outros ativos e moedas, a critério da câmara.
 
-168/435
+168/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11332,7 +11350,7 @@ Investimento Financeiro;
 
 exterior).
 
-169/435
+169/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11386,7 +11404,7 @@ igual ou superior a R$ 1,00 (um real);
 
 úteis;
 
-170/435
+170/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11412,7 +11430,13 @@ A aceitação de ações e units que tenham sido admitidas à negociação na B3
 
 eventos corporativos, em data posterior ao início de algum dos períodos estabelecidos acima
 
-( m1 , m2 , m3 , m4 ou m5 dias úteis) será analisada pela B3 caso a caso.
+( m1 ,
+
+m2 ,
+
+m3 ,
+
+m4 ou m5 dias úteis) será analisada pela B3 caso a caso.
 
 A aceitação das demais ações e units admitidas à negociação na B3 depende de consulta prévia à
 
@@ -11422,7 +11446,13 @@ A B3 revisa e divulga periodicamente a lista de ações e units aceitas em garan
 
 de consulta prévia à câmara, bem como os valores atribuídos aos parâmetros p1 , p2 , 1 , 2 , m1
 
-, m2 , m3 , m4 e m5 do critério de elegibilidade acima estabelecido para ação e certificado de
+,
+
+m2 ,
+
+m3 ,
+
+m4 e m5 do critério de elegibilidade acima estabelecido para ação e certificado de
 
 depósito de ações (units) de companhia aberta admitida à negociação na B3 e os limites de aceitação
 
@@ -11442,11 +11472,11 @@ São elegíveis para aceitação em garantia os BDRs emitidos por instituições
 
 habilitadas pela CVM, que possuam como lastro (i) valor mobiliário emitido por companhia aberta
 
-com sede no exterior ou (ii) cota de ETF com índice de referência composto por ativos de renda fixa,
-
-171/435
+171/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+com sede no exterior ou (ii) cota de ETF com índice de referência composto por ativos de renda fixa,
 
 por ativos de renda variável negociados no exterior, por ouro ativo financeiro ou por prata ativo
 
@@ -11480,17 +11510,23 @@ diário negociado igual ou superior a 1.
 
 A aceitação de BDR que tenha sido admitido à negociação na B3, ou que sofreu eventos
 
-corporativos, em data posterior ao início de algum dos períodos estabelecidos acima ( m1 , m2 ,
+corporativos, em data posterior ao início de algum dos períodos estabelecidos acima ( m1 ,
+
+m2 ,
 
 m3 ou m4 dias úteis) será analisada pela B3 caso a caso.
 
 A B3 revisa e divulga periodicamente a lista de BDRs aceitos em garantia que não necessitam de
 
-consulta prévia à câmara, bem como os valores atribuídos aos parâmetros p1 ,1 , m1 , m2 , m3 e
+consulta prévia à câmara, bem como os valores atribuídos aos parâmetros p1 ,1 , m1 ,
 
-m4 do critério de elegibilidade acima estabelecido para BDR e os limites de aceitação de que trata
+m2 ,
 
-a seção 6.3.4.
+m3
+
+e m4 do critério de elegibilidade acima estabelecido para BDR e os limites de aceitação de que
+
+trata a seção 6.3.4.
 
 Somente é aceito como garantia o BDR:
 
@@ -11502,7 +11538,7 @@ Somente é aceito como garantia o BDR:
 
 origem responsáveis pela sua manutenção em custódia.
 
-172/435
+172/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11578,7 +11614,7 @@ de negócios igual ou superior a q ;
 
 diário negociado igual ou superior a 1 ; e
 
-173/435
+173/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11636,7 +11672,7 @@ depositante;
 
 (iii) Cujo teor e forma estejam em conformidade com os modelos estabelecidos pela B3;
 
-174/435
+174/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11694,21 +11730,21 @@ liquidez firmado com um ou mais bancos); ou
 
 (b) Que cumpram os seguintes critérios de aceitação;
 
-175/435
+175/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 (i) Apresentar, para o período dos últimos m1 dias úteis, média de preço de
 
-(ii) (iii) fechamento igual ou superior a R$ 1,00 (um real);
+fechamento igual ou superior a R$ 1,00 (um real);
 
-Ter sido negociado em pelo menos p1 % dos pregões realizados nos últimos m2
+(ii) Ter sido negociado em pelo menos p1 % dos pregões realizados nos últimos m2
 
 dias úteis;
 
-Apresentar, para o período dos últimos m3 dias úteis, mediana da quantidade diária
+(iii) Apresentar, para o período dos últimos m3 dias úteis, mediana da quantidade
 
-de negócios igual ou superior a q ;
+diária de negócios igual ou superior a q ;
 
 (iv) Apresentar, para o período dos últimos m4 dias úteis, mediana do volume
 
@@ -11734,7 +11770,11 @@ A B3 revisa e divulga periodicamente:
 
 (a) a lista de ETFs aceitos como garantia que não necessitam de consulta prévia à câmara;
 
-(b) os valores atribuídos aos parâmetros p1 , 1 , m1 , m2 , m3 e m4 do critério de
+(b) os valores atribuídos aos parâmetros p1 , 1 , m1 ,
+
+m2 ,
+
+m3 e m4 do critério de
 
 elegibilidade acima estabelecido para ETF cujo índice de referência é composto por ativos de renda
 
@@ -11744,7 +11784,7 @@ ativo financeiro; e
 
 (c) e os limites de aceitação de que trata a seção 6.3.4.
 
-176/435
+176/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11800,7 +11840,7 @@ diária de negócios igual ou superior a q ;
 
 financeiro diário negociado igual ou superior a 1 ; e
 
-177/435
+177/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11854,7 +11894,7 @@ Somente é aceita como garantia a debênture:
 
 (ii) Que seja aceita pelo BCB para a Linha Financeira de Liquidez (LFL);
 
-178/435
+178/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11916,7 +11956,7 @@ Os comitentes não residentes domiciliados nos Estados Unidos da América, no Re
 
 Holanda dos tipos indicados na tabela 6.1 e os comitentes residentes no Brasil estão autorizados a
 
-179/435
+179/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -11984,7 +12024,7 @@ Corporation)
 
 ▪ Legislação/regulação relevante: Federal Deposit Insurance Act
 
-180/435
+180/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12058,7 +12098,7 @@ Financial Conduct Authority (“FCA”)
 
 ▪ Legislação/regulação relevante: Companies Act 2006
 
-181/435
+181/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12124,7 +12164,7 @@ licensed pursuant to Section 2:12 or Section 2:13 Netherlands Financial Supervis
 
 op het financieel toezicht, "NFSA") ("Banks");
 
-182/435
+182/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12196,7 +12236,7 @@ Company");
 
 Netherlands Financial Supervision Act (Wet op het financieel toezicht, "NFSA")
 
-183/435
+183/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12268,7 +12308,7 @@ Cayman
 
 which are established as entities falling within:
 
-184/435
+184/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12338,7 +12378,7 @@ for collective investment, the law of 13 February 2007 relating to specialised i
 
 funds, the law of 23 July 2016 on reserved alternative investment funds.
 
-185/435
+185/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12378,7 +12418,7 @@ Tabela 6.1 – Tipos de comitentes não residentes, por jurisdição de origem, 
 
 ativos no exterior em garantia
 
-186/435
+186/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12464,7 +12504,7 @@ garantidor
 
 Tabela 6.2 – Finalidades de garantia aplicáveis a cada categoria de participante
 
-187/435
+187/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12560,7 +12600,7 @@ Título de emissão do tesouro
 
 mexicano (*) X
 
-188/435
+188/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12644,7 +12684,7 @@ no Brasil.
 
 (**) Carta de fiança bancária não é aceita como garantia de comitente que seja instituição financeira bancária.
 
-189/435
+189/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12698,7 +12738,7 @@ Os ativos depositados por determinado membro de compensação:
 
 Devem ser de propriedade do membro de compensação que os depositou; e
 
-190/435
+190/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12754,7 +12794,7 @@ O valor da carteira de garantias associada a determinado comitente é atualizado
 
 (ii) e (iii). De acordo com a metodologia CORE, um mesmo ativo que constitua garantia de
 
-191/435
+191/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12814,7 +12854,7 @@ Os limites em vigor para os ativos aceitos pela câmara em garantia são divulga
 
 revistos consoante critério da B3.
 
-192/435
+192/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12874,7 +12914,7 @@ O bloqueio de limites tem como efeito a rejeição de novos depósitos de garant
 
 títulos emitidos pelo banco emissor de garantias.
 
-193/435
+193/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -12920,9 +12960,9 @@ emissores de garantias são:
 
 2. Limite de depósito, por participante ou grupo de participantes, de títulos emitidos por
 
-determinado banco emissor de garantias ( ); e
+determinado banco emissor de garantias ( Banco emissor Participante LE
 
-Banco emissor Participante LE
+); e
 
 ,
 
@@ -12938,7 +12978,7 @@ ligado ao BE
 
 Estão definidos a seguir as características, as vedações e os critérios para ampliação de tais limites.
 
-194/435
+194/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13004,7 +13044,7 @@ Banco emissor P Banco emissor Participante
 
 , ,
 
-195/435
+195/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13068,7 +13108,7 @@ PNP, PL ou MC vinculado ao banco BE e tendo sob sua responsabilidade participant
 
 possuem garantias constituídas por títulos emitidos por este banco, a seguinte restrição se aplica:
 
-196/435
+196/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13138,7 +13178,7 @@ títulos exigida do banco emissor de garantias, caso verifique alteração signi
 
 seus preços de aceitação; e
 
-197/435
+197/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13202,7 +13242,7 @@ i
 
 onde
 
-198/435
+198/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13280,7 +13320,7 @@ Caso B - Caso em que há utilização de títulos emitidos pelo banco emissor de
 
 garantia de participantes ou grupos de participantes vinculados a participante de
 
-199/435
+199/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13346,7 +13386,7 @@ grupo de participantes, descontado do valor dos títulos públicos
 
 federais e moeda nacional depositados pelo banco emissor de
 
-200/435
+200/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13406,7 +13446,7 @@ O valor depositado como garantia pelo banco emissor de garantias para ampliaçã
 
 referentes ao depósito, como garantia, de títulos de sua emissão pode ser reservado para utilização
 
-201/435
+201/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13464,7 +13504,7 @@ garantias constituídas por CDBs, LCIs e LCAs; e
 
 L : parâmetro, em valor financeiro, estabelecido pela B3.
 
-202/435
+202/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13526,7 +13566,7 @@ do tesouro norte-americano de sua titularidade como garantia para terceiros, mes
 
 depósitos não representem violação dos limites.
 
-203/435
+203/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13590,7 +13630,7 @@ Os limites relativos à prestação de garantias para terceiros pelo participant
 
 (ii) Limite para prestação de garantia para cada terceiro (LGTP,Comitente).
 
-204/435
+204/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13644,7 +13684,7 @@ por ativos de titularidade do participante P; e
 
 p : percentual positivo, definido pela B3.
 
-205/435
+205/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13706,7 +13746,7 @@ negociação na B3, uma unit, uma debênture ou uma ação negociada no exterior
 
 ser aceito em garantia, ou se o respectivo limite de aceitação for reduzido, os novos
 
-206/435
+206/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13802,7 +13842,7 @@ N
 
 negociados no Brasil:
 
-207/435
+207/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -13960,7 +14000,7 @@ c i ( )
 
 de liquidez; e
 
-208/435
+208/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14036,7 +14076,7 @@ da j-ésima debênture componente do índice de referência do ETF
 
 de renda fixa privada;
 
-209/435
+209/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14114,7 +14154,7 @@ j=1
 
 (6.26)
 
-210/435
+210/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14174,7 +14214,7 @@ acima, e:
 
 (i) Atribui valor financeiro nulo à quantidade excedente depositada em garantia; e
 
-211/435
+211/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14236,7 +14276,7 @@ garantia, considerando-se posições e garantias conjuntamente, seja inferior ao
 
 do depósito de outra garantia sem risco de correlação desfavorável.
 
-212/435
+212/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14300,7 +14340,7 @@ exterior; a denominação “tipo i” de garantia refere-se ao tipo de ativo, o
 
 instrumento, que a constitui, tal como ações, CDBs, títulos públicos federais etc.;
 
-213/435
+213/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14364,7 +14404,7 @@ de assistência à liquidez, LIQ assume valor infinito;
 
 , j Dol
 
-214/435
+214/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14398,13 +14438,15 @@ pertencentes ao mesmo conglomerado financeiro, i = 1, 2, ..., n, é segregado em
 
 ilíquida e um parcela líquida, respectivamente Iliq
 
-i V e Liq
+i V e
 
-i V . A parcela considerada ilíquida é dada
+i V Liq
 
-pelo valor que excede metade do limite disponível à câmara para a monetização de garantias
+. A parcela considerada ilíquida é
 
-do tipo i, sendo a parcela remanescente considerada líquida, ou seja:
+dada pelo valor que excede metade do limite disponível à câmara para a monetização de
+
+garantias do tipo i, sendo a parcela remanescente considerada líquida, ou seja:
 
 i i i V V V = + Iliq Liq
 
@@ -14432,7 +14474,9 @@ min , 2
 
 =     (6.30)
 
-Considerando todo o conjunto de garantias V1 , V2 , ..., n V depositadas pelo participante ou
+Considerando todo o conjunto de garantias V1 ,
+
+V2 , ..., n V depositadas pelo participante ou
 
 grupo de participantes pertencentes ao mesmo conglomerado financeiro, a câmara
 
@@ -14466,7 +14510,7 @@ i
 
 1=
 
-215/435
+215/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14496,15 +14540,13 @@ j Dol
 
 j depositados em garantia que excede a metade do valor da linha de liquidez em dólares para
 
-tal ativo. Na medida em que a parcela
-
 Iliq
+
+tal ativo. Na medida em que a parcela ,
 
 V não pode ser imediatamente monetizada em
 
 j Dol
-
-,
 
 dólares, também não pode ser imediatamente monetizado em moeda nacional, sendo
 
@@ -14598,7 +14640,7 @@ dólar, que não pode ser monetizada no prazo da janela de liquidação da câma
 
 portanto, como ilíquida.
 
-216/435
+216/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -14620,9 +14662,7 @@ imediatamente monetizada em euros, denominada Iliq
 
 k Euro V
 
-, é dada pelo valor dos ativos do tipo
-
-,
+, , é dada pelo valor dos ativos do tipo
 
 k depositados em garantia que excede a metade do valor da linha de liquidez em euros para
 
@@ -14630,9 +14670,7 @@ tal ativo. Na medida em que a parcela Iliq
 
 k Euro V
 
-não pode ser imediatamente monetizada em
-
-,
+, não pode ser imediatamente monetizada em
 
 euros, também não pode ser imediatamente monetizada em moeda nacional, sendo
 
@@ -14698,11 +14736,15 @@ k
 
 1
 
+217/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Euro n
+
 A soma dos termos Iliq
 
 Euro V e
-
-Euro n
 
 V
 
@@ -14719,10 +14761,6 @@ k
 1=
 
 garantias depositadas no exterior sob a forma de euros e/ou outros ativos denominados em
-
-217/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 euro que não pode ser monetizada no prazo da janela de liquidação da câmara, caracterizada,
 
@@ -14798,13 +14836,13 @@ liquidação, sendo devolvidos os recursos sacados após a finalização do proc
 
 das garantias sob responsabilidade do participante inadimplente.
 
+218/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Para o adequado controle de risco de liquidez, a câmara estabelece como limite para o depósito
 
 de garantias ilíquidas uma fração do montante disponível à câmara.
-
-218/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 O valor de garantia ilíquida depositada pelo participante, ou grupo de participantes
 
@@ -14860,15 +14898,15 @@ são consideradas líquidas em função da existência de contratos específicos
 
 6.3.6 Limites para utilização de ativos depositados no exterior
 
+219/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O limite global, que corresponde ao montante total de garantias que pode ser mantido no
 
 exterior para fins de cumprimento de requisição de garantias, nos termos da Resolução BCB
 
 304 é dado por:
-
-219/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 LG
 
@@ -14938,13 +14976,13 @@ j LP : limite em percentual da margem requerida agregada estabelecido para o
 
 comitente j ∈ CP .
 
+220/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Sendo que:
 
 a. O limite total estabelecido para comitentes pertencentes ao conjunto CF é dado por:
-
-220/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 L L
 
@@ -15012,13 +15050,13 @@ limites individuais concedidos aos comitentes em ciclos anteriores; e (vi) crit�
 
 pelas Vice-Presidência de Operações - Negociação Eletrônica e CCP que visem, entre outros
 
+221/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 objetivos, fomentar a liquidez de determinados produtos e facilitar o ingresso de novos
 
 investidores não residentes no mercado nacional.
-
-221/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A B3 poderá alterar os critérios ao longo do tempo visando a otimização da utilização do limite
 
@@ -15080,11 +15118,11 @@ i t i t i GEXT RDEXT LF (6.45)
 
 , ,
 
-onde:
-
-222/435
+222/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+onde:
 
 i t GEXT
 
@@ -15152,15 +15190,15 @@ que exceder o(s) limite(s) violado(s).
 
 ▪ Reestabelecimento de limites em caso de desenquadramento passivo
 
+223/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Poderá ocorrer desenquadramento passivo de um comitente em relação ao seu limite ou ao
 
 limite global nas seguintes situações:
 
 (i) Redução da margem requerida agregada da câmara na data t ; e
-
-223/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 (ii) Aumento dos PUs desagiados com os respectivos valores considerados em reais dos
 
@@ -15230,6 +15268,10 @@ j D j D GEXT MR LF LP
 
 onde
 
+224/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 k
 
 j LP : percentual da margem requerida agregada da câmara que pode ser
@@ -15237,10 +15279,6 @@ j LP : percentual da margem requerida agregada da câmara que pode ser
 depositada pelo comitente j pertencente ao conjunto CP durante o ciclo
 
 trimestral k
-
-224/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Caso seja constatado desenquadramento, as quantidades em excessos serão valorizadas com
 
@@ -15286,15 +15324,15 @@ país emissor, tipo de título, prazo de vencimento do título, indexador, entre
 
 ativo.
 
+225/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 6.4 Monitoramento e atendimento das chamadas de garantia
 
 6.4.1 Periodicidade das chamadas de garantia
 
 6.4.1.1 Chamadas com periodicidade diária
-
-225/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Ocorrem diariamente, com base nas posições de fechamento do dia anterior, ou seja, após a
 
@@ -15344,13 +15382,13 @@ Depósitos referentes às contribuições para o fundo de liquidação são requ
 
 (iii) No processo de recomposição do fundo de liquidação.
 
+226/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Depósito de garantia requerida de banco emissor de garantias ocorre quando da necessidade de
 
 constituição de garantias de sua emissão, pelos participantes, em valor que represente violação dos
-
-226/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 limites a ele atribuídos pela B3. Os valores requeridos são informados ao banco emissor de
 
@@ -15406,15 +15444,15 @@ Término do período para movimentação de garantias em cotas de FIC e FILCB
 
 Término do período para movimentação de garantias em moeda nacional.
 
-17h00 Encerramento do período para movimentação de garantias depositadas no
-
-exterior.
-
-227/435
+227/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Horário Evento
+
+17h00 Encerramento do período para movimentação de garantias depositadas no
+
+exterior.
 
 18h30
 
@@ -15468,15 +15506,15 @@ composição do seu saldo líquido multilateral em moeda nacional, a ser liquida
 
 da chamada (D).
 
+228/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Às 13h00, em D, a câmara atualiza o valor do débito na composição do saldo líquido multilateral
 
 em moeda nacional do participante, correspondente a sua chamada de margem/garantias,
 
 reduzindo-o no montante das garantias por ele depositadas até este horário para as
-
-228/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 correspondentes finalidades. O valor atualizado do débito (V, 0
 
@@ -15540,6 +15578,10 @@ pelo membro de compensação, participante de negociação pleno ou participante
 
 responsável pelo comitente detentor do ativo;
 
+229/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 ▪ Apenas pelo participante de negociação pleno ou participante de liquidação, no caso de ativo
 
 por ele depositado para as finalidades saldo operacional, fundo de liquidação e limite de risco de
@@ -15549,10 +15591,6 @@ pré-negociação;
 ▪ Apenas pelo membro de compensação, no caso de ativo por ele depositado para as finalidades
 
 saldo operacional, fundo de liquidação e limite de risco de pré-negociação;
-
-229/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 ▪ No caso de carta de fiança bancária, apenas pelo participante de negociação pleno ou participante
 
@@ -15624,15 +15662,15 @@ PNP, PL, MC
 
 Figura 6.1 – Processo de depósito de garantias
 
+230/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 6.5.1.1 Requisição de depósito de garantia
 
 A requisição de depósito de garantia consiste na inclusão, no sistema de administração de
 
 garantias da câmara, pelos participantes de negociação plenos, participantes de liquidação,
-
-230/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 membros de compensação e bancos emissores de garantias e controladores garantidores,
 
@@ -15690,6 +15728,10 @@ tal sistema; ou
 
 necessárias para sua habilitação como participante do sistema de custódia da B3. Tais
 
+231/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 requisições são registradas pela câmara no seu sistema de administração de garantias,
 
 mediante instrução do fundidor de ouro.
@@ -15697,10 +15739,6 @@ mediante instrução do fundidor de ouro.
 ▪ Ao controlador garantidor cabe registrar requisições de depósito de garantias próprias
 
 para cumprimento dos requisitos de acesso de participantes de negociação plenos,
-
-231/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 participantes de liquidação e membros de compensação sob seu controle. Tais
 
@@ -15750,6 +15788,10 @@ O depósito de garantias sob a forma de títulos públicos federais é efetivado
 
 transferência dos títulos (especificados na requisição de depósito de garantia registrada no sistema
 
+232/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 de administração de garantias) para a conta da câmara, no BCB-SELIC. A transferência ocorre
 
 mediante instrução, no BCB-SELIC, do custodiante dos títulos e da câmara. Concluída essa
@@ -15759,10 +15801,6 @@ transferência e não havendo informações pendentes de registro ou confirmaç�
 considera-se finalizado o depósito dos títulos como garantia, ou seja, o saldo depositado é efetivado
 
 no sistema de administração de garantias da câmara.
-
-232/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Ação, cota de ETF, cota de fundo de investimento admitida à negociação na B3 certificado de
 
@@ -15816,6 +15854,10 @@ Certificado de Depósito Bancário (CDB), Letra de Crédito Imobiliário (LCI) e
 
 do Agronegócio (LCA)
 
+233/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O depósito de garantias sob a forma de CDB, LCI ou LCA é processado por meio da vinculação do
 
 CDB, LCI ou LCA à conta da câmara no correspondente sistema de depósito. Tal vinculação é
@@ -15823,10 +15865,6 @@ CDB, LCI ou LCA à conta da câmara no correspondente sistema de depósito. Tal 
 efetuada através de duplo comando no sistema de depósito (comandos do custodiante e da câmara).
 
 O depósito de garantias sob a forma de CDB, LCI ou LCA é encerrado mediante confirmação, do
-
-233/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 sistema de depósito para o sistema de administração de garantias da câmara, da efetivação da
 
@@ -15878,11 +15916,11 @@ As cotas de FILCB são automaticamente caucionadas em favor da câmara no moment
 
 adquiridas.
 
-A aquisição de cotas ocorre por meio das seguintes etapas:
-
-234/435
+234/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+A aquisição de cotas ocorre por meio das seguintes etapas:
 
 1. 2. 3. Transferência de valor em espécie (moeda local) para a conta do FILCB sob a custódia do
 
@@ -15942,7 +15980,7 @@ ou
 
 13h00.
 
-235/435
+235/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -15998,7 +16036,7 @@ sistema de administração de garantias da câmara mediante a confirmação do c
 
 conta da B3.
 
-236/435
+236/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16080,7 +16118,7 @@ identificação do ativo que se deseja retirar. As requisições de retirada sã
 
 participantes de negociação plenos, participantes de liquidação, membros de compensação,
 
-237/435
+237/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16146,7 +16184,7 @@ mediante instrução do fundidor de ouro.
 
 por ele depositadas para cumprimento dos requisitos de acesso pelos participantes a ele
 
-238/435
+238/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16206,7 +16244,7 @@ de retirada (D+0); ou
 
 (iv) A retirada implicar em descumprimento de requisitos de acesso estabelecidos pela B3.
 
-239/435
+239/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16264,7 +16302,7 @@ C C C C C SL D S D S D SLM Gar Bloqueada     = − + −   
 
 onde
 
-240/435
+240/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16316,21 +16354,21 @@ C SLM : saldo líquido multilateral em moeda nacional da conta C sob
 
 responsabilidade de P e MC, a ser liquidado na janela de liquidação da data
 
+C SLM  0 se valor devedor, D
+
 D;
 
 D
 
-C SLM  0 se valor devedor, D
-
 C SLM  0 se valor credor e D
 
-C SLM= 0 se
+C SLM= 0 se (i)
 
-(i) não houver valor a liquidar ou (i) o cálculo do saldo livre seja apurado após
+não houver valor a liquidar ou (i) o cálculo do saldo livre seja apurado após o
 
-o encerramento da janela de liquidação, tendo os participantes C, P e MC,
+encerramento da janela de liquidação, tendo os participantes C, P e MC, se
 
-se devedores, cumprido suas respectivas obrigações de pagamento; caso a
+devedores, cumprido suas respectivas obrigações de pagamento; caso a
 
 retirada de valor em espécie (moeda nacional) e cotas de FIC seja realizada via
 
@@ -16340,7 +16378,7 @@ janela de liquidação, considera-se
 
 C SLM= 0 ; e
 
-241/435
+241/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16358,9 +16396,9 @@ pagamento, ou seja, bloqueia-se a totalidade das garantias depositadas para cobe
 
 operações do comitente C.
 
-VR D A* , Denote-se por ( )
+Denote-se por ( )
 
-C
+VR D A* , C
 
 o valor disponível para retirada, em D, de garantias constituídas
 
@@ -16426,7 +16464,7 @@ C*
 
 é limitado ao valor do saldo livre de garantias nesta conta, se positivo, ou seja:
 
-242/435
+242/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16492,7 +16530,7 @@ atribuídos a estas contas ou participantes para fins de risco de pré-negociaç
 
 definido no capítulo 4 deste manual.
 
-243/435
+243/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16566,7 +16604,7 @@ ações negociadas no exterior excedentes em relação ao limite de aceitação 
 
 sendo considerados para cobertura de margem.
 
-244/435
+244/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -16632,23 +16670,23 @@ P P SL D Gar Depositada S  
 
 SO SO SO
 
-= + − (6.59)
-
 P P MC P S Gar Depositada Gar Depositada Gar Requerida
+
+= + − (6.59)
 
 ,
 
 onde:
+
+245/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 P SL D−1 : saldo livre, até o momento da apuração, de garantias depositadas pelo
 
 ( )SO
 
 participante P considerando (i) a margem requerida com base na
-
-245/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 posição de fechamento de D−1, e (ii) as garantias depositadas para a
 
@@ -16710,13 +16748,13 @@ posição de fechamento de D−1, no momento da
 
 apuração do saldo livre, para a finalidade saldo
 
+246/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 operacional referente às posições do mercado à vista e às
 
 operações não alocadas; e
-
-246/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 P Gar Requerida D : valor requerido, no momento da apuração do saldo livre,
 
@@ -16750,8 +16788,6 @@ onde:
 
 P Gar Depositada FLI
 
-P Valor Requerido FLI
-
 valor das garantias depositadas, até o momento da apuração
 
 do saldo livre, pelo participante P como contribuição para o
@@ -16764,6 +16800,12 @@ fins da regra 4 descrita a seguir, esse valor não inclui as
 
 garantias objeto da retirada;
 
+247/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+P Valor Requerido FLI
+
 valor requerido, no momento da apuração do saldo livre, do
 
 participante P como contribuição para o fundo de
@@ -16775,10 +16817,6 @@ P Gar Bloqueada FLI
 valor, em D, das garantias bloqueadas pela câmara,
 
 constituídas pelo mesmo ativo que constitui a garantia
-
-247/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 objeto da retirada, depositadas pelo participante P para o
 
@@ -16834,6 +16872,10 @@ descrita a seguir, este valor não inclui as garantias objeto da
 
 retirada;
 
+248/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 N : quantidade de comitentes para os quais estejam alocados
 
 títulos públicos de titularidade do participante P depositados
@@ -16853,10 +16895,6 @@ i
 P para a finalidade garantia de operações alocada para o i-
 
 ésimo comitente; e
-
-248/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 P Gar Bloqueada GO
 
@@ -16928,6 +16966,10 @@ espécie (moeda nacional) ou cotas de FIC é vedada pela câmara, caso o saldo
 
 líquido multilateral em moeda nacional do participante de negociação pleno ou
 
+249/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 participante de liquidação P*
 
 seja devedor na data da retirada, ou seja, para moeda
@@ -16947,10 +16989,6 @@ D
 SLM   0 (6.63)
 
 P
-
-249/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Regra 3: A retirada da garantia é vedada pela câmara caso seja negativo o saldo livre total
 
@@ -17056,6 +17094,10 @@ FLI(D) ,0]
 
 negociação (finalidade limite de risco pré-negociação):
 
+250/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O saldo livre numa determinada data D para esta finalidade é definido como o maior valor em
 
 garantias depositadas por participantes de negociação plenos e participantes de
@@ -17067,10 +17109,6 @@ negociação atribuídos por estes participantes às contas sob sua responsabili
 definido no capítulo 4 deste manual. Assim sendo, toda solicitação de liberação de garantia
 
 depositada sob a finalidade de limite de risco de pré-negociação será, portanto, analisada pela
-
-250/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 B3, que avaliará os riscos de pré-negociação e os respectivos limites atribuídos pelos
 
@@ -17114,6 +17152,10 @@ liquidação até o momento da apuração do saldo livre, em D;
 
 para fins das regras 1 e 2 descritas a seguir, este valor inclui as
 
+251/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 garantias objeto da retirada; para fins da regra 3 descrita a
 
 seguir, este valor não inclui as garantias objeto da retirada;
@@ -17121,10 +17163,6 @@ seguir, este valor não inclui as garantias objeto da retirada;
 FLI Valor Requerido : valor requerido pela B3 como contribuição do membro de
 
 compensação para o fundo de liquidação; e
-
-251/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 FLI
 
@@ -17194,6 +17232,10 @@ estarem alocadas para os participantes sob sua
 
 responsabilidade, sem as garantias objeto da retirada caso
 
+252/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 estas tenham como finalidade saldo operacional; para fins
 
 das regras 1 e 2 descritas a seguir, este valor inclui as
@@ -17201,10 +17243,6 @@ das regras 1 e 2 descritas a seguir, este valor inclui as
 garantias objeto da retirada; para fins da regra 3 descrita a
 
 seguir, este valor não inclui as garantias objeto da retirada;
-
-252/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 N : quantidade de participantes de negociação plenos e
 
@@ -17286,6 +17324,10 @@ de estarem alocadas para comitentes sob sua
 
 responsabilidade, sem as garantias objeto da retirada caso
 
+253/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 estas tenham como finalidade saldo operacional; para fins das
 
 regras 1 e 2 descritas a seguir, este valor inclui as garantias
@@ -17293,10 +17335,6 @@ regras 1 e 2 descritas a seguir, este valor inclui as garantias
 objeto da retirada; para fins da regra 3 descrita a seguir, este
 
 valor não inclui as garantias objeto da retirada;
-
-253/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 GO
 
@@ -17352,13 +17390,17 @@ f
 
 VR D A ,
 
- o valor disponível para retirada, na data D, de tal garantia. As seguintes regras
-
 MC
+
+ o valor disponível para retirada, na data D, de tal garantia. As seguintes regras
 
 ( )
 
 compõem o critério de liberação de garantias alocadas para tais finalidades.
+
+254/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Regra 1: A retirada da garantia é vedada pela câmara caso não exista saldo positivo de
 
@@ -17367,10 +17409,6 @@ garantias depositadas pelo membro de compensação MC*
 para alguma finalidade
 
 dentre (i), (ii) e (iii), ou seja
-
-254/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 f
 
@@ -17522,6 +17560,10 @@ houver valor a liquidar ou caso o cálculo do saldo livre seja apurado após o
 
 encerramento da janela de liquidação.
 
+255/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Regra 3: Caso a retirada não seja vedada pela câmara, então o volume de garantia passível
 
 de retirada é limitado ao valor do saldo livre de garantias depositadas para a
@@ -17529,10 +17571,6 @@ de retirada é limitado ao valor do saldo livre de garantias depositadas para a
 finalidade f pelo membro de compensação MC*
 
 , ou seja:
-
-255/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 FLI FLI
 
@@ -17626,6 +17664,10 @@ Regra 2: Caso a retirada não seja vedada pela câmara, o valor passível de ret
 
 ao valor do saldo livre de garantias do banco emissor de garantias, se positivo.
 
+256/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O saldo livre de garantias do banco emissor de garantias é dado por:
 
 BE BE BE BE SL D Gar Depositada Gar Requerida Gar Bloqueada (6.74)
@@ -17633,10 +17675,6 @@ BE BE BE BE SL D Gar Depositada Gar Requerida Gar Bloqueada (6.74)
 ( )= − −
 
 onde
-
-256/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 BE Gar Depositada : valor total das garantias depositadas pelo banco emissor de
 
@@ -17676,6 +17714,10 @@ Regra 2: Caso a retirada não seja vedada pela câmara, o valor passível de ret
 
 ao valor do saldo livre de garantias do controlador garantidor, se positivo.
 
+257/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O saldo livre de garantias do controlador garantidor é dado por:
 
 0 max , , Requerido Observado Requerido Observado
@@ -17692,51 +17734,51 @@ P
 
 onde:
 
-257/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-CG Gar Depositada P AFD Requerido
-
-Observado
-
-P AFD P PL Requerido
-
-Observado
-
-P PL CG Gar Bloqueada : valor total das garantias depositadas pelo controlador garantidor, até
+CG Gar Depositada : valor total das garantias depositadas pelo controlador garantidor, até
 
 o momento da avaliação da requisição de retirada, para cumprimento
 
 de requisitos de acesso dos participantes a ele vinculados;
 
+P AFD Requerido
+
 : valor de ativos financeiros desvinculados requerido do participante P,
 
 no momento da apuração do saldo;
 
-: valor de ativos financeiros desvinculados do participante P
+Observado
+
+P AFD : valor de ativos financeiros desvinculados do participante P
 
 considerado pela B3, nos termos do manual de acesso da B3, no
 
 momento da apuração do saldo;
 
+P PL Requerido
+
 : valor de patrimônio líquido requerido do participante P, no momento
 
 da apuração do saldo;
 
-: valor de patrimônio líquido do participante P considerado pela B3, nos
+Observado
+
+P PL : valor de patrimônio líquido do participante P considerado pela B3, nos
 
 termos do manual de acesso da B3, no momento da apuração do saldo;
 
 e
 
-: valor, em D, das garantias bloqueadas pela câmara, constituídas pelo
+CG Gar Bloqueada : valor, em D, das garantias bloqueadas pela câmara, constituídas pelo
 
 mesmo ativo que constitui a garantia objeto da retirada, depositadas
 
 pelo controlador garantidor.
 
 (f) Liberação de garantias depositadas por participantes estrangeiros
+
+258/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A finalidade para a qual pode ser alocada uma garantia depositada pelo participante
 
@@ -17755,10 +17797,6 @@ operações):
 O saldo livre de garantias constituídas por títulos emitidos pelo tesouro norte-americano
 
 de titularidade do participante P depositados para seus comitentes é dado por:
-
-258/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 N
 
@@ -17820,6 +17858,10 @@ P para a finalidade garantia de operações alocada para o i-
 
 ésimo comitente; e
 
+259/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 P Gar Bloqueada GO
 
 : valor das garantias bloqueadas pela câmara, constituídas pelo
@@ -17853,10 +17895,6 @@ P
 = 0 se SLP∗
 
 GO(D)<0 (6.77)
-
-259/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Regra 2: Caso a retirada não seja vedada pela câmara, então o volume de garantia passível
 
@@ -17900,6 +17938,10 @@ constituição de saldo para inserção de oferta doadora no sistema de contrata
 
 ou para cumprimento de obrigação de entrega, devidamente solicitada pelo participante por meio
 
+260/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 do sistema de gestão de ativos, a câmara transfere o título diretamente no BCB-SELIC, da conta de
 
 garantias para a conta de depósito do participante, sendo tal transferência automaticamente
@@ -17921,10 +17963,6 @@ livre, cabe ao agente de custódia do titular do ativo instruir esta transferên
 depositária da B3, conforme o disposto no manual de procedimentos operacionais desta. Caso o
 
 agente de custódia e o participante não sejam a mesma instituição, o número desta movimentação
-
-260/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 (número da guia) na central depositária da B3 deve ser registrado no sistema de administração de
 
@@ -17964,6 +18002,10 @@ A retirada de garantias sob a forma de CDB, LCI ou LCA se dá quando a câmara o
 
 conta no sistema de depósito do CDB, LCI ou LCA. O número de comando da desvinculação é
 
+261/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 informado pelo sistema de administração de garantias da câmara ao participante que registrou a
 
 requisição de retirada, o qual deverá ser utilizado pelo custodiante do proprietário do título para
@@ -17981,10 +18023,6 @@ administração de garantias da câmara, após a aceitação da requisição de 
 física fica disponível para retirada pelo banco emissor de garantias ou pelo participante
 
 responsável pelo afiançado.
-
-261/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Cotas do fundo de investimento B3 Margem Garantia Renda Fixa Referenciada DI Fundo de
 
@@ -18026,6 +18064,10 @@ liquidação; e
 
 (iii) O membro de compensação, no caso de retirada de garantia por ele depositada.
 
+262/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 ▪ Via mensageria do SPB, é solicitado pelo participante de negociação pleno, participante
 
 de liquidação ou membro de compensação, via sistema de administração de garantias da
@@ -18044,17 +18086,13 @@ após a aceitação da requisição de retirada.
 
 O resgate de cotas ocorre por meio das seguintes etapas:
 
-262/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-1. 2. O sistema de administração de garantias da câmara informa ao Banco B3 S.A. a quantidade
+1. O sistema de administração de garantias da câmara informa ao Banco B3 S.A. a quantidade
 
 de cotas e o valor financeiro objeto da retirada solicitada pelo membro de compensação,
 
 participante de negociação pleno, participante de liquidação ou B3;
 
-O Banco B3 S.A. providencia o resgate de cotas e credita o valor financeiro na conta corrente
+2. O Banco B3 S.A. providencia o resgate de cotas e credita o valor financeiro na conta corrente
 
 indicada pelo cotista (membro de compensação, participante de negociação pleno,
 
@@ -18088,6 +18126,10 @@ garantia do comitente;
 
 correspondente membro de compensação, no caso de retirada de garantia
 
+263/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 depositada pelo participante de negociação pleno ou participante de
 
 liquidação; e
@@ -18107,10 +18149,6 @@ responsável pelo(s) participante(s) envolvido(s).
 de liquidação ou membro de compensação, via sistema de administração de garantias da
 
 câmara, o envio da mensagem LDL0015 para transferência dos recursos para a conta de
-
-263/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Liquidação ou conta Reservas Bancárias do liquidante do correspondente membro de
 
@@ -18150,6 +18188,10 @@ Títulos de emissão dos tesouros norte-americano, alemão, francês, holandês,
 
 canadense, ADRs e ações negociadas no exterior
 
+264/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 A retirada de tais tipos de ativos é efetivada por meio (i) da transferência dos ativos, instruída pela
 
 câmara na central depositária na qual eles estão depositados, da conta da câmara para a conta
@@ -18165,10 +18207,6 @@ A transferência de garantia caracteriza-se pela movimentação de garantia entr
 comitente e, portanto, aplica-se apenas às garantias depositadas para a finalidade de garantia de
 
 operações.
-
-264/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Em caso de evento societário (fusão, incorporação ou cisão), a transferência ocorre entre contas de
 
@@ -18204,7 +18242,11 @@ membro de compensação MC, cujas posições são por ela cobertas. Considerando
 
 permitidas:
 
-1. 2. 3. Transferência entre contas do comitente sob o mesmo participante de negociação pleno
+265/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+1. 2. 3. 4. Transferência entre contas do comitente sob o mesmo participante de negociação pleno
 
 ou participante de liquidação e o mesmo membro de compensação, ou seja, a garantia é
 
@@ -18228,11 +18270,7 @@ transferida de ( ), , C P MC para ( ), , C P MC  
 
 .
 
-265/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-4. Transferência entre contas do comitente sob participantes de negociação plenos ou
+Transferência entre contas do comitente sob participantes de negociação plenos ou
 
 participantes de liquidação distintos e membros de compensação distintos, ou seja, a
 
@@ -18250,7 +18288,7 @@ A transferência de garantia, sem transferência das correspondentes posições,
 
 seguintes etapas:
 
-1. 2. 3. 4. Registro da solicitação de transferência, no sistema de administração de garantias da
+1. 2. Registro da solicitação de transferência, no sistema de administração de garantias da
 
 câmara, pelo participante de negociação pleno ou participante de liquidação de
 
@@ -18276,7 +18314,11 @@ de destino, por meio do sistema de administração de garantias, de sua intenç�
 
 recebimento da garantia objeto da transferência;
 
-Avaliação da câmara, conforme critério de retirada de garantia; e
+266/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+3. 4. Avaliação da câmara, conforme critério de retirada de garantia; e
 
 Efetivação da transferência, caso a avaliação da câmara não indique violação de risco
 
@@ -18297,10 +18339,6 @@ constante do manual de procedimentos operacionais da câmara;
 2. Registro, no sistema de administração de garantias da câmara, pelo participante de
 
 negociação pleno ou participante de liquidação de origem (P), da requisição de
-
-266/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 transferência da garantia, informando o código da transferência de posições obtido na
 
@@ -18334,6 +18372,10 @@ contratos derivativos e de empréstimo podem ser transferidos da carteira de gar
 
 carteira de cobertura, na sua conta na central depositária da B3. Para tanto, o participante de
 
+267/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 negociação pleno ou participante de liquidação responsável pelo comitente deve registrar a
 
 solicitação de transferência, no sistema de controle de posições da câmara, a qual será deferida ou
@@ -18353,10 +18395,6 @@ de ofertas ocorre mediante a execução do procedimento de retirada de garantia,
 6.5.2.3, e do procedimento de cobertura, objeto do manual de procedimentos operacionais da
 
 câmara.
-
-267/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 6.6.4. Utilização de ativos depositados como garantia para liquidação do saldo líquido multilateral
 
@@ -18394,6 +18432,10 @@ nacional do comitente, a liquidar na mesma data, chamada de margem no valor corr
 
 déficit.
 
+268/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 6.6.5. Distribuição de garantias entre contas (distribuição por comando)
 
 O comitente detentor de mais de uma conta sob um ou mais participantes de negociação plenos
@@ -18417,10 +18459,6 @@ O processo de retirada de uma garantia distribuída para outras contas deve ser 
 participante de negociação pleno ou participante de liquidação responsável pela conta em que
 
 o ativo está efetivamente depositado.
-
-268/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Em caso de inadimplência do comitente, a utilização de qualquer garantia distribuída para sua
 
@@ -18454,6 +18492,10 @@ O valor referente a pagamento de juros de determinado título público federal d
 
 garantia é transferido para a câmara, pelo BCB-SELIC, na data do evento. O valor recebido pela
 
+269/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 câmara, correspondente a todos os títulos registrados em suas contas no BCB-SELIC, é transferido
 
 àqueles que possuem o título depositado em garantia, ou seja:
@@ -18477,10 +18519,6 @@ caso; e
 aos controladores garantidores, por meio de transferência bancária ou transferência de
 
 recursos via STR para os respectivos liquidantes, conforme o caso.
-
-269/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Por meio do sistema de administração de garantias da câmara os participantes podem consultar
 
@@ -18516,6 +18554,10 @@ da sua conta de depósito, na central depositária da B3, na qual a ação, unit
 
 depositado.
 
+270/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Os valores referentes a pagamento de dividendos, juros sobre capital próprio e bonificação sobre
 
 ações, units, cota de fundo de investimento admitida à negociação na B3 e BDRs depositados em
@@ -18539,10 +18581,6 @@ carteira de garantias da sua conta de depósito, na central depositária na qual
 depositada. O participante de negociação pleno ou participante de liquidação deve solicitar à
 
 câmara o repasse do valor atribuído a um participante sob sua responsabilidade e este participante
-
-270/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 deve arcar com os custos decorrentes de tal transferência. A transferência de tais valores está sujeita
 
@@ -18574,6 +18612,10 @@ de ativos depositados em garantia por determinado participante adimplente, e uti
 
 na liquidação de suas obrigações.
 
+271/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Este processo de monetização depende de autorização da câmara e abrange apenas as garantias
 
 depositadas por comitentes, excluídas as cartas de fiança bancária e os ativos depositados por
@@ -18600,35 +18642,31 @@ reconhecida.
 
 mecanismo de monetização (o qual deve ser de natureza operacional e não recorrente, cabendo tal
 
-271/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 caracterização exclusivamente à câmara) e a suficiência de tempo para a execução de todas as etapas
 
 do processo até a conclusão da liquidação das obrigações;
 
 3. Caso a solicitação seja deferida pela câmara, esta providencia a monetização dos ativos
 
-4. 5. especificados na solicitação e recebe os recursos dela oriundos; para cada ativo, o prazo para
+especificados na solicitação e recebe os recursos dela oriundos; para cada ativo, o prazo para
 
 recebimento dos recursos depende da data em que foi efetivada a operação de venda e do ciclo de
 
 liquidação do ativo;
 
-Após o recebimento dos recursos, estes são registrados no sistema de administração de garantias
+4. Após o recebimento dos recursos, estes são registrados no sistema de administração de garantias
 
 como garantia em espécie, para a mesma conta do comitente na qual estava registrado o ativo
 
 monetizado; e
 
-Os recursos registrados na etapa anterior são retirados pelo participante de negociação pleno ou
+5. Os recursos registrados na etapa anterior são retirados pelo participante de negociação pleno ou
 
 participante de liquidação, em montante limitado ao saldo de garantias livres, se positivo, e desde
 
 que sejam atendidos todos os critérios para retirada de garantia da conta em questão.
 
-272/435
+272/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18686,7 +18724,7 @@ performance que realizam cálculos em tempo quase real (near time evaluations). 
 
 de portfólios tratados simultaneamente (escalabilidade horizontal).
 
-273/435
+273/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18706,9 +18744,9 @@ manual). Esses grupos distintos de operações representam diferentes exposiçõ
 
 forma, a metodologia CORE é aplicada em três módulos de cálculo distintos:
 
-▪ CORE0: módulo de cálculo de risco de operações alocadas e sob a modalidade de colateralização
+▪ CORE0: módulo de cálculo de risco de operações alocadas e sob a modalidade de colateralização pelo
 
-pelo comitente;
+comitente;
 
 ▪ CORE1: módulo de cálculo de risco de operações não alocadas; e
 
@@ -18744,7 +18782,7 @@ O diagrama a seguir ilustra as etapas de cálculo, as quais são apresentadas de
 
 e 7.6.
 
-274/435
+274/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18780,7 +18818,7 @@ do processo de encerramento os seguintes procedimentos:
 
 (i) a liquidação de obrigações pendentes;
 
-275/435
+275/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18842,7 +18880,7 @@ não ser objeto de posições pertencentes ao portfólio, definidos como instrum
 
 imunização, de forma a reduzir exposições a fatores de risco selecionados.
 
-276/435
+276/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18906,7 +18944,7 @@ subjacentes, relativas à capacidade de absorção e à sensibilidade a novas of
 
 vencimento pode ser realizada operação estruturada de rolagem; a definição do valor deste
 
-277/435
+277/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -18948,7 +18986,7 @@ somente a partir da tarde de D+2 (pior caso), ainda que, no caso de inadimplênc
 
 pudessem ser iniciadas antecipadamente.
 
-278/435
+278/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19010,7 +19048,7 @@ de risco, é liquidado em D+2. Considera-se, também, a última liquidação, em
 
 A2 decorrente da reversão realizada. Ambos os fluxos de caixa são contabilizados no cálculo de risco,
 
-279/435
+279/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19040,7 +19078,7 @@ Figura 7.4 - Encerramento de posição em contrato futuro com quantidade equival
 
 limite de liquidez diária
 
-280/435
+280/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19082,7 +19120,7 @@ Q das opções e o segundo referente ao pagamento
 
 de prêmio P6 da quantidade remanescente.
 
-281/435
+281/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19122,7 +19160,7 @@ conforme cenários de risco. Para posição comprada é gerado um fluxo financei
 
 ocorra o exercício. A figura 7.8 ilustra esse caso, para uma opção (quantidade Q) de vencimento em
 
-282/435
+282/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19152,7 +19190,7 @@ tipo swap ou contrato a termo com liquidação financeira, com vencimento distan
 
 encerramento desta posição envolve a transferência de titularidade do contrato mediante troca de
 
-283/435
+283/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19188,7 +19226,7 @@ Figura 7.11 - Encerramento de posição de swap (ou contrato a termo) com liquid
 
 vencimento próximo
 
-284/435
+284/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19232,7 +19270,7 @@ financeiro de crédito - a figura 7.14 ilustra o caso, com vencimento da opção
 
 posição vendida é gerado um fluxo financeiro de débito - a figura 7.15 ilustra o caso, com
 
-285/435
+285/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19264,7 +19302,7 @@ Figura 7.16 - Encerramento de posição comprada em opção flexível, via venci
 
 acionamento da barreira knock-in
 
-286/435
+286/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19288,7 +19326,7 @@ Figura 7.18 - Encerramento de posição comprada em opção flexível em D+T, vi
 
 de titularidade
 
-287/435
+287/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19328,7 +19366,7 @@ principal na liquidação da posição comprada. Dessa forma, ambos os fluxos de
 
 de Q P  em D+N, e o recebimento de Q P  2 em D+N+2) são contabilizados no cálculo de risco.
 
-288/435
+288/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19358,7 +19396,7 @@ Q P P  − 2 (parte não coberta do valor principal), a ser coberto pela gara
 
 em que o recurso de liquidez é insuficiente para cobrir todo o valor recuperável, um valor maior de
 
-289/435
+289/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19382,7 +19420,7 @@ Suponha agora que, no exemplo anterior, a quantidade Q de ativos fosse grande o 
 
 atingir o parâmetro de limite de liquidez diária considerado no modelo. Se esse parâmetro fosse, por
 
-290/435
+290/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19404,7 +19442,7 @@ Figura 7.22a - Encerramento de posição comprada no mercado à vista de renda v
 
 quantidade maior que o limite de liquidez diária
 
-291/435
+291/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19444,7 +19482,7 @@ A. A declaração, perante a câmara, da inadimplência do comitente, o que poss
 
 do tratamento de especial de falha de entrega, conforme descrito no capítulo 3 (Tratamento
 
-292/435
+292/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19508,7 +19546,7 @@ declarado, à câmara, como inadimplente pelo participante responsável, situaç
 
 posições do comitente devem ser encerradas em mercado. O objetivo do processo especial
 
-293/435
+293/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19570,7 +19608,7 @@ execução das operações que deram origem à posição, a operação de encerr
 
 executada a partir de D+2, conforme justificado na seção 7.3.
 
-294/435
+294/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19590,15 +19628,15 @@ consecutivos para que se completasse o encerramento da quantidade Q, conforme il
 
 7.25. A principal consequência no cálculo de risco é que as operações de encerramento de compra
 
-295/435
+295/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 estão sujeitas não somente ao preço P2 de D+2, estressado nos cenários de risco, mas também ao
 
-de D+3, possivelmente mais estressado que o primeiro nos cenários de risco, devido à sua
+preço P 3 de D+3, possivelmente mais estressado que o primeiro nos cenários de risco, devido à sua
 
-preço P 3 maior incerteza.
+maior incerteza.
 
 Figura 7.25 - Encerramento de posição vendida no mercado à vista de renda variável em quantidade
 
@@ -19614,7 +19652,7 @@ dará em D+2. Uma vez que não é necessária operação de encerramento, esse m
 
 independente de limites de liquidez diária e de cenários de risco.
 
-296/435
+296/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19654,7 +19692,7 @@ recompra no portfólio;
 
 A necessidade de se realizar uma operação de compra do ativo; e
 
-297/435
+297/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19708,7 +19746,7 @@ recompra poderá ser por ela executada sem a solicitação do participante de ne
 
 pleno ou do participante de liquidação responsável pelo comitente credor;
 
-298/435
+298/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19752,7 +19790,7 @@ Figura 7.28 - Encerramento de posição vendida no mercado à vista de cotas de 
 
 quantidade maior que o limite de liquidez diária
 
-299/435
+299/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19788,7 +19826,7 @@ Suponha um portfólio composto pelas seguintes posições no mercado à vista de
 
 sobre o mesmo ativo objeto:
 
-300/435
+300/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19818,7 +19856,7 @@ A metodologia considera o fluxo de ativos projetado a partir da combinação des
 
 conforme ilustrado na figura 7.32.
 
-301/435
+301/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19844,7 +19882,7 @@ Figura 7.33 - Projeção do fluxo de ativos dado pela combinação das liquidaç
 
 com a operação de encerramento, conforme exemplo
 
-302/435
+302/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19852,9 +19890,9 @@ Após a análise do fluxo de ativos e a definição da operação de encerrament
 
 projeta os fluxos de caixa resultantes em cada cenário de risco. Supondo que a operação de
 
-encerramento tenha sido simulada a um preço P2 , em D+2, de R$ 16,76 (dezesseis reais e
+encerramento tenha sido simulada a um preço P2 , em D+2, de R$ 16,76 (dezesseis reais e setenta
 
-setenta e seis centavos) em dado cenário de risco, os fluxos de caixa são dados pela figura 7.34.
+e seis centavos) em dado cenário de risco, os fluxos de caixa são dados pela figura 7.34.
 
 Figura 7.34 - Projeção dos fluxos de caixa resultantes em cenário de risco, conforme exemplo
 
@@ -19890,7 +19928,7 @@ Tais posições, ainda não liquidadas, são consideradas no modelo de risco con
 
 exemplos a seguir.
 
-303/435
+303/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19928,7 +19966,7 @@ correspondente ao valor principal da posição, pode ser parcialmente coberto, t
 
 utilização de recurso de liquidez, conforme explicado no item (a) dessa subseção (7.4.2.2).
 
-304/435
+304/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19966,7 +20004,7 @@ de falha de entrega ocorrida em D-1) e, portanto, revertida em D+4. O fluxo deve
 
 simulado nos cenários de risco em D+3. O fluxo resultante, Devedor V , fica assim projetado:
 
-305/435
+305/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -19996,13 +20034,13 @@ adota a hipótese de que esta operação é encerrada por meio da execução de 
 
 mercado à vista, de natureza contrária, ao preço do dia obtido no cenário de risco, e na mesma
 
-306/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 quantidade. Note que o fluxo financeiro depende do preço negociado e do cenário de risco. A figura
 
 7.38 ilustra esse caso.
+
+306/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Figura 7.38 - Encerramento de posição no mercado à vista de renda fixa privada
 
@@ -20030,10 +20068,6 @@ Figura 7.39 - Encerramento de posição vendida em opção sobre ativo de renda 
 
 vencimento distante
 
-307/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Suponha que no exemplo anterior a quantidade Q fosse grande o suficiente para atingir o limite de
 
 liquidez diária parametrizado para o instrumento em questão. Se esse parâmetro fosse, por exemplo,
@@ -20041,6 +20075,10 @@ liquidez diária parametrizado para o instrumento em questão. Se esse parâmetr
 equivalente a /
 
 Q 2 , seriam necessárias duas operações de encerramento em dias consecutivos para
+
+307/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 completar o encerramento da quantidade Q, conforme ilustrado na figura 7.40. Nesse caso, os dois
 
@@ -20074,13 +20112,13 @@ P2,
 
 avaliado em D+2 nos cenários de risco por meio de técnicas de apreçamento completo.
 
-308/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 Figura 7.41 – Encerramento de posição comprada em opção sobre ativo de renda variável com
 
 vencimento distante
+
+308/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Apesar de a opção listada sobre ativo de renda variável ser um derivativo cujo exercício envolve uma
 
@@ -20108,7 +20146,7 @@ Figura 7.42 - Encerramento de posição comprada, com vencimento próximo, em op
 
 ativo de renda variável
 
-309/435
+309/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20134,7 +20172,7 @@ financeira em D+4, gerando um fluxo de caixa relativo à diferença entre o pre�
 
 de encerramento e o preço médio da posição a termo comprada, conforme diagrama a seguir:
 
-310/435
+310/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20154,7 +20192,7 @@ Figura 7.45 - Encerramento de posição comprada a termo no mercado de renda var
 
 vencimento próximo
 
-311/435
+311/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20200,7 +20238,9 @@ provisionamento do recurso necessário para pagamento do fluxo financeiro líqui
 
 liquidação, caso este seja negativo no cenário de risco simulado. O preço simulado do novo contrato
 
-a termo, no cenário de risco, corresponde ao preço do ativo em D+2, P2 , levado a valor futuro na
+a termo, no cenário de risco, corresponde ao preço do ativo em D+2,
+
+P2 , levado a valor futuro na
 
 data de vencimento pela taxa de juros estressada ao período, em D+2,
 
@@ -20212,7 +20252,7 @@ fluxos no vencimento, quando negativa, é provisionada e lançada em D+T, e seu 
 
 de risco deverá ser coberto pelas garantias.
 
-312/435
+312/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20236,7 +20276,7 @@ O encerramento de posição tomadora em contrato de empréstimo de ativos de ren
 
 cotas de ETF de renda fixa, sem cobertura, requer, de forma geral, a cobertura das posições, a partir
 
-313/435
+313/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20272,7 +20312,7 @@ Figura 7.49a – Encerramento de posições tomadoras, sem cobertura, em emprés
 
 renda variável, com possibilidade de antecipação pelo doador
 
-314/435
+314/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20316,7 +20356,7 @@ Supondo que o contrato objeto da posição tomadora sem cobertura do exemplo ant
 
 próximo ao vencimento (por exemplo, vencendo em D+1), o tratamento é exatamente análogo ao
 
-315/435
+315/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20344,7 +20384,7 @@ encerramento, portanto, a entrega de ativos é projetada para D+T, conforme most
 
 seguir:
 
-316/435
+316/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20374,7 +20414,7 @@ No caso de posições doadoras cujo ativo objeto não é aceito em garantia, a o
 
 benefício estará condicionada à presença de outras posições envolvendo o mesmo ativo cuja soma
 
-317/435
+317/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20406,7 +20446,7 @@ Figura 7.52a – Encerramento de posição doadora em empréstimo de ativos de r
 
 vencimento longo (superior a D+5) e em período passível de antecipação pelo doador
 
-318/435
+318/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20434,7 +20474,7 @@ Figura 7.54 – Encerramento de posição doadora em empréstimo de ativos de re
 
 passível de liquidação até D+T
 
-319/435
+319/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20470,7 +20510,7 @@ No exemplo da figura 7.56 já não pode ocorrer o aproveitamento de ativos, dado
 
 acontece após a entrega devida.
 
-320/435
+320/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20506,7 +20546,7 @@ posição tomadora, de forma que não haja descasamento entre os fluxos de ativo
 
 7.57.
 
-321/435
+321/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20538,11 +20578,11 @@ O modelo pressupõe a possibilidade de adiamento da entrega caso a liquidação 
 
 encerramento não ocorra completamente antes da data da obrigação de entrega, através do processo
 
-322/435
+especial de tratamento de falha de entrega de ativos no mercado de renda fixa pública, conforme
+
+322/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-especial de tratamento de falha de entrega de ativos no mercado de renda fixa pública, conforme
 
 explicado no capítulo 3 (Tratamento de falha de entrega durante encerramento das posições do
 
@@ -20564,7 +20604,7 @@ do ativo em D+6. As vendas definitivas que constituem operações de encerrament
 
 de D+5, conforme figura 7.60.
 
-323/435
+323/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20606,13 +20646,13 @@ cobertura, em geral, supõe a solicitação da antecipação da liquidação em 
 
 obrigação de entrega para D+6. O objetivo da operação de encerramento é reduzir o risco de mercado
 
+324/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 o mais rapidamente possível, gerando, para tanto, compras definitivas a partir de D+2 com as
 
 respectivas liquidações a partir de D+3, conforme figura 7.62.
-
-324/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Figura 7.62 – Encerramento de posições de revenda descoberta com vencimento longo (superior a
 
@@ -20640,11 +20680,11 @@ Assim, tais operações também são submetidas aos parâmetros de prazo mínimo
 
 de liquidez diária, conforme a figura 7.63.
 
-Figura 7.63 – Encerramento de garantias com quantidade superior ao limite de liquidez diária
-
-325/435
+325/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Figura 7.63 – Encerramento de garantias com quantidade superior ao limite de liquidez diária
 
 Os fluxos de caixa positivos são gerados quando da liquidação dessas operações. Sob hipóteses de
 
@@ -20682,7 +20722,7 @@ uma posição de compra à vista, ambas sobre o mesmo ativo, sendo a soma das qu
 
 Q/2) equivalente ao dobro do limite de liquidez diária.
 
-326/435
+326/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20732,7 +20772,7 @@ D+161 Posição doadora - empréstimo não
 
 antecipável 12.000
 
-327/435
+327/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20754,7 +20794,7 @@ A compra à vista prevê um direito de recebimento de 18.000 ativos em D+2:
 
 Figura 7.68 - Projeção de recebimento de ativos referente à compra à vista, conforme exemplo
 
-328/435
+328/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20790,7 +20830,7 @@ de auxiliarem no cumprimento de outras obrigações financeiras. Portanto, nesse
 
 sobre ativos decorrente desta posição não é considerado para fins de cálculo de risco.
 
-329/435
+329/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20816,7 +20856,7 @@ em recursos financeiros. Após a liquidação dessa operação, não há mais su
 
 conforme mostra a figura 7.73.
 
-330/435
+330/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20844,7 +20884,7 @@ R$ 13.080 (a partir de D+4). Note-se que a pior necessidade de caixa acumulada f
 
 48.380. Na indisponibilidade de recursos de liquidez, esse deveria ser o valor a garantia requerida
 
-331/435
+331/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20902,7 +20942,7 @@ algumas datas de entrega de ativos poderão ser postergadas devido à impossibil
 
 As posições consideradas nessa etapa, juntamente com as garantias, são:
 
-332/435
+332/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -20962,7 +21002,7 @@ antecipação pelo doador.
 
 ▪ revendas sem cobertura.
 
-333/435
+333/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21024,7 +21064,7 @@ dias antes de D+T, no caso de cotas de ETF de renda fixa), considera-se o pedido
 
 de antecipação pelo doador na data de antecipação (o maior entre D+2 e um dia
 
-334/435
+334/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21090,7 +21130,7 @@ desconsiderada no item anterior se é possível o uso do seu saldo positivo de a
 
 para cumprimento de uma posterior obrigação de entrega decorrente de posições
 
-335/435
+335/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21154,7 +21194,7 @@ de ativos.
 
 ▪ Posições de recompra
 
-336/435
+336/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21214,7 +21254,7 @@ futuros.
 
 Os dois princípios conduzem ao seguinte procedimento, por ativo:
 
-337/435
+337/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21270,7 +21310,7 @@ Id D + 1 D + 2 D + 3 D + 4 D + 5 D + 6 D + 7 D + 8 D + 9 D + 10
 
 3 -2.000
 
-338/435
+338/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21332,7 +21372,7 @@ Dado que as operações de encerramento, algumas vezes, não são liquidadas a t
 
 obrigações de entrega de ativos, podem ocorrer falhas de entrega no processo de encerramento. A
 
-339/435
+339/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21374,7 +21414,7 @@ De forma geral, a metodologia de determinação completa da estratégia de encer
 
 portfólio e suas garantias pode ser assim representada:
 
-340/435
+340/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21446,7 +21486,7 @@ posições doadoras em empréstimo, todas sobre ativo de renda variável A, são
 
 metodologia que trata os fluxos de ativos. Um exemplo com conjunto idêntico de posições e
 
-341/435
+341/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21456,9 +21496,9 @@ cenário de risco em que o preço P2 , em D+2, do ativo A vale R$ 9,02, foram:
 
 Figura 7.76 - Fluxos de caixa resultantes do encerramento das posições e garantias submetidas
 
-a tratamento de fluxos de ativos, conforme exemplo, com preço P2 do ativo A em D+2 igual
+a tratamento de fluxos de ativos, conforme exemplo, com preço P2 do ativo A em D+2 igual a
 
-a R$ 9,02.
+R$ 9,02.
 
 As demais posições e garantias do portfólio seguem procedimentos específicos.
 
@@ -21480,7 +21520,7 @@ e R$ 113.009, no mesmo cenário de risco, a liquidação dos mesmos é projetada
 
 indicado na figura 7.78:
 
-342/435
+342/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21502,7 +21542,7 @@ de risco, em D+T. Supondo que o swap tenha sido avaliado em – R$ 91.832, no me
 
 de risco do exemplo, sua liquidação é assim projetada:
 
-343/435
+343/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21524,7 +21564,7 @@ Os fluxos de caixa acumulados resultantes são:
 
 – R$ 131.144 – até D+3,
 
-344/435
+344/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21586,7 +21626,7 @@ Operações estruturadas podem ser realizadas com o objetivo de reduzir exposiç
 
 fatores de risco secundários, minimizar descasamentos de exposição devidos a vencimentos
 
-345/435
+345/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21648,7 +21688,7 @@ i. Identificam-se os instrumentos que serão utilizados nas operações de imuni
 
 operações estruturadas e operações estruturadas de rolagem;
 
-346/435
+346/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21706,7 +21746,7 @@ Realizam-se as operações estruturadas referidas em (ix), respeitando-se os
 
 respectivos limites de liquidez diária;
 
-347/435
+347/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21772,7 +21812,7 @@ DDI 5º vencimento 10.000 91 0 272.000
 
 DOL 2º vencimento 15.000 26 5.000 274.000
 
-348/435
+348/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21876,7 +21916,7 @@ A partir de D+3 DDI 2º vencimento 26 273.000 0
 
 Tabela 7.4 – Instrumentos da ponta curta das operações estruturadas
 
-349/435
+349/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -21938,7 +21978,7 @@ horizonte de encerramento, com base nos prazos mínimos para execução, até o 
 
 máxima do prazo de encerramento:
 
-350/435
+350/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22014,7 +22054,7 @@ Vendida DDI 4º vencimento - 10,92
 
 Comprada DDI 5º vencimento 6,83
 
-351/435
+351/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22094,7 +22134,7 @@ Comprada
 
 DOL 2º vencimento
 
-352/435
+352/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22152,7 +22192,7 @@ imunização (50.000), realiza-se uma operação de compra (natureza contrária 
 
 exposição direcional) de 14.982 quantidades de DOL 1º vencimento.
 
-353/435
+353/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22240,7 +22280,7 @@ Note-se que, apesar de as posições proporcionarem hedge entre si, o vencimento
 
 contrato de DOL 1º vencimento, em D+5, implica em descasamento de exposição
 
-354/435
+354/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22306,7 +22346,7 @@ Realizam-se operações de rolagem, respeitando-se os limites de liquidez diári
 
 operações e os dias de rolagem dos contratos objeto das posições em instrumentos e
 
-355/435
+355/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22386,7 +22426,7 @@ Vendida
 
 DDI 1º vencimento
 
-356/435
+356/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22474,7 +22514,7 @@ v. Calcula-se o total de exposição direcional do conjunto de posições em ins
 
 ativos definidos em (A) ao PFR;
 
-357/435
+357/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22552,7 +22592,7 @@ DOL 2º vencimento 26 5.000 274.000 15.000 - 15.000
 
 DOL 1º vencimento 5 50.000 273.000 14.982 - 14.982
 
-358/435
+358/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22654,7 +22694,7 @@ Vendida - 2,72
 
 Comprada 2,73
 
-359/435
+359/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22710,7 +22750,7 @@ operação de rolagem:
 
 Q= abs(R$ 1,36 bilhões) / R$ 273.000=4.982
 
-360/435
+360/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22772,7 +22812,7 @@ D+1 D+2 D+3 D+4 D+5 ... D+T
 
 DDI 4º vencimento -40.000
 
-361/435
+361/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22916,7 +22956,7 @@ corresponde a uma data), resultante de uma posição original do portfólio ou d
 
 (tal como operações para monetização de garantias), sob o k-ésimo cenário.
 
-362/435
+362/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -22942,13 +22982,15 @@ V
 
 k k T k
 
- =           
-
-IxT ,   k (7.1)
+IxT ,
 
 k
 
+  k (7.1)
+
 ... ... ... ...
+
+ =           
 
   
 
@@ -23032,7 +23074,7 @@ estrutura temporal coerente, o retorno atribuído ao FPR para determinado horizo
 
 os retornos para os horizontes anteriores.
 
-363/435
+363/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23100,7 +23142,7 @@ correspondentes garantias são definidos fidedignamente pelo movimento históric
 
 retornos na amostra.
 
-364/435
+364/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23168,7 +23210,7 @@ política e economia, conduzidas por profissionais da B3 ou membros externos com
 
 reconhecida reputação sobre o assunto, bem como com a visão de especialistas em
 
-365/435
+365/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23248,7 +23290,7 @@ demais FPRs, determina-se um cenário de risco associado a uma potencial configu
 
 cenários para os fatores de 1 a F perfaz um novo cenário de risco.
 
-366/435
+366/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23298,7 +23340,7 @@ i GarIliq
 
 
 
-367/435
+367/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23354,7 +23396,7 @@ A perda permanente corresponde à perda final incorrida com a execução da estr
 
 encerramento em um dado cenário de risco. Tal resultado equivale à soma dos fluxos de caixa de todos
 
-368/435
+368/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23450,7 +23492,7 @@ na figura 7.73. O diagrama a seguir mostra o fluxo de caixa acumulado e a identi
 
 permanente (PP) e transitória (PT).
 
-369/435
+369/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23486,9 +23528,9 @@ tabela de parâmetros do modelo de risco, disponível no sítio da B3 na interne
 
 A utilização do recurso de liquidez não altera a perda permanente resultante do processo, porém
 
-implica em uma nova medida de perda transitória, denotada PT , inferior à perda transitória resultante
+implica em uma nova medida de perda transitória, denotada PT , inferior à perda transitória
 
-do processo sem a utilização do recurso de liquidez, e dada por:
+resultante do processo sem a utilização do recurso de liquidez, e dada por:
 
 ( ) ( ) ( )  =  +      min , 0 k k Pos k PT PT RL (7.10)
 
@@ -23498,7 +23540,9 @@ onde:
 
 ( )k
 
- , sem
+
+
+, sem
 
 considerar a utilização do recurso de liquidez; e
 
@@ -23506,15 +23550,17 @@ considerar a utilização do recurso de liquidez; e
 
 : recurso de liquidez associado ao encerramento de posições a ser utilizado no cenário
 
- .
+
 
 k
+
+.
 
 O recurso de liquidez considerado difere entre os módulos CORE0, CORE1 e CORE2 e é limitado de
 
 acordo com critério estabelecido pela B3. O participante pode, com base em seus critérios de
 
-370/435
+370/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23574,7 +23620,7 @@ A perda agregada constitui métrica de risco central na metodologia CORE, confor
 
 longo das seções que descrevem os módulos CORE0, CORE1 e CORE2.
 
-371/435
+371/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23636,7 +23682,7 @@ risco, como, por exemplo, quando posições em contratos de vencimento curto ser
 
 posições em contratos de vencimento mais longo. O eventual aumento de risco em função do
 
-372/435
+372/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -23655,6 +23701,10 @@ risco sob dois subconjuntos de posições e garantias, quais sejam:
 (ii) As garantias e as posições originais, excluídas as posições em derivativos listados
 
 financeiros e de commodities a X dias dos respectivos vencimentos.
+
+Quanto ao item (ii) acima, cabe destacar que não são excluídas as posições em contratos de opções
+
+com fluxos de caixa independentes dos cenários de risco, definidas na seção 7.10.1.1.
 
 Desse modo, a métrica de risco utilizada no processo de colateralização é obtida a partir do pior dentre
 
@@ -23688,133 +23738,275 @@ de captação, reduzindo assim o risco gerado por tal operação.
 
 O procedimento de margem mínima pode ser descrito como:
 
-▪ Agrupamento das posições em opções do portfólio do comitente por ativo-objeto, data de
+1. Agrupamento das posições em opções do portfólio do comitente por ativo-objeto, data de
 
 vencimento e por tipo (opção de compra e opção e venda).
 
-▪ Seleção dos conjuntos cuja posição lançadora agregada é maior que a posição titular
+2. Para cada conjunto de posições agrupadas:
 
-agregada, sendo o nível de agregação a quantidade.
-
-▪ Para cada conjunto selecionado:
-
-1. Cálculo do delta para cada posição em opção;
-
-373/435
+373/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-C  2. Para cada posição i lançadora de opção de compra cujo delta i
+2.1. Cálculo dos preços de exercício limites de alta e baixa para cada ativo-objeto das opções
 
-seja menor que o
+pertencentes ao conjunto selecionado. Os preços de exercício limites são determinados
 
-parâmetro definido como delta mínimo ( min  ), calcula-se o preço teórico do ativo objeto,
+utilizando-se os cenários envelope de alta e baixa do FPR, definidos conforme
 
-C S , correspondente ao delta mínimo.
+metodologia descrita na seção 7.5.1, associados a cada ativo-objeto.
 
-i
+(1 ) LimiteInf Inf
 
-O prêmio de cada opção é recalculado com seu respectivo i
+i i i K S Env =  + (7.12a)
 
-C S ;
+(1 ) LimiteSup Sup
 
-3. Para cada posição i lançadora de opção de venda cujo delta i V  , em módulo, seja menor
+i i i K S Env =  + (7.12b)
 
-que o parâmetro definido como delta mínimo ( min  ), calcula-se o preço teórico do ativo
+Onde:
 
-objeto,
-
-i V S , correspondente a um delta, em módulo, igual ao delta mínimo.
-
-O prêmio de cada opção é recalculado com seu respectivo i V S ;
-
-4. Seleciona-se, da etapa 2, a posição lançadora de opção de compra que possua o menor
-
-min  
-
-delta ( ( )i i C C i
-
-= ) e o respectivo preço teórico do ativo objeto,
-
-C S
-
-.
+S representa o preço de mercado do ativo-objeto i da opção;
 
 i
 
-C  Para cada posição j titular de opção de compra cujo delta j
+i Env Inf
 
-seja menor que o parâmetro
+representa os valores de retorno mínimo definido nos cenários envelope do
 
-delta mínimo ( min  ), recalcula-se o prêmio utilizando i
+ativo-objeto i da opção;
 
-C S
+i Env Sup
 
-;
+representa o valor de retorno máximo definido nos cenários envelope do ativo-
 
-5. Seleciona-se, da etapa 3, a posição lançadora de opção de venda que possua o menor delta
+objeto i da opção;
 
-min  
+LimiteInf
 
-em módulo ( ( )
+K representa o preço de exercício-limite de baixa para o ativo-objeto i da
 
-( )i i V V i
+i
 
-= ) e o respectivo preço teórico do ativo objeto,
+opção, para opções de venda; e
 
-abs
+LimiteSup
 
-i V S
+K representa o preço de exercício-limite de alta para o ativo-objeto i da opção,
 
-.
+i
 
-Para cada posição j titular de opção de venda cujo delta em módulo ( 
+para opções de compra.
 
-abs ) seja menor
+2.2. Exclusão das posições titulares com preços de exercício acima (para opção de compra)
+
+do preço de exercício-limite de alta ou abaixo (para opção de venda) do preço de
+
+exercício-limite de baixa.
+
+2.3. Exclusão das quantidades referentes a posições lançadoras com preços de exercício
+
+acima (para opção de compra) ou abaixo (para opção de venda) dos preços de exercício
+
+das posições titulares excluídas na etapa 2.2, até o limite da quantidade das posições de
+
+opções titulares desconsideradas.
+
+3. Seleção dos conjuntos em que a quantidade das posições lançadoras remanescentes é maior do
+
+que a quantidade das posições titulares remanescentes (grupos com quantidade liquidamente
+
+vendida).
+
+374/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+4. Determinação, por conjunto selecionado, da quantidade liquidamente vendida. A quantidade
+
+liquidamente vendida para cada posição lançadora é obtida através da proporção entre a quantidade
+
+total das posições lançadoras e titulares.
+
+, liqVendido p p
+
+lançadora lançadora Q Q P = 
+
+(7.13)
+
+P
+
+Q
+
+= −
+
+1 titular
+
+Q
+
+lançadora
+
+(7.14)
+
+Onde:
+
+titular Q lançadora Q representa a quantidade total das posições titulares do conjunto selecionado;
+
+representa a quantidade total das posições lançadoras do conjunto selecionado;
+
+P representa a proporção de quantidade das posições lançadoras liquidamente vendida do
+
+conjunto selecionado;
+
+p
+
+lançadora Q representa a quantidade da posição lançadora p do conjunto selecionado; e
+
+, liqVendido p
+
+lançadora Q representa a quantidade liquidamente vendida da posição lançadora p do
+
+conjunto selecionado.
+
+5. A margem mínima para o conjunto das posições lançadoras selecionadas de acordo com o
+
+procedimento descrito na etapa 3 é calculada de acordo com:
+
+(7.15)
+
+sup
+
+   +
+
+
+
+
+
+S abs Env P ,
+
+min
+
+P
+
+min,
+
+= 
+
+i i p
 
 ( )
 
-i V
+se opçao de compra
 
-que o delta mínimo ( min  ), recalcula-se o prêmio utilizando i V S
+p Inf
 
-;
+ 
 
-6. Sejam
+S abs Env P ,
 
-M
+  +
 
-a margem das posições em opção desconsideradas nas etapas 2, 3, 4 e 5;
+
 
-C M a margem das posições selecionadas nas etapas 2 e 4, calculada utilizando-se os
+i i p
 
-prêmios originais;
+( )
 
-C M
+se opçao de venda
 
-a margem das posições selecionadas nas etapas 2 e 4, calculada utilizando-se os
+min (7.16)
 
-prêmios recalculados;
-
-V M a margem das posições selecionadas nas etapas 3 e 5, calculada utilizando-se os
-
-prêmios originais; e
-
-374/435
+375/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-V M
+onde:
 
-a margem das posições selecionadas nas etapas 3 e 5, calculada utilizando-se os
+S representa o preço de mercado do ativo-objeto i da opção p ;
 
-prêmios recalculados.
+i
+
+min  parâmetro delta mínimo da opção definido pela B3;
+
+i Env Inf
+
+representa os valores de retorno mínimo definido nos cenários envelope do ativo-objeto
+
+i da opção;
+
+i Env Sup
+
+representa o valor de retorno máximo definido nos cenários envelope do ativo-objeto i
+
+da opção;
+
+p P representa o prêmio a mercado da opção p ;
+
+P min, p
+
+representa o prêmio mínimo para a opção p ;
+
+p cen P
+
+representa o prêmio da opção lançadora p calculado no cenário de risco;
+
+p
+
+lançadora Q representa a quantidade da posição lançadora p do conjunto selecionado;
+
+, liqVendido p
+
+lançadora Q representa a quantidade liquidamente vendida da posição lançadora p do
+
+conjunto selecionado;
+
+p
+
+lançadora M
+
+representa a margem da posição lançadora p do conjunto selecionado,
+
+utilizando-se o prêmio p cen P
+
+calculado no cenário de risco;
+
+lançadora M*
+
+representa a margem mínima das posições lançadoras do conjunto selecionado
+
+na etapa 3, calculada considerando os prêmios mínimos;
+
+representa o pior resultado de payoff agregado para todas as opções do conjunto
+
+de posições agrupadas avaliado, calculado por meio do valor intrínseco.
+
+6. Sejam
+
+ = + + titulares lançadora MM M M M*
+
+a margem das posições em opção desconsideradas na etapa 2 e das posições
+
+pertencentes aos conjuntos não selecionadas na etapa 3, considerando-se os prêmios
+
+calculados no cenário de risco;
+
+titulares M a margem das posições titulares do conjunto selecionado na etapa 3,
+
+considerando-se os prêmios calculados no cenário de risco; e
+
+376/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+lançadora M*
+
+a margem mínima das posições lançadoras do conjunto selecionado na etapa 3,
+
+calculada considerando os prêmios mínimos.
 
 A margem mínima para o conjunto das posições em opção é dada pela equação:
 
-min , min , C C V V MM M M M M M 
-
-     = + +     (7.12)
+ = + + titulares lançadora MM M M M* (7.17)
 
 7.7 Módulo CORE0 – cálculo de risco de posições alocadas e sob a modalidade de colateralização
 
@@ -23858,6 +24050,10 @@ denominado pior cenário de risco para o comitente e denotado por 
 
  .
 
+377/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Risco PA PA*
 
 min
@@ -23868,11 +24064,7 @@ min
 
  
 
-(7.13)
-
-375/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+(7.18)
 
 As perdas agregadas ( )k
 
@@ -23896,7 +24088,7 @@ GN (Φk),
 
 −PTSemGar(Φk) ,VRLCORE0−RLGarIliq(Φk)]
 
-(7.14)
+(7.19)
 
 onde:
 
@@ -23912,9 +24104,9 @@ posições elegíveis à provisão de liquidez;
 
 ( )
 
- , de todas as posições,
+ , de todas as
 
-excluindo-se as garantias;
+posições, excluindo-se as garantias;
 
  GarIliq k RL ( )
 
@@ -23940,15 +24132,15 @@ seu critério, diminuí-lo. O participante também pode diferenciar o valor de r
 
 alocado para cada um dos seus comitentes.
 
+378/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 O valor inicialmente definido pela câmara para CORE VRL 0 (e também seu limite superior) se baseia em
 
 alocação parcial dos recursos de liquidez a ela disponíveis. A fração de alocação parcial, bem como a
 
 determinação e a atualização desses valores, é realizada pelo Comitê Interno de Risco de Contraparte
-
-376/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Central. Dentre os recursos de liquidez considerados como disponíveis à câmara para definição desse
 
@@ -24014,7 +24206,7 @@ O fluxo acumulado da carteira total é obtido diretamente da figura 7.78 e mostr
 
 a identificação das perdas transitória e permanente:
 
-377/435
+379/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -24064,7 +24256,7 @@ PA* 0
 
 considerando-se posições e garantias;
 
-378/435
+380/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -24136,7 +24328,7 @@ Iliq
 
  =     −  − 
 
-(7.15)
+(7.20)
 
 * * *
 
@@ -24196,9 +24388,9 @@ garantias;
 
 acumulado até 
 
- , se negativo, resultante do encerramento das mesmas sob
+ , se negativo, resultante do encerramento das mesmas sob o
 
-o pior cenário;
+pior cenário;
 
 Iliq ExGar *
 
@@ -24244,7 +24436,7 @@ min 0, Pos
 
 
 
- = −       (7.16)
+ = −       (7.21)
 
 
 
@@ -24254,7 +24446,7 @@ min 0, Pos
 
 e
 
-379/435
+381/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -24268,7 +24460,7 @@ Gar* *
 
 
 
- =   (7.17)
+ =   (7.22)
 
 
 
@@ -24304,7 +24496,7 @@ posições e garantias.
 
 Dessa forma, nesses períodos o risco do comitente é dado por:
 
-( ) ( ) ( ) ( )( ) ( ) ( ) ( ) min , , , Res i ii iii iv Risco PA PA PA PA            = −       (7.18)
+( ) ( ) ( ) ( )( ) ( ) ( ) ( ) min , , , Res i ii iii iv Risco PA PA PA PA            = −       (7.23)
 
 onde 
 
@@ -24328,11 +24520,7 @@ Denote-se por o pior cenário para o pior conjunto de posições e garantias, ou
 
 Pior
 
-( ) ( ) ( ) ( )( ) ( ) ( ) ( ) argmin , , , Pior i ii iii iv PA PA PA PA             =       (7.19)
-
-380/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+( ) ( ) ( ) ( )( ) ( ) ( ) ( ) argmin , , , Pior i ii iii iv PA PA PA PA             =       (7.24)
 
 O saldo de garantias durante o período de aplicação dos procedimentos de subcarteira, dado pela
 
@@ -24343,6 +24531,10 @@ equação (7.15), corresponderá ao valor calculado sob o cenário para o pior c
 Pior
 
 posições e garantias:
+
+382/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
  −  −  +   
 
@@ -24422,7 +24614,7 @@ min
 
 Pior Iliq Pior
 
-(7.20)
+(7.25)
 
 7.7.4 Margem mínima de opções
 
@@ -24444,7 +24636,7 @@ CORE MM
 
 Res Res Res Risco Risco Risco 0 max ,  
 
-=   (7.21)
+=   (7.26)
 
 e
 
@@ -24452,7 +24644,7 @@ CORE MM
 
 C Saldo S S 0 min ,  
 
-=   (7.22)
+=   (7.27)
 
 onde:
 
@@ -24474,10 +24666,6 @@ S : saldo de garantia considerando-se o cenário Pior
 
 mínima; e
 
-381/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 MM
 
 S : saldo de garantia considerando-se o cenário Pior
@@ -24485,6 +24673,10 @@ S : saldo de garantia considerando-se o cenário Pior
  e com o tratamento de margem
 
 mínima.
+
+383/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 7.7.5 Recurso de liquidez potencial
 
@@ -24536,7 +24728,7 @@ Potencial Pior Pior Pos Pior GarIliq Pior Pos Pos
 
  
 
-(7.23)
+(7.28)
 
 VRL RL RL
 
@@ -24544,7 +24736,7 @@ CORE Pos Pior GarIliq Pior
 
 ( ) ( )
 
-onde
+onde:
 
  Eleg Pior GP ( )
 
@@ -24562,37 +24754,37 @@ Pos
 
 PA
 
-  Pos
+Pos
 
-
+  
 
 ( )Pior
 
-: ganho permanente (definido conforme a equação (7.24)) no pior cenário,
+: ganho permanente (definido conforme a equação (7.29)) no pior cenário,
 
 considerando somente as posições elegíveis;
 
-: ganho permanente (definido conforme a equação (7.24)) no pior cenário,
+: ganho permanente (definido conforme a equação (7.29)) no pior cenário,
 
 considerando todas as posições e garantias;
 
-: ganho das posições elegíveis (definido conforme a equação (7.26)) no pior
+: ganho das posições elegíveis (definido conforme a equação (7.31)) no pior
 
 cenário após o período em que se observa o pior fluxo financeiro acumulado,
 
 considerando as posições elegíveis; e
 
-: perda agregada (definida conforme a equação (7.27)) no pior cenário após o
+: perda agregada (definida conforme a equação (7.32)) no pior cenário após o
 
 período em que se observa o pior fluxo financeiro acumulado, considerando
 
 posições e garantias e desconsiderando os ganhos das posições elegíveis.
 
-382/435
+A métrica de ganho permanente considerando somente as posições elegíveis é definida como:
+
+384/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-A métrica de ganho permanente considerando somente as posições elegíveis é definida como:
 
 T
 
@@ -24614,7 +24806,7 @@ max , 0
 
 1
 
-(7.24)
+(7.29)
 
 Eleg
 
@@ -24646,7 +24838,7 @@ max , 0
 
 1
 
-(7.25)
+(7.30)
 
 A métrica de ganho das posições elegíveis após o período em que se observa o pior fluxo financeiro
 
@@ -24694,7 +24886,7 @@ t
 
 0 caso contrário
 
-(7.26)
+(7.31)
 
 Eleg
 
@@ -24702,9 +24894,11 @@ t k   onde ( )
 
 é o fluxo financeiro gerado em t considerando todas as posições elegíveis, sob o
 
+
+
 cenário k
 
- .
+.
 
 A métrica de perda agregada após o período em que se observa o pior fluxo financeiro acumulado
 
@@ -24792,7 +24986,7 @@ T
 
 1
 
-(7.27)
+(7.32)
 
 T
 
@@ -24826,13 +25020,15 @@ caso contrário
 
 t k   onde ( )PosGar
 
-é o fluxo financeiro gerado em t por garantias e posições não elegíveis, sob o
+
 
 cenário k
 
- .
+.
 
-383/435
+é o fluxo financeiro gerado em t por garantias e posições não elegíveis, sob o
+
+385/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -24896,7 +25092,7 @@ As posições oriundas de operações estruturadas são avaliadas por estrutura.
 
 de liquidez são avaliadas separadamente das demais, como se pertencentes a uma única carteira.
 
-384/435
+386/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25022,9 +25218,11 @@ s e do subconjunto de posições B . As perdas agregadas decorrentes do
 
 j
 
+
+
 encerramento destas posições, sob k
 
- , respectivamente ( )j k
+, respectivamente ( )j k
 
 PA a ,
 
@@ -25054,7 +25252,7 @@ j k k k T k PA a f f f 1 2 , min 0 , , , ... ,    =     
 
 t j k f v
 
-=   (7.28)
+=   (7.33)
 
 
 
@@ -25074,7 +25272,7 @@ j k k k T k PA a f f f 1 2 , min 0 , , , ... ,     =    
 
 t j k f v
 
- =   (7.29)
+ =   (7.34)
 
 
 
@@ -25086,7 +25284,7 @@ t j k f v
 
 1
 
-385/435
+387/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25094,7 +25292,7 @@ t
 
 ( ) ( ) ( ) ( )    =     1 2 , min 0 , , , ... , j k k k T k PA s f f f
 
-t s k f v (7.30)
+t s k f v (7.35)
 
 =  ,
 
@@ -25110,15 +25308,15 @@ j
 
 t
 
-t s k f v (7.31)
-
 =  ,
-
-
 
 ( )
 
 ( ) ( ) ( ) ( )    =     1 2 , min 0 , , , ... , j k k k T k PA s f f f
+
+t s k f v (7.36)
+
+
 
 j
 
@@ -25188,7 +25386,7 @@ se
 
 1
 
-, (7.32)
+, (7.37)
 
 O valor do recurso de liquidez para cobertura de necessidades financeiras temporárias decorrentes das
 
@@ -25196,7 +25394,7 @@ posições e garantias elegíveis é função da correspondente perda transitór
 
 ( ) ( )k B k CORE RL PT VRL 1
 
-min ,  = −      (7.33)
+min ,  = −      (7.38)
 
 onde
 
@@ -25208,9 +25406,11 @@ CORE VRL 1 : valor máximo disponível para utilização como recurso de liquide
 
 sujeito ao limite definido pela B3.
 
+
+
 A perda agregada do conjunto A, sob o cenário k
 
- , é a soma das perdas agregadas do encerramento de
+, é a soma das perdas agregadas do encerramento de
 
 todas as posições de A, ou seja:
 
@@ -25218,7 +25418,7 @@ PA PA B PA a PA a , , ,     =  +  +   
 
 ( ) ( ) ( ) ( )A k k j k j k
 
- (7.34)
+ (7.39)
 
 j
 
@@ -25234,7 +25434,7 @@ m A CM contém as operações não alocadas e indicadas para ela; e
 
 nm A o conjunto das operações não alocadas e não indicadas para conta máster elegível.
 
-386/435
+388/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25260,7 +25460,7 @@ Risco PA PA 1
 
 P SemGar A k A k k M
 
-min + (7.35)
+min + (7.40)
 
  
 
@@ -25310,7 +25510,7 @@ liquidação P o risco associado à inadimplência de um subconjunto de N comite
 
 parâmetro estabelecido pela B3 em valor igual ou superior a 2, podendo ser diferenciado por
 
-387/435
+389/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25358,7 +25558,7 @@ PA PT VRL PP 2 min , 0
 
 A CORE k k k
 
- =  + +    (7.36)
+ =  + +    (7.41)
 
                  
 
@@ -25394,7 +25594,7 @@ pertencente a N A , sem considerar recursos de liquidez;
 
 pertencente a N A ; e
 
-388/435
+390/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25426,7 +25626,7 @@ cenário k
 
    =   N
 
-PA PA min (7.37)
+PA PA min (7.42)
 
 ( ) ( )
 
@@ -25444,7 +25644,7 @@ Risco PA PA 
 
 min
 
-  = −  = −    (7.38)
+  = −  = −    (7.43)
 
 P SemGar k M
 
@@ -25462,7 +25662,7 @@ colateralização pelo participante P.
 
 Nota-se uma dificuldade computacional para o cálculo da perda agregada conforme a equação
 
-(7.33), dado que ela percorre todas as combinações de N carteiras que definem os subconjuntos N A
+(7.41), dado que ela percorre todas as combinações de N carteiras que definem os subconjuntos N A
 
 . Para eliminar tal dificuldade, uma regra prática de cálculo pode ser utilizada: o pior subconjunto
 
@@ -25476,13 +25676,15 @@ recurso de liquidez. A demonstração matemática da validade dessa regra práti
 
 Anexo 4 deste manual.
 
-389/435
+391/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
+
+
 Assim, para o cálculo do risco do participante P basta que, sob o cenário k
 
- , sejam selecionados
+, sejam selecionados
 
 dois subconjuntos específicos de carteiras, quais sejam:
 
@@ -25502,7 +25704,7 @@ agregadas, calculadas sem considerar o recurso de liquidez (ou seja, conforme a 
 
 A perda agregada de cada um desses dois grupos de comitentes, considerando-se a utilização do
 
-recurso de liquidez, é dada pela equação (7.36), com N A o subconjunto PP
+recurso de liquidez, é dada pela equação (7.41), com N A o subconjunto PP
 
 N A ou o subconjunto PA
 
@@ -25512,7 +25714,7 @@ N A
 
    
 
-PA PT VRL PP 2 min , 0 (7.36.A)
+PA PT VRL PP 2 min , 0 (7.41.A)
 
 A
 
@@ -25532,7 +25734,7 @@ N N
 
    
 
-PA PT VRL PP 2 min , 0 (7.36.B)
+PA PT VRL PP 2 min , 0 (7.41.B)
 
 A
 
@@ -25560,15 +25762,15 @@ PA PA PA min , k k k A A
 
 N N
 
-(7.39)
+(7.44)
 
-Com a aplicação dessa regra prática, a equação (7.39) acima substitui a equação (7.37) para a perda
+Com a aplicação dessa regra prática, a equação (7.44) acima substitui a equação (7.42) para a perda
 
 agregada sob determinado cenário e o risco atribuído ao participante P continua sendo dado pela
 
-equação (7.38), que identifica o pior cenário de risco.
+equação (7.41), que identifica o pior cenário de risco.
 
-390/435
+392/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25634,11 +25836,11 @@ i
 
 1
 
-(7.40)
+(7.45)
 
 ( ) ( ) ( ), , 1 , 2 , min , , ... , VCM VCM VCM VCM
 
-i i i i M gar gar gar gar       =      (7.41)
+i i i i M gar gar gar gar       =      (7.46)
 
 onde
 
@@ -25646,7 +25848,7 @@ i 
 
 : prazo mínimo necessário para encerramento da garantia i; e
 
-391/435
+393/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25684,7 +25886,7 @@ P P P SemGar Saldo GAR Risco 2 2
 
 ,
 
-(7. 42)
+(7. 47)
 
 onde
 
@@ -25718,7 +25920,7 @@ CORE
 
 min ,
 
-P SemGar Risco PA PA    = −     (7.43)
+P SemGar Risco PA PA    = −     (7.48)
 
 ,
 
@@ -25734,7 +25936,7 @@ onde 
 
 para o conjunto (ii).
 
-392/435
+394/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -25742,7 +25944,7 @@ PA PA     Caso ( ) ( )
 
 , ou seja, caso a exclusão das posições a liquidar em D+1 resulte em
 
-aumento do risco, então o saldo de garantias, dado pela equação (7.38), será reduzido na mesma
+aumento do risco, então o saldo de garantias, dado pela equação (7.45), será reduzido na mesma
 
 medida.
 
@@ -25798,11 +26000,11 @@ um strike será exercido.
 
 O fluxo de caixa associado a posições titulares em opção com exercício discreto é sempre nulo.
 
-▪ Posições lançadoras
-
-393/435
+395/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+▪ Posições lançadoras
 
 Sejam N S v S v S v Q Q Q
 
@@ -25820,7 +26022,9 @@ O fluxo de caixa no período  é nulo para todas estas posições, exceto par
 
 quantidade, cujo fluxo (negativo) equivale ao payoff da opção encerrada no dia anterior ( 1
 
- − ), ou seja:
+ − ), ou
+
+seja:
 
 −   =
 
@@ -25844,7 +26048,7 @@ i
 
 =   
 
-(7.44)
+(7.49)
 
 onde:
 
@@ -25884,6 +26088,10 @@ O fluxo de caixa associado às posições titulares em opções com exercício c
 
 ▪ Posições lançadoras
 
+396/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Sejam N S v S v S v Q Q Q
 
 , , ,  as quantidades das posições lançadoras em opções de mesmo
@@ -25895,10 +26103,6 @@ vencimento v e preços de exercício N
 S1 2 , S , ..., S , respectivamente, pertencentes ao
 
 portfólio no momento do cálculo de risco.
-
-394/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 O fluxo de caixa (negativo) no período  equivale ao somatório dos payoffs das opções
 
@@ -25940,9 +26144,11 @@ realização do movimento conjunto de todos os fatores primitivos de risco (FPR)
 
 Seja m um determinado estado da natureza, com   1,2,..., m M
 
+f S m
+
 e ( ) ,
 
-f S m uma realização do f-
+uma realização do f-
 
 +
 
@@ -25974,7 +26180,11 @@ f é definido, para cada portfólio, com base na exposição comprada ou vendida
 
 de todos os instrumentos mapeados no f-ésimo FPR independente, de forma que:
 
-(7.45)
+397/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+(7.50)
 
  
 
@@ -26026,10 +26236,6 @@ f
 
 ,
 
-395/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 onde
 
 env
@@ -26041,10 +26247,6 @@ inf f
 
 
 ,
-
-: envelope inferior do f-ésimo FPR, na data D 
-
-+ , definido conforme metodologia descrita na
 
 seção 7.5.1;
 
@@ -26058,11 +26260,15 @@ sup f
 
 ,
 
+na seção 7.5.1;
+
+: envelope inferior do f-ésimo FPR, na data D 
+
++ , definido conforme metodologia descrita na
+
 : envelope superior do f-ésimo FPR, na data D 
 
 + , definido conforme metodologia descrita
-
-na seção 7.5.1;
 
 Expf  ,
 
@@ -26116,17 +26322,17 @@ Conforme definido na seção 7.5, o fluxo de caixa consolidado no período τ, d
 
 dado pela soma dos elementos νi,τ(Φk) ao longo da coluna τ da matriz (7.1) para o conjunto I de
 
+398/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 posições ou operações de encerramento de um portfólio. Seja J um subconjunto de posições ou
 
 operações mapeadas em um conjunto de FPRs independente, isto implica em um fluxo de caixa
 
 consolidado independente daquele calculado para os outros FPRs do portfólio, de forma que:
 
-396/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-(7.46)
+(7.51)
 
 I−J
 
@@ -26184,7 +26390,7 @@ independentes e conjuntos independentes constam no arquivo de Mapeamento de Grup
 
 Instrumentos Padronizados, disponível no site da B3 (www.b3.com.br).
 
-397/435
+399/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26226,9 +26432,9 @@ P Comitente SLM
 
 0
 
- ).
-
 ( P Comitente SLM
+
+ ).
 
 ,
 
@@ -26276,13 +26482,13 @@ i
 
 1
 
+400/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 onde N é a quantidade de comitentes sob responsabilidade do participante P, exceto o próprio
 
 participante P na qualidade de comitente.
-
-398/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A1.2 Critério de atribuição do valor da falha do participante de negociação pleno ou participante de
 
@@ -26322,9 +26528,9 @@ P Comitente SLM
 
 0
 
- ).
-
 ( P Comitente SLM
+
+ ).
 
 ,
 
@@ -26382,7 +26588,7 @@ onde é a quantidade de comitentes sob responsabilidade do participante P, excet
 
 participante P na qualidade de comitente.
 
-399/435
+401/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26472,6 +26678,10 @@ SLM
 
 PD
 
+402/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 N
 
 SLM SLM i
@@ -26492,10 +26702,6 @@ i
 
 1
 
-400/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
 onde N é a quantidade de participantes de negociação plenos e participantes de liquidação sob
 
 responsabilidade do membro de compensação MC.
@@ -26506,7 +26712,7 @@ ser atribuído aos comitentes sob sua responsabilidade de acordo com o critério
 
 (A1.2) deste anexo.
 
-401/435
+403/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26560,7 +26766,7 @@ do depósito de garantias para a finalidade saldo operacional ou por meio da alo
 
 comitentes com garantias suficientes.
 
-402/435
+404/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26632,7 +26838,7 @@ Considerando que o risco residual das posições colateralizadas por garantias d
 
 dois maiores riscos residuais de comitentes, ou seja, considerando P N 2= , então
 
-403/435
+405/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26712,7 +26918,7 @@ j
 
 P
 
-404/435
+406/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26796,7 +27002,7 @@ de garantias dos comitentes 3 e 4 (após a zeragem dos riscos dos comitentes 1 e
 
 de R$ 75 milhões e o saldo operacional do participante seria negativo em R$ 15 milhões).
 
-405/435
+407/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26872,7 +27078,7 @@ P P MC P p P SO LRI Garantias Garantias Risco = + + − = + − = 30 000 000 0 2
 
 ,
 
-406/435
+408/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -26944,7 +27150,7 @@ Supondo que os riscos residuais dos comitentes colateralizados por garantias pr�
 
 piores déficits de garantia, então:
 
-407/435
+409/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27008,11 +27214,11 @@ Tabela A2-5 – Posições alocadas para comitentes vinculados à conta máster
 
 P é:
 
-P Op alocadas col P Op não alocadas Op alocadas col comit P Risco Risco Risco RiscoRes Margem adic = + + +
-
-408/435
+410/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+P Op alocadas col P Op não alocadas Op alocadas col comit P Risco Risco Risco RiscoRes Margem adic = + + +
 
 com
 
@@ -27118,13 +27324,13 @@ Conta máster SO CM= − = −
 
 O risco intradiário e o saldo operacional do participante P são:
 
+411/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 P Conta máster Risco RiscoRes= =10 500 000
 
 . .
-
-409/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 SO LRI Garantias Garantias Risco
 
@@ -27182,9 +27388,9 @@ ou participante de liquidação;
 
 próprias; e
 
-(v) Comitentes, vinculados às contas másteres CM1 e CM2 , com posições colateralizadas por garantias
+(v) Comitentes, vinculados às contas másteres CM1 e CM2 , com posições colateralizadas por
 
-próprias.
+garantias próprias.
 
 Considerando o modelo complementar de cálculo de risco intradiário, o qual apura separadamente o risco
 
@@ -27194,7 +27400,7 @@ P Op alocadas col P Op alocadas col comit Op não alocadas Conta máster Risco R
 
 com
 
-410/435
+412/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27296,15 +27502,17 @@ C RiscoRes
 
 40 CM2 6.200.000
 
-Tabela A2-6 – Posições de comitentes
-
-411/435
+413/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
+Tabela A2-6 – Posições de comitentes
+
 ▪ Risco residual das posições colateralizadas por garantias de comitentes e não vinculadas a contas
 
-másteres: considerando Com N= 2 , então
+másteres: considerando Com N= 2
+
+, então
 
 RiscoRes RiscoRes
 
@@ -27422,7 +27630,7 @@ alocadas, inclusive das indicadas para contas másteres, e o depósito de garant
 
 finalidade de cobertura de operações.
 
-412/435
+414/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27506,7 +27714,7 @@ Tabela A3-2 – Parâmetros dos limites de concentração de posição em aberto
 
 Os limites de nível 1 e nível 2 são:
 
-413/435
+415/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27610,7 +27818,7 @@ Posição vendida
 
 5 3.000 5.000
 
-414/435
+416/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27710,7 +27918,7 @@ preços de exercício do instrumento é  
 
 PE k k k= 1 2 3 , , . Portanto:
 
-415/435
+417/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27864,7 +28072,7 @@ i Q . , =  =
 
 i Q . , =  =
 
-416/435
+418/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -27952,7 +28160,7 @@ vendida
 
 6 G/ 0007 X 0 -214
 
-417/435
+419/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28038,7 +28246,7 @@ comitentes pertencentes a um mesmo grupo possuem opções do mesmo tipo (call) p
 
 ativo-subjacente e em três vencimentos diferentes.
 
-418/435
+420/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28128,7 +28336,7 @@ Considere que os valores dos parâmetros P e L que definem os limites de concent
 
 no instrumento i sejam os seguintes:
 
-419/435
+421/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28264,7 +28472,7 @@ Tabela A3-15 – Agregação das posições em aberto por comitente
 
 ▪ As posições dos comitentes 004 e 005 violam apenas tipo de posição doadora os limites 1 e 2.
 
-420/435
+422/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28414,7 +28622,7 @@ absoluto)
 
 absoluto)
 
-421/435
+423/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28492,7 +28700,7 @@ posição
 
 Tabela A3-18 – Posições em aberto em contratos de empréstimo do ativo i
 
-422/435
+424/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28600,7 +28808,7 @@ E/005 Doadora 6.000 3.000 2.000
 
 Tabela A3-20 – Agregação das posições em aberto por comitente
 
-423/435
+425/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28684,7 +28892,7 @@ contratos
 
 2 10 B/0002 UFMJ(K1) Vendida -4.500 UFMJ(K1) Vendida -3.000
 
-424/435
+426/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28736,9 +28944,9 @@ Neg P L
 
 ( )Circ P i,1 3%= ( )
 
-Neg P i,1 30% = ( )
+Neg P i,1 30% = L i,1 6.000=
 
-L i,1 6.000=
+( )
 
 AG2
 
@@ -28804,7 +29012,7 @@ min , max , ́ ́
 
 [ ]
 
-425/435
+427/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -28938,6 +29146,10 @@ as quantidades totais de opções de compra e de opções de venda, respectivame
 
 o ativo-objeto i, com preço de exercício K e vencimento T.
 
+428/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Assim, para o comitente A/001 temos:
 
 Q = − − + + + = −    
@@ -28945,10 +29157,6 @@ Q = − − + + + = −    
 1 0 0 4 500 4 200 10 000 18 700
 
 ( ). . . .
-
-426/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Q− = − − − + + + = −    
 
@@ -29104,18 +29312,6 @@ S 2
 
 22.000 S
 
-S 3
-
-3
-
-17.500 S
-
-S 4
-
-4
-
-17.500 S
-
 ( )
 
 j j j Q R E= −
@@ -29124,11 +29320,7 @@ j j j Q R E= −
 
 3.000 19.000
 
-3.000 14.500
-
-7.500 10.000
-
-427/435
+429/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -29147,6 +29339,22 @@ Entrega ( )
 ( )
 
 j j j Q R E= −
+
+S 3
+
+3
+
+17.500 S
+
+3.000 14.500
+
+S 4
+
+4
+
+17.500 S
+
+7.500 10.000
 
 S 5
 
@@ -29214,7 +29422,7 @@ Comitente C/003
 
 Saldo
 
-5.000 5.000 5.000 7.700 2.700 Recebimento ( ) E
+5.000 5.000 5.000 7 S Recebimento ( ) E
 
 R j
 
@@ -29260,23 +29468,7 @@ S 6
 
 0 2.700 7 S
 
-2.000 S8
-
-S 9
-
-9
-
-2.000 S
-
-1 S 0 2.000 1 S 0
-
-S 11
-
-11
-
-2.000 S
-
-( )
+2.000 ( )
 
 j j j Q R E= −
 
@@ -29286,19 +29478,35 @@ j j j Q R E= −
 
 -3.300
 
--6.000
-
--1.000
+7.700 -6.000
 
 2.700 -1.000
 
-7 S -2.700
+2.700 -1.000
 
-S8 2.700 -700
+-2.700
+
+S8 S8
 
 2.700 -700
 
+S 9
+
+9
+
+2.000 S
+
 2.700 -700
+
+1 S 0 2.000 1 S 0
+
+2.700 -700
+
+S 11
+
+11
+
+2.000 S
 
 2.700 -700
 
@@ -29316,13 +29524,13 @@ Q=0
 
 Tabela A3-26 – Quantidade de entrega ou recebimento - comitente C/003.
 
+430/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 As violações dos limites de concentração de posição em aberto no nível de agregação AG2 são apresentadas
 
 na tabela a seguir:
-
-428/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Excesso de posição
 
@@ -29416,13 +29624,7 @@ potencial
 
 8 C/0003 Y -4.000 3.000
 
-20 B/0002 Y -1.000 1.000
-
-6 C/0003 Y -3.000 5.000
-
-8 D/0004 X -1.500 1.000
-
-429/435
+431/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -29443,6 +29645,12 @@ comitentes
 potencial
 
 potencial
+
+20 B/0002 Y -1.000 1.000
+
+6 C/0003 Y -3.000 5.000
+
+8 D/0004 X -1.500 1.000
 
 10 C/0003 Y -2.000 0
 
@@ -29496,6 +29704,10 @@ Exemplo A3-6 Cálculo dos consumos de concentração de posição e verificaçã
 
 de contratos com exposição em determinado FPR
 
+432/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Considere que, em determinada data, as posições em diferentes tipos de contratos sejam dadas conforme a
 
 tabela a seguir. Estas posições pertencem a um mesmo grupo de instrumentos, denotado grupo GF.
@@ -29517,22 +29729,6 @@ Qtde de
 1 2 A / 0001 GF UFMK 1,90 Vendida 1.500
 
 1 2 A / 0001 GF UFML -2,50 Comprada 3.300
-
-430/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-Participantes Instrumento Posição
-
-MC PNP/PL Comitente
-
-(nome/doc)
-
-Grupo de
-
-instrumentos Instrumento Delta Natureza contratos
-
-Qtde de
 
 1 2 A / 0001 GF UFMD -0,95 Vendida 7.500
 
@@ -29590,15 +29786,15 @@ A 10.725,00 5.000,00 725,00
 
 B 8.405,00 3.405,00 -
 
+433/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Tabela A3-33 – Violações dos limites de concentração de posição em aberto, para o nível de agregação AG2,
 
 ▪ As posições do comitente A violam os limites de nível 1 e 2.
 
 ▪ As posições do comitente B violam o limite de nível 1.
-
-431/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Com relação à consolidação das posições por PNP/PL, as posições totais são:
 
@@ -29616,7 +29812,7 @@ Posição vendida
 
 Tabela A3-34 – Agregação das posições em aberto por PNP/PL
 
-432/435
+434/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -29780,7 +29976,7 @@ Além destas, utiliza-se a mesma simplificação de notação para quaisquer out
 
 anexo. Dessa forma, definem-se, para qualquer subconjunto N A de N carteiras:
 
-433/435
+435/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -29806,9 +30002,7 @@ N
 
 as carteiras a pertencentes a N A , calculadas sem o recurso de liquidez, ou seja,
 
-N PA A ▪ ( )SemRL
-
-: a perda agregada do conjunto PT A PT a (A4.3)
+PT A PT a (A4.3)
 
 ( ) ( )
 
@@ -29822,7 +30016,9 @@ a A
 
 N
 
-N A sem aplicação do recurso de liquidez, definida como
+N PA A ▪ ( )SemRL
+
+: a perda agregada do conjunto N A sem aplicação do recurso de liquidez, definida como
 
 a soma das perdas permanente e transitória (sem recurso de liquidez) de todas as carteiras a
 
@@ -29918,17 +30114,21 @@ N
 
 Assim, para a igualdade (A4.6), basta provar que A A N N N PA A PA A PA A min min , :
 
-( )
-
-PA PP
-
-( ) ( ) ( )
-
 ( ) 
 
 N
 
+( ) ( ) ( )
+
+( )
+
+PA PP
+
 Suponha, por contradição, que
+
+436/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A A N N N PA A PA A PA A min min , (hipótese H)
 
@@ -29941,10 +30141,6 @@ N
 ( )
 
 PA PP
-
-434/435
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 A hipótese H é equivalente a assumir:
 
@@ -29972,19 +30168,19 @@ N N CORE N N CORE i PA A PT A VRL PA A PT A VRL* *
 
 ( ) ( )
 
-( )= + −  + − SemRL SemRL PA PA
-
 ( ) ( ) ( )
 
+( )= + −  + − SemRL SemRL PA PA
+
 N CORE N CORE N N PT A VRL PT A VRL PA A PA A* *
+
+( ) ( )
 
 ( ) ( ) ( ) = − − −  −  PA PA
 
 2 2 min , min , 0
 
 ( )
-
-( ) ( )
 
 [pois PA
 
@@ -30074,8 +30270,12 @@ N A corresponde às carteiras com perdas
 
 permanentes mais severas.
 
+437/438
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Portanto, a igualdade (A4.6), ou equivalentemente (A4.1), está demonstrada.
 
-435/435
+438/438
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION

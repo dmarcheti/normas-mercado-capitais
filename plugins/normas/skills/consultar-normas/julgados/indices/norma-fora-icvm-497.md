@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 520 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 522 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -27,14 +27,14 @@ Este subíndice tem 520 linhas e uma leitura única é cortada em silêncio pert
 | art. 15 | 348 |
 | art. 16 | 361 |
 | art. 17 | 369 |
-| art. 18 | 395 |
-| art. 19 | 401 |
-| art. 23 | 413 |
-| art. 33 | 443 |
-| art. 102 | 449 |
-| art. 104 | 455 |
-| art. 107 | 461 |
-| Citada sem dispositivo identificado | 468 |
+| art. 18 | 397 |
+| art. 19 | 403 |
+| art. 23 | 415 |
+| art. 33 | 445 |
+| art. 102 | 451 |
+| art. 104 | 457 |
+| art. 107 | 463 |
+| Citada sem dispositivo identificado | 470 |
 
 ## art. 1º
 
@@ -375,6 +375,7 @@ Este subíndice tem 520 linhas e uma leitura única é cortada em silêncio pert
 | art. 17 | pas | 19957.000466/2023-39 | 2024-05-14 | condenacao | cvm-pas-19957-000466-2023-39 | fichas/pas/2024-05.md |
 | art. 17, inciso I | decisao-colegiado | 22/2013 | 2018-03-13 | outro | cvm-col-20180313-d9952 | fichas/colegiado/2018-06.md |
 | art. 17, inciso II | acordao-crsfn | 19957.007266/2022-26 | 2024-12-03 | condenacao | crsfn-10372-000070-2024-79 | fichas/crsfn/2024-08.md |
+| art. 17, inciso II | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 17, inciso II | decisao-colegiado | RJ2015/1322; RJ2015/1324 | 2016-03-01 | nao-provido | cvm-col-20160301-d0121 | fichas/colegiado/2016-06.md |
 | art. 17, inciso II | decisao-colegiado | 22/2013 | 2018-03-13 | outro | cvm-col-20180313-d9952 | fichas/colegiado/2018-06.md |
 | art. 17, inciso II | termo-compromisso | 19957.001493/2016-08 | 2019-03-19 | outro | cvm-col-20190319-d1115 | fichas/tc/2019-02.md |
@@ -386,6 +387,7 @@ Este subíndice tem 520 linhas e uma leitura única é cortada em silêncio pert
 | art. 17, inciso II | pas | 19957.003473/2021-21 | 2023-11-07 | condenacao | cvm-pas-19957-003473-2021-21 | fichas/pas/2023-13.md |
 | art. 17, inciso II | pas | 19957.007266/2022-26 | 2023-12-20 | condenacao | cvm-pas-19957-007266-2022-26 | fichas/pas/2023-17.md |
 | art. 17, inciso II | pas | 19957.002595/2017-13 | 2024-12-10 | parcial | cvm-pas-19957-002595-2017-13 | fichas/pas/2024-21.md |
+| art. 17, inciso VII | acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | art. 17, inciso VII | decisao-colegiado | 22/2013 | 2018-03-13 | outro | cvm-col-20180313-d9952 | fichas/colegiado/2018-06.md |
 | art. 17, inciso VII | pas | 19957.004737/2017-87; RJ2018/269 | 2019-10-22 | parcial | cvm-pas-19957-004737-2017-87 | fichas/pas/2019-17.md |
 | art. 17, inciso VII | pas | 19957.002595/2017-13 | 2024-12-10 | parcial | cvm-pas-19957-002595-2017-13 | fichas/pas/2024-21.md |

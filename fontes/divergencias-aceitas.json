@@ -5737,14 +5737,6 @@
   },
   {
     "id": "cvm-res-9",
-    "dispositivo": "Art. 17, inciso VI",
-    "consolidado": "VI - debêntures cujo pagamento de principal e juros advém do fluxo financeiro resultante da cessão de direitos creditórios.",
-    "norma": "VI - debêntures cujo pagamento de principal e juros advém do fluxo financeiro resultante da Cessão de Direitos Creditórios.",
-    "motivo": "Art. 17, inciso VI: o DOU escreve \"Cessão de Direitos Creditórios\" com iniciais maiúsculas; o consolidado da CVM, em minúsculas. Diferença tipográfica; vale o DOU.",
-    "ref": "dados/replay-0009/divergencias.md, item 1"
-  },
-  {
-    "id": "cvm-res-9",
     "dispositivo": "Capítulo VI",
     "consolidado": "CAPÍTULO VI - REGRAS, PROCEDIMENTOS E CONTROLES INTERNOS",
     "norma": "CAPÍTULO VI - Regras, Procedimentos e Controles Internos",
@@ -5908,14 +5900,6 @@
     "dispositivo": "Anexo B",
     "consolidado": "c. a quantidade de emissores, operações estruturadas, obrigações financeiras ou outros ativos financeiros classificados pela agência, por segmento",
     "norma": "| c. a quantidade de emissores, operações estruturadas, obrigações financeiras ou outros ativos financeiros classificados pela agência, por segmento |",
-    "motivo": "Anexo B (conteúdo do formulário de referência): o texto do DOU usado traz o formulário como tabela de uma coluna e os itens das listas com marcador (\"a.\", \"-\"); o consolidado da CVM (convertido do .doc) traz os itens como parágrafos e, nas listas do item 5.1 e das experiências profissionais, sem marcador. Diferença de formato entre as fontes; vale o DOU.",
-    "ref": "dados/replay-0009/divergencias.md, item 4"
-  },
-  {
-    "id": "cvm-res-9",
-    "dispositivo": "Anexo B",
-    "consolidado": "4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência",
-    "norma": "| 4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência |",
     "motivo": "Anexo B (conteúdo do formulário de referência): o texto do DOU usado traz o formulário como tabela de uma coluna e os itens das listas com marcador (\"a.\", \"-\"); o consolidado da CVM (convertido do .doc) traz os itens como parágrafos e, nas listas do item 5.1 e das experiências profissionais, sem marcador. Diferença de formato entre as fontes; vale o DOU.",
     "ref": "dados/replay-0009/divergencias.md, item 4"
   },
@@ -15502,5 +15486,69 @@
     "norma": "0",
     "motivo": "Anexo C: tabela de dados finais de colocação no consolidado da CVM e texto achatado no PDF do original.",
     "ref": "dados/replay-0232/divergencias.md, item 5"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Art. 1º",
+    "consolidado": "## Art. 1º",
+    "norma": "",
+    "motivo": "Art. 1º: o consolidado da CVM mantém, antes da redação nova, o artigo antigo tachado com os incisos I e II marcados como revogados; a norma traz só a redação da Res. CVM 251/26.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Art. 1º",
+    "consolidado": "(Revogado)",
+    "norma": "",
+    "motivo": "Art. 1º: o consolidado da CVM mantém, antes da redação nova, o artigo antigo tachado com os incisos I e II marcados como revogados; a norma traz só a redação da Res. CVM 251/26.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Art. 1º",
+    "consolidado": "CAPÍTULO I - ÂMBITO, FINALIDADE E DEFINIÇÕES",
+    "norma": "",
+    "motivo": "Art. 1º: o consolidado da CVM mantém, antes da redação nova, o artigo antigo tachado com os incisos I e II marcados como revogados; a norma traz só a redação da Res. CVM 251/26.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Anexo B",
+    "consolidado": "4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que:",
+    "norma": "| 4.3 Identificar as entidades avaliadas ou partes a elas relacionadas que: |",
+    "motivo": "Anexo B, item 4.3: o ato e a norma trazem o formulário em tabela de uma coluna; o consolidado, em parágrafos. Diferença de formato.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Anexo B",
+    "consolidado": "sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência;",
+    "norma": "| a. sejam responsáveis por mais de 5% (cinco por cento) da receita líquida anual da agência, informando o montante total de receitas geradas para a agência; |",
+    "motivo": "Anexo B, item 4.3: o ato e a norma trazem o formulário em tabela de uma coluna; o consolidado, em parágrafos. Diferença de formato.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Anexo B",
+    "consolidado": "b. possuam acionista ou sócio que detenha, direta ou indiretamente, participação igual ou superior a 5% (cinco por cento) do capital social ou dos direitos de voto tanto da agência de classificação de risco quanto da entidade avaliada ou de parte a ela relacionada, ressalvadas as participações detidas por fundos de investimento diversificados, sem influência significativa sobre a gestão; e",
+    "norma": "| b. possuam acionista ou sócio que detenha, direta ou indiretamente, participação igual ou superior a 5% (cinco por cento) do capital social ou dos direitos de voto tanto da agência de classificação de risco quanto da entidade avaliada ou de parte a ela relacionada, ressalvadas as participações detidas por fundos de investimento diversificados, sem influência significativa sobre a gestão; e |",
+    "motivo": "Anexo B, item 4.3: o ato e a norma trazem o formulário em tabela de uma coluna; o consolidado, em parágrafos. Diferença de formato.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-9",
+    "dispositivo": "Anexo B",
+    "consolidado": "c. possuam acionista ou sócio que detenha, direta ou indiretamente, participação igual ou superior a 10% (dez por cento) do capital social ou dos direitos de voto tanto da agência quanto da entidade avaliada ou de parte a ela relacionada, ressalvadas as participações detidas por fundos de investimento diversificados, sem influência significativa sobre a gestão.",
+    "norma": "| c. possuam acionista ou sócio que detenha, direta ou indiretamente, participação igual ou superior a 10% (dez por cento) do capital social ou dos direitos de voto tanto da agência quanto da entidade avaliada ou de parte a ela relacionada, ressalvadas as participações detidas por fundos de investimento diversificados, sem influência significativa sobre a gestão. |",
+    "motivo": "Anexo B, item 4.3: o ato e a norma trazem o formulário em tabela de uma coluna; o consolidado, em parágrafos. Diferença de formato.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-9"
+  },
+  {
+    "id": "cvm-res-19",
+    "dispositivo": "Anexo A, art. 1º",
+    "consolidado": "Incisos VII, VIII, IX e X incluídos pela Resolução CVM nº 250, de 5 de novembro de 2026.",
+    "norma": "",
+    "motivo": "Anexo A, art. 1º: anotação de alteração do consolidado no plural (\"incluídos\"), que a normalização não retira.",
+    "ref": "fontes/DIVERGENCIAS.md, 2027-01-01, cvm-res-19"
   }
 ]

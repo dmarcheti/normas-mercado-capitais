@@ -31,7 +31,7 @@ Norma: fora do acervo.
 | art. 3º, inciso I | pas | 19957.003406/2019-91; RJ2019/2333 | 2020-10-27 | — | cvm-pas-19957-003406-2019-91 | fichas/pas/2020-08.md |
 | art. 3º, inciso IV | termo-compromisso | 19957.012349/2022-37 | 2025-05-13 | aceito | cvm-col-20250513-d2876 | fichas/tc/2025-02.md |
 | art. 3º, inciso IX | termo-compromisso | 19957.012349/2022-37 | 2025-05-13 | aceito | cvm-col-20250513-d2876 | fichas/tc/2025-02.md |
-| art. 3º, inciso IX | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 3º, inciso IX | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 3º, inciso V | pas | 19957.003406/2019-91; RJ2019/2333 | 2020-10-27 | — | cvm-pas-19957-003406-2019-91 | fichas/pas/2020-08.md |
 | art. 3º, inciso V | pas | 19957.003175/2020-50 | 2022-11-08 | absolvicao | cvm-pas-19957-003175-2020-50 | fichas/pas/2022-11.md |
 | art. 3º, inciso V | pas | 19957.004392/2020-67 | 2022-11-08 | condenacao | cvm-pas-19957-004392-2020-67 | fichas/pas/2022-11.md |

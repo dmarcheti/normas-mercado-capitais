@@ -156,6 +156,7 @@ Norma: fora do acervo.
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
 | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
+| termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.003748/2021-26 | 2025-09-16 | aceito | cvm-col-20250916-d3051 | fichas/tc/2025-04.md |
 | decisao-colegiado | 19957.001763/2025-63 | 2025-04-15 | deferido | cvm-col-20250415-d3263 | fichas/colegiado/2025-04.md |
 | termo-compromisso | 19957.003748/2021-26 | 2024-10-15 | rejeitado | cvm-col-20241015-d3051 | fichas/tc/2024-06.md |

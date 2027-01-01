@@ -65,7 +65,7 @@ Norma: fora do acervo.
 | art. 22 | decisao-colegiado | RJ2012/7865 | 2013-02-26 | nao-provido | cvm-col-20130226-d04 | fichas/colegiado/2013-05.md |
 | art. 22 | termo-compromisso | 19957.005983/2019-18 | 2020-07-28 | rejeitado | cvm-col-20200728-d1675 | fichas/tc/2020-05.md |
 | art. 22 | decisao-colegiado | 19957.002055/2022-05 | 2023-05-23 | nao-provido | cvm-col-20230523-d2804 | fichas/colegiado/2023-06.md |
-| art. 22 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 22 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 23
 

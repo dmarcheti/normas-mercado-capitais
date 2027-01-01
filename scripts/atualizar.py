@@ -49,6 +49,7 @@ automática (como B1) e entram no PR do dia, em itens-automaticos.json com class
 `parte_de: "C"`; o replay fica em itens-diogo.json (PR de item sem arquivos). Exceção na execução: rc 2.
 """
 import argparse
+import datetime
 import difflib
 import glob
 import hashlib
@@ -67,6 +68,7 @@ sys.path.insert(0, AQUI)
 
 import detectar as det  # noqa: E402
 import inventario_acervo as ia  # noqa: E402
+import inventario_b3 as ib3  # noqa: E402
 import inventario_bcb as ibcb  # noqa: E402
 import julgados_comum as jc  # noqa: E402
 import julgados_extracao as je  # noqa: E402
@@ -733,7 +735,7 @@ def aplicar_g(amb, it, r, guarda):
     if not ano_base:
         return para_diogo(r, "lei sem baixado_em no frontmatter: sem data-base para a regra das notas do Planalto")
     diffs, sem_nota = [], []
-    for rel_lei, conteudo in sorted(mleis.montar_lei(dict(item, url=it["url"]), resp.dados).items()):
+    for rel_lei, conteudo in sorted(mleis.montar_lei(dict(item, url=it["url"], data_base=amb.hoje), resp.dados).items()):
         rel = os.path.join(pasta, *rel_lei.split("/"))
         guarda.declarar(rel)
         antigo = ler_texto(amb.p(rel))
@@ -743,7 +745,7 @@ def aplicar_g(amb, it, r, guarda):
                                            "b/" + rel, n=0, lineterm=""))
         diffs.append(d)
         sem_nota += linhas_sem_nota(antigo, novo, ano_base)
-    r["esperados"].append(os.path.join(pasta, nome))
+    r["esperados"].append(esperado_norma(principal))
     r["diff"] = "\n".join("\n".join(diffs).splitlines()[:60])
     rc, out, _ = amb.script("teste_lei.py", it["id"], "--html", html_arq)
     r["conferencia"] = "ok" if rc == 0 else "falha"
@@ -783,31 +785,62 @@ def aplicar_h(amb, it, r, guarda):
 
 
 def aplicar_i(amb, it, r, guarda):
+    """Versão nova de documento da ANBIMA ou da B3. Cada acervo marca a versão que vale de um jeito:
+    `situacao` "vigente" na ANBIMA, `entra` true na B3. Sem `anterior`, o PDF mudou na mesma URL."""
     d = it.get("dados") or {}
-    cam = amb.p("fontes", "acervo-anbima.json")
-    anb = ler_json(cam)
-    pos = next((k for k, x in enumerate(anb["documentos"])
-                if x.get("situacao") == "vigente" and x.get("url") == d.get("anterior")), None)
+    b3 = it.get("fonte") == "b3" or it["id"].startswith("b3-")
+    nome = "acervo-b3.json" if b3 else "acervo-anbima.json"
+    cam = amb.p("fontes", nome)
+    acervo = ler_json(cam)
+    docs = acervo["documentos"]
+    mesma_url = not d.get("anterior") or d["anterior"] == it["url"]
+    procurada = it["url"] if mesma_url else d["anterior"]
+    pos = next((k for k, x in enumerate(docs) if x.get("url") == procurada
+                and (x.get("entra") is True if b3 else x.get("situacao") == "vigente")), None)
     if pos is None:
-        return para_diogo(r, "documento vigente anterior não achado em acervo-anbima.json")
-    velho = anb["documentos"][pos]
+        return para_diogo(r, "documento vigente anterior não achado em %s" % nome)
+    velho = docs[pos]
     h = det.head_com_tamanho(amb.rede, it["url"])
     if h.status != 200:
         return para_diogo(r, "HEAD do PDF novo: HTTP %s %s" % (h.status, h.erro))
     tam, lm = int(h.cab.get("content-length") or 0), h.cab.get("last-modified") or ""
-    if tam and velho.get("bytes") and tam == velho["bytes"]:
-        velho.update({"url": it["url"], "arquivo": d.get("arquivo") or velho.get("arquivo"),
-                      "bytes": tam, "last_modified": lm})
-        det.gravar_json(cam, anb)
+    arquivo = d.get("arquivo") or velho.get("arquivo")
+    registro = {"url": it["url"], "arquivo": arquivo, "bytes": tam, "last_modified": lm}
+    if b3:
+        registro["data_nome"] = ib3.data_do_nome(arquivo)
+    if not mesma_url and tam and velho.get("bytes") and tam == velho["bytes"]:
         r["estado"], r["motivo"] = "sem-mudanca", "só troca de URL (tamanho igual): registro atualizado"
+        if b3 and det.head_com_tamanho(amb.rede, velho["url"]).status == 200:
+            # os dois endereços respondem: o novo entra como cópia, senão o aviso voltaria a cada rodada
+            docs.insert(pos + 1, dict(velho, **dict(registro, entra=False, motivo="versão anterior ou cópia de %s" % arquivo)))
+            r["motivo"] = "mesmo arquivo em outro endereço: registrado como cópia"
+        else:
+            velho.update(registro)
+        det.gravar_json(cam, acervo)
         return r
-    novo = dict(velho, url=it["url"], arquivo=d.get("arquivo") or velho.get("arquivo"),
-                vigente_desde=it.get("data") or None, bytes=tam, last_modified=lm)
-    velho["situacao"] = "anterior"
-    anb["documentos"].insert(pos, novo)
-    det.gravar_json(cam, anb)
+    if mesma_url:
+        guardar_pdf_antigo(amb, "b3" if b3 else "anbima", it["url"], velho.get("last_modified"))
+        velho.update(registro)
+    else:
+        novo = dict(velho, **registro)
+        if b3:
+            velho["entra"], velho["motivo"] = False, "versão anterior ou cópia de %s" % arquivo
+        else:
+            novo["vigente_desde"] = it.get("data") or None
+            velho["situacao"] = "anterior"
+        docs.insert(pos, novo)
+    det.gravar_json(cam, acervo)
     converter_e_aceitar(amb, r, guarda, 5, it["id"])
     return r
+
+
+def guardar_pdf_antigo(amb, orgao, url, last_modified):
+    """O cache padrão do texto_vigente usa a URL como nome: com o PDF trocado na mesma URL, a próxima
+    conversão à mão leria o antigo."""
+    cam = amb.p(tv._cache_pdf(url, tv.CACHE_PDF[orgao]))
+    if os.path.exists(cam):
+        marca = det.data_lm(last_modified) or "sem-data"
+        os.replace(cam, "%s-anterior-%s.pdf" % (cam[:-len(".pdf")], marca))
 
 
 # ---------------------------------------------------------------- julgados
@@ -826,8 +859,9 @@ def entrada_completa(it):
     e.setdefault("termo_urls", [])
     e.setdefault("classe", "")
     if d.get("tipo") == "pas":
-        if d.get("origem") == "noticia":
-            e.update(origem="noticia", noticia=d.get("url", ""), outras_noticias=[], pecas=[])
+        if d.get("origem") in ("noticia", "extrato"):  # só o extrato do SEI: notícia vazia
+            e.update(origem="noticia", noticia=d.get("url", "") if d["origem"] == "noticia" else "",
+                     outras_noticias=[], pecas=[])
         else:
             e.update(origem="pas", noticia="", pecas=[])
     elif "/decisoes/" in (d.get("url") or ""):
@@ -895,6 +929,19 @@ def falha_cobertura_j(x):
         if cob < COBERTURA_MIN:
             return "%s: cobertura %s abaixo de 99%%" % (arq, cob)
     return ""
+
+
+def espera_extrato(it, hoje, prazo=90):
+    """PAS que só tem a notícia, há até `prazo` dias: o extrato do SEI sai depois do julgamento, e a
+    sessão pode ter sido suspensa por pedido de vista. Passado o prazo, vai à revisão."""
+    d = it.get("dados") or {}
+    if d.get("tipo") != "pas" or d.get("origem") != "noticia" or d.get("sei_urls"):
+        return False
+    try:
+        idade = datetime.date.fromisoformat(hoje) - datetime.date.fromisoformat(d.get("data") or it.get("data") or "")
+    except ValueError:
+        return False
+    return idade.days <= prazo
 
 
 def caminho_previsto(it):
@@ -966,7 +1013,7 @@ def aplicar_julgados(amb, itens, resultados):
     for i in com_erro:
         para_diogo(por_id[i], "download do julgado falhou", O_QUE_SERIA["J"])
     vivos = [i for i in ids if por_id[i]["estado"] == "automatico"]
-    caminhos = {}
+    caminhos, aguardam = {}, []
     for it in itens:  # julgado existente que a conversão sobrescrever volta se o item for ao Diogo
         prev = caminho_previsto(it)
         if prev:
@@ -988,6 +1035,8 @@ def aplicar_julgados(amb, itens, resultados):
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "falha"
                 para_diogo(por_id[i], "conversão: %s" % falha_cobertura_j(x), O_QUE_SERIA["J"])
+                if not x.get("cobertura") and espera_extrato(next(y for y in itens if y["id"] == i), amb.hoje):
+                    aguardam.append(i)
             else:
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "ok"
@@ -1045,6 +1094,9 @@ def aplicar_julgados(amb, itens, resultados):
             por_id[i]["arquivos"] = []
         lista = ler_json(cam, [])
         det.gravar_json(cam, [x for x in lista if x["id"] not in set(diogo)])
+    for i in aguardam:  # já desfeitos acima; nada a revisar até o extrato sair
+        por_id[i].update(estado="sem-mudanca", conferencia="n/a", o_que_seria_feito="",
+                         motivo="PAS ainda sem extrato do SEI: volta na próxima rodada")
 
 
 # ---------------------------------------------------------------- aplicação

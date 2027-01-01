@@ -245,6 +245,15 @@ class TestMontarLeiSimples(unittest.TestCase):
             self.assertEqual(validar_norma(caminho), [])
             self.assertEqual(diferencas_lei(texto_da_norma(caminho), ler_fixture("lei-planalto-duas-partes.html")), [])
 
+    def test_preambulo_do_vice_presidente_em_exercicio(self):  # Lei 15.588 (traço "–" no Planalto)
+        for cargo in ("O VICE–PRESIDENTE", "O VICE-PRESIDENTE", "A VICE-PRESIDENTA"):
+            html = ("<html><body><p>LEI Nº 9.999, DE 1º DE JANEIRO DE 2026</p><p>Dispõe sobre o tema.</p>"
+                    "<p>%s DA REPÚBLICA, no exercício do cargo de PRESIDENTE DA REPÚBLICA Faço saber:</p>"
+                    "<p>Art. 1º A.</p></body></html>" % cargo)
+            _, _, ementa, corpo = leis._ementa_e_corpo(leis.planalto_html_para_md(html.encode("utf-8")))
+            self.assertEqual(ementa, "Dispõe sobre o tema.")
+            self.assertTrue(corpo[0].startswith(cargo))
+
     def test_ementa_em_paragrafo_sem_tabela(self):
         html = ("<html><body><p>LEI Nº 13.986, DE 7 DE ABRIL DE 2020</p><p>Institui o Fundo.</p><p>Não remover</p>"
                 "<p>Texto atualizado Texto compilado</p><p>O PRESIDENTE DA REPÚBLICA Faço saber:</p>"
@@ -331,6 +340,16 @@ class TestMontarLeiRecorte(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             gravar(tmp, self.saida)
             self.assertEqual(validar_norma(os.path.join(tmp, "lei-10406.md")), [])
+
+    def test_nota_do_cadastro_e_data_da_leitura_no_frontmatter(self):
+        html = ("<html><body><p>LEI Nº 9.999, DE 1º DE JANEIRO DE 2026</p><p>Dispõe sobre o tema.</p>"
+                "<p>O PRESIDENTE DA REPÚBLICA Faço saber:</p><p>Art. 1º A.</p></body></html>").encode("utf-8")
+        base = {"id": "lei-9999", "numero": 9999, "data": "2026-01-01", "planalto": ["ccivil_03/l9999.htm"]}
+        v = frontmatter(leis.montar_lei(base, html)["lei-09999.md"])
+        self.assertEqual(v["baixado_em"], leis.DATA_BASE)
+        v = frontmatter(leis.montar_lei(dict(base, nota="Alterada pela Lei nº 1.", data_base="2027-01-01"), html)["lei-09999.md"])
+        self.assertTrue(v["incerteza"].startswith("Alterada pela Lei nº 1. Texto da página do Planalto, data-base 2027-01-01,"))
+        self.assertEqual((v["baixado_em"], v["verificado_em"]), ("2027-01-01", "2027-01-01"))
 
     def test_recorte_ausente_no_html_e_erro(self):
         with self.assertRaises(ValueError):

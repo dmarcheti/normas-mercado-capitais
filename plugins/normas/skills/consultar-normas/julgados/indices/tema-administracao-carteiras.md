@@ -7,44 +7,51 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 476 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 483 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 54 |
-| 2024 | 74 |
-| 2023 | 94 |
-| 2022 | 100 |
-| 2021 | 120 |
-| 2020 | 133 |
-| 2019 | 147 |
-| 2018 | 165 |
-| 2017 | 188 |
-| 2016 | 209 |
-| 2015 | 245 |
-| 2014 | 262 |
-| 2013 | 275 |
-| 2012 | 292 |
-| 2011 | 313 |
-| 2010 | 331 |
-| 2009 | 354 |
-| 2008 | 366 |
-| 2007 | 391 |
-| 2006 | 414 |
-| 2005 | 431 |
-| 2004 | 449 |
-| 2003 | 456 |
-| 2002 | 459 |
-| 2001 | 463 |
-| 2000 | 464 |
-| 1999 | 465 |
-| 1998 | 468 |
-| 1997 | 473 |
+| 2025 | 61 |
+| 2024 | 81 |
+| 2023 | 101 |
+| 2022 | 107 |
+| 2021 | 127 |
+| 2020 | 140 |
+| 2019 | 154 |
+| 2018 | 172 |
+| 2017 | 195 |
+| 2016 | 216 |
+| 2015 | 252 |
+| 2014 | 269 |
+| 2013 | 282 |
+| 2012 | 299 |
+| 2011 | 320 |
+| 2010 | 338 |
+| 2009 | 361 |
+| 2008 | 373 |
+| 2007 | 398 |
+| 2006 | 421 |
+| 2005 | 438 |
+| 2004 | 456 |
+| 2003 | 463 |
+| 2002 | 466 |
+| 2001 | 470 |
+| 2000 | 471 |
+| 1999 | 472 |
+| 1998 | 475 |
+| 1997 | 480 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| pas | 19957.017563/2025-22 | 2026-11-03 | condenacao | Apurar as responsabilidades da REAG TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.atualmente denominada CBSF Distribuidora de… | cvm-pas-19957-017563-2025-22 | fichas/pas/2026-07.md |
+| decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | O Colegiado negou provimento a recurso contra indeferimento de credenciamento de administrador de carteiras por notório saber, acompanhando… | cvm-col-20261103-d3650 | fichas/colegiado/2026-05.md |
 | pas | 19957.005017/2025-49 | 2026-08-26 | — | PAS sobre desenquadramento da carteira do OABPrev-RJ Multimercado Previdência FI (arts. 92, I, e 104, §2º, da Instrução CVM 555/2014). A… | cvm-pas-19957-005017-2025-49 | fichas/pas/2026-04.md |
+| decisao-colegiado | 19957.016734/2025-04 | 2026-08-04 | indeferido | O Colegiado negou provimento a recurso contra o indeferimento, pela SIN, de pedido de credenciamento como administrador de carteiras, por… | cvm-col-20260804-d3485 | fichas/colegiado/2026-04.md |
+| decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso de administradora de carteiras contra cancelamento do credenciamento, acompanhando a SIN. Registro… | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.000599/2026-58 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso contra cancelamento do credenciamento de administrador de carteiras, acompanhando a SIN. Fundamento… | cvm-col-20260721-d3542 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.000598/2026-11 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso contra cancelamento do credenciamento de administrador de carteiras, acompanhando a SIN. Fundamento… | cvm-col-20260721-d3541 | fichas/colegiado/2026-03.md |
+| termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | O Colegiado aceitou, por unanimidade, proposta de termo de compromisso da Pátria Investimentos LTDA. e de seu diretor de administração de… | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | pas | 19957.005514/2025-47 | 2026-06-02 | condenacao | Apurar o suposto exercício irregular da atividade de administração de carteira de valores mobiliários, em infração ao art. 2º da Resolução… | cvm-pas-19957-005514-2025-47 | fichas/pas/2026-01.md |
 | pas | 19957.007774/2025-57 | 2026-05-26 | condenacao | Apurar o suposto exercício irregular da atividade de administração de carteira de valores mobiliários, em infração ao art. 2º da Resolução… | cvm-pas-19957-007774-2025-57 | fichas/pas/2026-01.md |
 | termo-compromisso | 19957.004558/2025-50 | 2026-04-07 | outro | O Colegiado, por unanimidade, devolveu o processo ao Comitê de Termo de Compromisso, para diligências junto à SIN sobre suposto ganho… | cvm-col-20260407-d3472 | fichas/tc/2026-01.md |

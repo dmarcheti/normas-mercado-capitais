@@ -195,6 +195,7 @@ Norma: fora do acervo.
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 50/2021; 19957.009606/2026-87 | 2026-06-30 | outro | cvm-col-20260630-d3564 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.014354/2023-65 | 2024-11-14 | outro | cvm-col-20241114-d3181 | fichas/colegiado/2024-13.md |
 | decisao-colegiado | 03/2023; 19957.004974/2021-24 | 2024-09-11 | outro | cvm-col-20240911-d2242 | fichas/colegiado/2024-10.md |
 | decisao-colegiado | 141/2022; 151/2022; 19957.011032/2023-64 | 2023-11-22 | outro | cvm-col-20231122-d2973 | fichas/colegiado/2023-13.md |

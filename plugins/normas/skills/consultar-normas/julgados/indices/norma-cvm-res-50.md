@@ -53,6 +53,7 @@ Norma: [cvm/resolucoes/0050.md](../../normas/cvm/resolucoes/0050.md) (texto vige
 |---|---|---|---|---|---|---|
 | art. 11 | decisao-colegiado | 19957.005584/2022-52 | 2022-08-30 | deferido | cvm-col-20220830-d2677 | fichas/colegiado/2022-13.md |
 | art. 11 | decisao-colegiado | 19957.012698/2023-30 | 2025-07-08 | deferido | cvm-col-20250708-d3211 | fichas/colegiado/2025-06.md |
+| art. 11, § 3º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 
 ## art. 13
 
@@ -102,6 +103,7 @@ Norma: [cvm/resolucoes/0050.md](../../normas/cvm/resolucoes/0050.md) (texto vige
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 50/2021; 19957.009606/2026-87 | 2026-06-30 | outro | cvm-col-20260630-d3564 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.019169/2024-48 | 2025-05-20 | deferido | cvm-col-20250520-d3277 | fichas/colegiado/2025-04.md |
 | pas | 19957.011992/2023-24 | 2025-04-08 | condenacao | cvm-pas-19957-011992-2023-24 | fichas/pas/2025-04.md |
 | decisao-colegiado | 19957.011105/2024-07 | 2025-04-01 | deferido | cvm-col-20250401-d3243 | fichas/colegiado/2025-03.md |

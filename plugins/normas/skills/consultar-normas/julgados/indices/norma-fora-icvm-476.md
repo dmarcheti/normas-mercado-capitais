@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 634 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 637 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -28,16 +28,16 @@ Este subíndice tem 634 linhas e uma leitura única é cortada em silêncio pert
 | art. 10 | 210 |
 | art. 10-A | 261 |
 | art. 11 | 268 |
-| art. 11-A | 352 |
-| art. 12 | 365 |
-| art. 13 | 373 |
-| art. 14 | 390 |
-| art. 15 | 409 |
-| art. 16 | 426 |
-| art. 17 | 433 |
-| art. 18 | 472 |
-| art. 172 | 497 |
-| Citada sem dispositivo identificado | 505 |
+| art. 11-A | 353 |
+| art. 12 | 366 |
+| art. 13 | 374 |
+| art. 14 | 391 |
+| art. 15 | 410 |
+| art. 16 | 427 |
+| art. 17 | 434 |
+| art. 18 | 473 |
+| art. 172 | 498 |
+| Citada sem dispositivo identificado | 506 |
 
 ## art. 1º
 
@@ -327,6 +327,7 @@ Este subíndice tem 634 linhas e uma leitura única é cortada em silêncio pert
 | art. 11, inciso I | pas | 19957.010053/2021-09 | 2024-06-13 | parcial | cvm-pas-19957-010053-2021-09 | fichas/pas/2024-06.md |
 | art. 11, inciso I | pas | 19957.010194/2019-07 | 2024-06-13 | parcial | cvm-pas-19957-010194-2019-07 | fichas/pas/2024-07.md |
 | art. 11, inciso I | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
+| art. 11, inciso I | pas | 19957.010958/2018-75 | 2026-11-10 | parcial | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
 | art. 11, inciso II | acordao-crsfn | 19957.008816/2018-48 | 2024-11-12 | parcial | crsfn-10372-100091-2023-11-2 | fichas/crsfn/2024-08.md |
 | art. 11, inciso II | acordao-crsfn | 19957.008816/2018-48 | 2024-11-12 | parcial | crsfn-10372-100091-2023-11 | fichas/crsfn/2024-08.md |
 | art. 11, inciso II | acordao-crsfn | 19957.001231/2021-01; 19957.011421/2019-11 | 2025-07-15 | parcial | crsfn-10372-000164-2024-48 | fichas/crsfn/2025-04.md |
@@ -506,6 +507,8 @@ Este subíndice tem 634 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.016195/2026-86 | 2026-10-27 | deferido | cvm-col-20261027-d3644 | fichas/colegiado/2026-04.md |
+| termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | decisao-colegiado | 19957.000952/2023-57 | 2026-05-06 | nao-provido | cvm-col-20260506-d3518 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.001127/2025-31 | 2025-12-09 | nao-provido | cvm-col-20251209-d3360 | fichas/colegiado/2025-12.md |
 | decisao-colegiado | 19957.007009/2025-37 | 2025-08-26 | deferido | cvm-col-20250826-d3347 | fichas/colegiado/2025-08.md |

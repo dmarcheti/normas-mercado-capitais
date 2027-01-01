@@ -7,51 +7,61 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 604 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 614 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 48 |
-| 2025 | 62 |
-| 2024 | 92 |
-| 2023 | 140 |
-| 2022 | 177 |
-| 2021 | 207 |
-| 2020 | 224 |
-| 2019 | 257 |
-| 2018 | 291 |
-| 2017 | 319 |
-| 2016 | 337 |
-| 2015 | 350 |
-| 2014 | 356 |
-| 2013 | 376 |
-| 2012 | 387 |
-| 2011 | 396 |
-| 2010 | 409 |
-| 2009 | 437 |
-| 2008 | 448 |
-| 2007 | 462 |
-| 2006 | 475 |
-| 2005 | 500 |
-| 2004 | 516 |
-| 2003 | 539 |
-| 2002 | 552 |
-| 2001 | 563 |
-| 2000 | 575 |
-| 1999 | 589 |
-| 1998 | 592 |
-| 1997 | 595 |
-| 1996 | 597 |
+| 2025 | 72 |
+| 2024 | 102 |
+| 2023 | 150 |
+| 2022 | 187 |
+| 2021 | 217 |
+| 2020 | 234 |
+| 2019 | 267 |
+| 2018 | 301 |
+| 2017 | 329 |
+| 2016 | 347 |
+| 2015 | 360 |
+| 2014 | 366 |
+| 2013 | 386 |
+| 2012 | 397 |
+| 2011 | 406 |
+| 2010 | 419 |
+| 2009 | 447 |
+| 2008 | 458 |
+| 2007 | 472 |
+| 2006 | 485 |
+| 2005 | 510 |
+| 2004 | 526 |
+| 2003 | 549 |
+| 2002 | 562 |
+| 2001 | 573 |
+| 2000 | 585 |
+| 1999 | 599 |
+| 1998 | 602 |
+| 1997 | 605 |
+| 1996 | 607 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| pas | 19957.008474/2025-95 | 2026-12-15 | condenacao | Apurar eventual infração ao disposto no art. 3º da Resolução CVM nº 62/2022, em razão da realização de operações fraudulentas no mercado de… | cvm-pas-19957-008474-2025-95 | fichas/pas/2026-09.md |
+| pas | 19957.010747/2019-13 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-010747-2019-13 | fichas/pas/2026-08.md |
+| pas | 19957.007218/2020-76 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-007218-2020-76 | fichas/pas/2026-08.md |
+| acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-12-02 | condenacao | RECURSO ADMINISTRATIVO. CVM. VALORES MOBILIÁRIOS. AGENTE AUTÔNOMO DE INVESTIMENTO (AAI). EXERCÍCIO DA ATIVIDADE DE ADMINISTRAÇÃO DE… | crsfn-10372-100091-2022-21-3 | fichas/crsfn/2026-04.md |
+| pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | Apurar infração ao item I c/c item II, alínea “d”, da Instrução CVM nº 08/1979, por suposta prática não equitativa no mercado de valores… | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
+| pas | 19957.010958/2018-75 | 2026-11-10 | parcial | Apurar eventuais infrações ao item I c/c item II, alínea “c”, da Instrução CVM nº 8/1979, pela prática de operação fraudulenta no mercado… | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
+| pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | Apurar eventuais irregularidades relacionadas à prática de operação fraudulenta e ao exercício irregular da atividade de administração de… | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |
 | pas | 19957.003286/2024-90 | 2026-10-22 | — | PAS sobre suposta operação fraudulenta com recursos da UEG Araucária Ltda. em ativos ligados à GBX Tietê II, entre 2014 e 2017. O diretor… | cvm-pas-19957-003286-2024-90 | fichas/pas/2026-06.md |
 | pas | 19957.000728/2022-84 | 2026-10-21 | — | PAS por operação fraudulenta na aquisição de cédulas de crédito bancário para fundo e por quebra do dever de diligência da gestora. Voto de… | cvm-pas-19957-000728-2022-84 | fichas/pas/2026-05.md |
+| acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. VIOLAÇÃO DOS DEVERES DE PROBIDADE, BOA-FÉ E ÉTICA PROFISSIONAL. PRÁTICA NÃO EQUITATIVA… | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | Apurar irregularidades atreladas à 3ª emissão de cotas do Brazil Realty FII, sob a alegação de operação fraudulenta no mercado de capitais… | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
 | pas | 19957.005363/2021-01 | 2026-09-08 | absolvicao | Apurar suposta criação de condições artificiais de demanda, oferta ou preço de valores mobiliários em transferência de cotas do Brazil… | cvm-pas-19957-005363-2021-01 | fichas/pas/2026-04.md |
 | acordao-crsfn | 19957.013886/2022-02 | 2026-08-11 | parcial | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. VALORES MOBILIÁRIOS. IRREGULARIDADES RELACIONADAS A PRÁTICAS NÃO EQUITATIVAS… | crsfn-19957-013886-2022-02 | fichas/crsfn/2026-03.md |
 | acordao-crsfn | 19957.002026/2019-30 | 2026-08-11 | condenacao | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. VALORES MOBILIÁRIOS. OPERAÇÕES FRAUDULENTAS. DESCUMPRIMENTO DO DEVER DE LEALDADE EM… | crsfn-10372-000035-2024-50 | fichas/crsfn/2026-03.md |
+| termo-compromisso | 19957.012115/2025-32 | 2026-08-04 | rejeitado | O Colegiado rejeitou, acompanhando o parecer do Comitê, as propostas de termo de compromisso de quatro proponentes em PAS por manipulação… | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |
 | acordao-crsfn | 14/2010 | 2026-07-15 | condenacao | INCIDENTE DE AUTOTUTELA ADMINISTRATIVA. CVM. MULTA. ERRO DE FATO VERIFICÁVEL. RETIFICAÇÃO DO EXTRATO DE JULGAMENTO DA CVM. ANULAÇÃO PARCIAL… | crsfn-10372-100071-2021-70-3 | fichas/crsfn/2026-03.md |
+| termo-compromisso | 19957.008474/2025-95 | 2026-06-30 | rejeitado | O Colegiado rejeitou, por unanimidade, a proposta de termo de compromisso do proponente, acompanhando o parecer do Comitê. A proposta… | cvm-col-20260630-d3561 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.021536/2024-73 | 2026-06-23 | outro | O Colegiado, acompanhando o Comitê, aceitou proposta conjunta da Nova Futura CTVM e de uma pessoa física, de R$ 252.000,00 e R$ 126.000,00… | cvm-col-20260623-d3353 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.008954/2024-75 | 2026-06-23 | outro | O Colegiado, por unanimidade, no exercício de juízo de conveniência e oportunidade, devolveu ao Comitê de Termo de Compromisso a proposta… | cvm-col-20260623-d3203 | fichas/tc/2026-01.md |
 | acordao-crsfn | 19957.002306/2023-24 | 2026-06-09 | parcial | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. MANIPULAÇÃO DE PREÇOS DE AÇÕES PREFERENCIAIS. Manipulação de preços do ativo AZEV4… | crsfn-19957-002306-2023-24 | fichas/crsfn/2026-02.md |

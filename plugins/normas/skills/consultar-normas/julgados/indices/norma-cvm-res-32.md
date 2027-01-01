@@ -49,28 +49,63 @@ Norma: [cvm/resolucoes/0032.md](../../normas/cvm/resolucoes/0032.md) (texto vige
 |---|---|---|---|---|---|---|
 | art. 11, § 2º | termo-compromisso | 19957.014268/2022-71 | 2024-05-14 | aceito | cvm-col-20240514-d3057 | fichas/tc/2024-03.md |
 | art. 11, § 2º | decisao-colegiado | 19957.002515/2023-78 | 2024-10-22 | — | cvm-col-20241022-d3161 | fichas/colegiado/2024-11.md |
+| art. 11, § 2º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 11, § 3º, inciso II | termo-compromisso | 19957.014268/2022-71 | 2024-05-14 | aceito | cvm-col-20240514-d3057 | fichas/tc/2024-03.md |
+| art. 11, § 3º, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 11, § 3º, inciso II | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
 
 ## art. 13
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 13, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 13, inciso VII | decisao-colegiado | 19957.012350/2022-61 | 2024-07-02 | provido | cvm-col-20240702-d2877 | fichas/colegiado/2024-07.md |
 | art. 13, § 1º, inciso I | decisao-colegiado | 19957.012350/2022-61 | 2024-07-02 | provido | cvm-col-20240702-d2877 | fichas/colegiado/2024-07.md |
+
+## art. 14
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 14 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 
 ## art. 16
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 16, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 16, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 16, § 3º, inciso I | termo-compromisso | 19957.014268/2022-71 | 2024-05-14 | aceito | cvm-col-20240514-d3057 | fichas/tc/2024-03.md |
+| art. 16, § 3º, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 16, § 3º, inciso I | termo-compromisso | 19957.001449/2022-38 | 2026-07-21 | aceito | cvm-col-20260721-d3295 | fichas/tc/2026-02.md |
+
+## art. 17
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 17 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 17, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 17, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 17, § 3º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+
+## art. 18
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 18 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 18, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 18, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 
 ## art. 19
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 19 | decisao-colegiado | 19957.012350/2022-61 | 2024-07-02 | provido | cvm-col-20240702-d2877 | fichas/colegiado/2024-07.md |
+
+## art. 21
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 21 | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 
 ## Anexo A, art. 17
 

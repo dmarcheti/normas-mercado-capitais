@@ -37,6 +37,7 @@ Norma: fora do acervo.
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 | pas | 19957.015871/2024-32 | 2025-11-11 | condenacao | cvm-pas-19957-015871-2024-32 | fichas/pas/2025-09.md |
 | acordao-crsfn | 19957.001060/2020-21; SP2020/00159 | 2023-12-04 | parcial | crsfn-10372-100189-2021-06 | fichas/crsfn/2023-10.md |
 | acordao-crsfn | RJ2016/5789 | 2020-09-20 | condenacao | crsfn-10372-100332-2019-37 | fichas/crsfn/2020-07.md |

@@ -7,38 +7,39 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 414 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 415 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 42 |
-| 2025 | 44 |
-| 2024 | 57 |
-| 2023 | 78 |
-| 2022 | 104 |
-| 2021 | 115 |
-| 2020 | 130 |
-| 2019 | 144 |
-| 2018 | 162 |
-| 2017 | 186 |
-| 2016 | 220 |
-| 2015 | 243 |
-| 2014 | 263 |
-| 2013 | 286 |
-| 2012 | 298 |
-| 2011 | 315 |
-| 2010 | 325 |
-| 2009 | 349 |
-| 2008 | 370 |
-| 2007 | 387 |
-| 2006 | 395 |
-| 2005 | 403 |
-| 2004 | 407 |
-| 2002 | 410 |
-| 1998 | 412 |
+| 2025 | 45 |
+| 2024 | 58 |
+| 2023 | 79 |
+| 2022 | 105 |
+| 2021 | 116 |
+| 2020 | 131 |
+| 2019 | 145 |
+| 2018 | 163 |
+| 2017 | 187 |
+| 2016 | 221 |
+| 2015 | 244 |
+| 2014 | 264 |
+| 2013 | 287 |
+| 2012 | 299 |
+| 2011 | 316 |
+| 2010 | 326 |
+| 2009 | 350 |
+| 2008 | 371 |
+| 2007 | 388 |
+| 2006 | 396 |
+| 2005 | 404 |
+| 2004 | 408 |
+| 2002 | 411 |
+| 1998 | 413 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | O Colegiado aceitou proposta de termo de compromisso de proponente acusado de usar informação privilegiada (art. 155, §4º, da Lei… | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | Apurar suposta utilização de informação relevante ainda não divulgada ao mercado em negócios realizados com ações de emissão do Banco… | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
 | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | O Colegiado, por unanimidade, acompanhando o Comitê, rejeitou proposta de termo de compromisso de diretor executivo financeiro da… | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | O Colegiado aceitou, por unanimidade, a proposta de termo de compromisso de um membro do conselho de administração da 3R Petroleum Óleo e… | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |

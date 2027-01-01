@@ -10,22 +10,22 @@ Norma: fora do acervo. Cada norma desta família citada por menos de 10 julgados
 
 ## Sumário
 
-Este subíndice tem 1119 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1120 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 mp-1 (30); mp-2 (41); mp-3 (55); mp-4 (63); mp-7 (71); mp-8 (80); mp-14 (94); mp-17 (109); mp-32 (117)
 mp-57 (125); mp-110 (133); mp-122 (141); mp-175 (150); mp-178 (159); mp-193 (169); mp-200 (177); mp-221 (185)
 mp-281 (195); mp-294 (203); mp-338 (211); mp-340 (220); mp-353 (228); mp-405 (237); mp-434 (248); mp-443 (256)
 mp-453 (264); mp-465 (272); mp-472 (280); mp-500 (289); mp-539 (297); mp-542 (306); mp-577 (326); mp-579 (334)
-mp-591 (373); mp-597 (384); mp-627 (392); mp-651 (400); mp-656 (408); mp-688 (416); mp-780 (424); mp-784 (433)
-mp-881 (453); mp-892 (462); mp-897 (476); mp-983 (486); mp-1040 (506); mp-1053 (523); mp-1072 (531)
-mp-1078 (541); mp-1103 (555); mp-1182 (566); mp-1185 (575); mp-1249 (583); mp-1316 (592); mp-1334 (606)
-mp-1470 (615); mp-1520 (623); mp-1542 (633); mp-1556 (650); mp-1602 (658); mp-1612 (666); mp-1620 (674)
-mp-1621 (682); mp-1623 (690); mp-1655 (698); mp-1673 (712); mp-1769 (720); mp-1770 (728); mp-1778 (736)
-mp-1788 (747); mp-1844 (756); mp-1858 (764); mp-1859 (774); mp-1894 (799); mp-1923 (807); mp-1973 (815)
-mp-1982 (824); mp-1984 (833); mp-1987 (841); mp-2004 (849); mp-2042 (857); mp-2058 (865); mp-2074 (881)
-mp-2095 (895); mp-2102 (904); mp-2110 (912); mp-2148 (922); mp-2155 (930); mp-2156 (939); mp-2157 (947)
-mp-2176 (961); mp-2181 (969); mp-2189 (985); mp-2198 (993); mp-2200 (1001); mp-2223 (1033); mp-2224 (1060)
-mp-2228 (1068); mp-57911 (1102); mp-57916 (1111)
+mp-591 (374); mp-597 (385); mp-627 (393); mp-651 (401); mp-656 (409); mp-688 (417); mp-780 (425); mp-784 (434)
+mp-881 (454); mp-892 (463); mp-897 (477); mp-983 (487); mp-1040 (507); mp-1053 (524); mp-1072 (532)
+mp-1078 (542); mp-1103 (556); mp-1182 (567); mp-1185 (576); mp-1249 (584); mp-1316 (593); mp-1334 (607)
+mp-1470 (616); mp-1520 (624); mp-1542 (634); mp-1556 (651); mp-1602 (659); mp-1612 (667); mp-1620 (675)
+mp-1621 (683); mp-1623 (691); mp-1655 (699); mp-1673 (713); mp-1769 (721); mp-1770 (729); mp-1778 (737)
+mp-1788 (748); mp-1844 (757); mp-1858 (765); mp-1859 (775); mp-1894 (800); mp-1923 (808); mp-1973 (816)
+mp-1982 (825); mp-1984 (834); mp-1987 (842); mp-2004 (850); mp-2042 (858); mp-2058 (866); mp-2074 (882)
+mp-2095 (896); mp-2102 (905); mp-2110 (913); mp-2148 (923); mp-2155 (931); mp-2156 (940); mp-2157 (948)
+mp-2176 (962); mp-2181 (970); mp-2189 (986); mp-2198 (994); mp-2200 (1002); mp-2223 (1034); mp-2224 (1061)
+mp-2228 (1069); mp-57911 (1103); mp-57916 (1112)
 
 ## mp-1
 
@@ -364,6 +364,7 @@ mp-2228 (1068); mp-57911 (1102); mp-57916 (1111)
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | decisao-colegiado | 19957.007920/2018-15 | 2024-12-03 | conhecimento | cvm-col-20241203-d2187 | fichas/colegiado/2024-13.md |
 | pas | 19957.006657/2020-61 | 2024-02-27 | absolvicao | cvm-pas-19957-006657-2020-61 | fichas/pas/2024-01.md |
 | decisao-colegiado | 19957.000893/2019-31 | 2019-10-15 | nao-provido | cvm-col-20191015-d1573 | fichas/colegiado/2019-16.md |

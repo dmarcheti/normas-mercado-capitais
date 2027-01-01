@@ -9,21 +9,21 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 1111 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1122 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (28); art. 2º (47); art. 5º (63); art. 7º (70); art. 7º-A (76); art. 7º-B (83); art. 8º (89)
 art. 10 (95); art. 13 (101); art. 15 (110); art. 16 (116); art. 17 (123); art. 27 (129); art. 37 (135)
 art. 39 (141); art. 40 (148); art. 41 (154); art. 44 (160); art. 45 (171); art. 47 (177); art. 56 (183)
 art. 59 (195); art. 60 (318); art. 65 (326); art. 66 (332); art. 69 (350); art. 71 (357); art. 72 (364)
 art. 73 (370); art. 76 (376); art. 78 (384); art. 79 (396); art. 80 (412); art. 81 (420); art. 82 (426)
-art. 83 (433); art. 84 (439); art. 85 (449); art. 86 (459); art. 87 (465); art. 88 (471); art. 89 (478)
-art. 90 (486); art. 91 (534); art. 92 (551); art. 93 (648); art. 94 (654); art. 95 (660); art. 98 (669)
-art. 101 (676); art. 102 (685); art. 103 (704); art. 104 (712); art. 105 (730); art. 107 (738); art. 110 (746)
-art. 111 (754); art. 112 (760); art. 115 (766); art. 117 (777); art. 118 (786); art. 119 (792); art. 120 (802)
-art. 121 (808); art. 122 (814); art. 125 (827); art. 126 (834); art. 129 (840); art. 130 (849); art. 131 (857)
-art. 132 (863); art. 134 (869); art. 135 (879); art. 138 (885); art. 139 (891); art. 140 (898); art. 141 (906)
-art. 142 (931); art. 143 (1002); art. 151 (1011); art. 152 (1017); art. 156 (1023); art. 157 (1029)
-art. 177 (1035); Citada sem dispositivo identificado (1041)
+art. 83 (434); art. 84 (440); art. 85 (450); art. 86 (460); art. 87 (466); art. 88 (472); art. 89 (479)
+art. 90 (488); art. 91 (537); art. 92 (557); art. 93 (657); art. 94 (663); art. 95 (669); art. 98 (678)
+art. 101 (685); art. 102 (694); art. 103 (713); art. 104 (721); art. 105 (739); art. 107 (747); art. 110 (755)
+art. 111 (763); art. 112 (769); art. 115 (775); art. 117 (786); art. 118 (795); art. 119 (801); art. 120 (811)
+art. 121 (817); art. 122 (823); art. 125 (836); art. 126 (843); art. 129 (849); art. 130 (858); art. 131 (866)
+art. 132 (872); art. 134 (878); art. 135 (888); art. 138 (894); art. 139 (900); art. 140 (907); art. 141 (915)
+art. 142 (942); art. 143 (1013); art. 151 (1022); art. 152 (1028); art. 156 (1034); art. 157 (1040)
+art. 177 (1046); Citada sem dispositivo identificado (1052)
 
 ## art. 1º
 
@@ -428,6 +428,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 82 | acordao-crsfn | 19957.007862/2018-20 | 2025-02-11 | parcial | crsfn-10372-100110-2023-09 | fichas/crsfn/2025-01.md |
+| art. 82 | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 82, parágrafo único | pas | 05/2012 | 2019-12-03 | — | cvm-pas-05-2012 | fichas/pas/2019-20.md |
 
 ## art. 83
@@ -480,6 +481,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 89 | acordao-crsfn | 19957.007862/2018-20 | 2025-02-11 | parcial | crsfn-10372-100110-2023-09 | fichas/crsfn/2025-01.md |
+| art. 89 | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 89, inciso II | decisao-colegiado | 19957.007345/2022-37 | 2022-07-05 | deferido | cvm-col-20220705-d2645 | fichas/colegiado/2022-11.md |
 | art. 89, inciso VI | decisao-colegiado | 286/1998; 19957.002620/2016-88 | 2016-06-07 | outro | cvm-col-20160607-d0243 | fichas/colegiado/2016-11.md |
 
@@ -530,6 +532,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 90, inciso X | pas | 19957.008143/2018-26 | 2023-12-20 | parcial | cvm-pas-19957-008143-2018-26 | fichas/pas/2023-18.md |
 | art. 90, inciso X | pas | 19957.008816/2018-48 | 2023-02-28 | parcial | cvm-pas-19957-008816-2018-48 | fichas/pas/2023-01.md |
 | art. 90, inciso X | pas | 19957.010223/2019-22 | 2023-07-11 | condenacao | cvm-pas-19957-010223-2019-22 | fichas/pas/2023-07.md |
+| art. 90, inciso X | pas | 19957.010958/2018-75 | 2026-11-10 | parcial | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
 
 ## art. 91
 
@@ -542,10 +545,13 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 91 | termo-compromisso | 19957.006371/2021-67 | 2023-03-21 | aceito | cvm-col-20230321-d2815 | fichas/tc/2023-02.md |
 | art. 91 | termo-compromisso | 19957.008084/2021-91 | 2023-11-14 | aceito | cvm-col-20231114-d2632 | fichas/tc/2023-07.md |
 | art. 91 | termo-compromisso | 19957.011992/2023-24 | 2024-09-10 | aceito | cvm-col-20240910-d3132 | fichas/tc/2024-05.md |
+| art. 91 | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 91 | pas | RJ2018/8643 | 2019-11-12 | absolvicao | cvm-pas-rj2018-8643 | fichas/pas/2019-19.md |
 | art. 91 | pas | 19957.005309/2020-77 | 2023-10-10 | condenacao | cvm-pas-19957-005309-2020-77 | fichas/pas/2023-12.md |
 | art. 91 | pas | 19957.005213/2021-90 | 2024-08-06 | condenacao | cvm-pas-19957-005213-2021-90 | fichas/pas/2024-11.md |
 | art. 91 | pas | 19957.011992/2023-24 | 2025-04-08 | condenacao | cvm-pas-19957-011992-2023-24 | fichas/pas/2025-04.md |
+| art. 91 | pas | 19957.007581/2020-91 | 2026-12-15 | parcial | cvm-pas-19957-007581-2020-91 | fichas/pas/2026-09.md |
+| art. 91, inciso I | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 91, inciso I | pas | 19957.005213/2021-90 | 2024-08-06 | condenacao | cvm-pas-19957-005213-2021-90 | fichas/pas/2024-11.md |
 
 ## art. 92
@@ -570,6 +576,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 92 | termo-compromisso | 19957.003695/2021-43 | 2023-05-30 | rejeitado | cvm-col-20230530-d2870 | fichas/tc/2023-04.md |
 | art. 92 | termo-compromisso | 19957.008081/2021-58 | 2023-07-04 | rejeitado | cvm-col-20230704-d2886 | fichas/tc/2023-04.md |
 | art. 92 | termo-compromisso | 19957.001909/2020-66 | 2024-11-05 | rejeitado | cvm-col-20241105-d3167 | fichas/tc/2024-06.md |
+| art. 92 | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | art. 92 | pas | 19957.008901/2016-44 | 2022-05-17 | condenacao | cvm-pas-19957-008901-2016-44 | fichas/pas/2022-05.md |
 | art. 92 | pas | 19957.009152/2018-34 | 2023-12-12 | parcial | cvm-pas-19957-009152-2018-34 | fichas/pas/2023-17.md |
 | art. 92 | pas | 19957.002220/2021-30 | 2024-07-09 | condenacao | cvm-pas-19957-002220-2021-30 | fichas/pas/2024-10.md |
@@ -619,6 +626,8 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 92, inciso I | termo-compromisso | 19957.002600/2020-93 | 2025-06-03 | rejeitado | cvm-col-20250603-d3224 | fichas/tc/2025-03.md |
 | art. 92, inciso I | termo-compromisso | 19957.003570/2020-32 | 2025-06-10 | rejeitado | cvm-col-20250610-d3289 | fichas/tc/2025-03.md |
 | art. 92, inciso I | decisao-colegiado | 19957.008240/2024-67 | 2025-06-17 | nao-provido | cvm-col-20250617-d3251 | fichas/colegiado/2025-05.md |
+| art. 92, inciso I | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
+| art. 92, inciso I | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 92, inciso I | pas | 19957.001921/2020-71 | 2022-11-08 | parcial | cvm-pas-19957-001921-2020-71 | fichas/pas/2022-11.md |
 | art. 92, inciso I | pas | 19957.002899/2020-86 | 2022-11-29 | condenacao | cvm-pas-19957-002899-2020-86 | fichas/pas/2022-11.md |
 | art. 92, inciso I | pas | 19957.008901/2016-44 | 2022-05-17 | condenacao | cvm-pas-19957-008901-2016-44 | fichas/pas/2022-05.md |
@@ -921,6 +930,8 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 141, inciso XIII | termo-compromisso | 19957.008514/2019-51 | 2021-02-18 | aceito | cvm-col-20210218-d2063 | fichas/tc/2021-01.md |
 | art. 141, inciso XIII | termo-compromisso | 19957.004381/2021-68 | 2022-07-26 | rejeitado | cvm-col-20220726-d2479 | fichas/tc/2022-03.md |
 | art. 141, inciso XIII | termo-compromisso | 19957.004982/2021-71 | 2023-02-07 | rejeitado | cvm-col-20230207-d2567 | fichas/tc/2023-02.md |
+| art. 141, inciso XIII | termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
+| art. 141, inciso XIII | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 141, inciso XIII | pas | 19957.002899/2020-86 | 2022-11-29 | condenacao | cvm-pas-19957-002899-2020-86 | fichas/pas/2022-11.md |
 | art. 141, inciso XIII | pas | 19957.004318/2021-21 | 2023-12-06 | parcial | cvm-pas-19957-004318-2021-21 | fichas/pas/2023-16.md |
 | art. 141, inciso XIII | pas | 19957.005213/2021-90 | 2024-08-06 | condenacao | cvm-pas-19957-005213-2021-90 | fichas/pas/2024-11.md |

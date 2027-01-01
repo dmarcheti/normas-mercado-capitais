@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 2032 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2033 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -36,41 +36,41 @@ Este subíndice tem 2032 linhas e uma leitura única é cortada em silêncio per
 | art. 23 | 1083 |
 | art. 24 | 1104 |
 | art. 25 | 1110 |
-| art. 26 | 1267 |
-| art. 27 | 1299 |
-| art. 28 | 1322 |
-| art. 29 | 1338 |
-| art. 30 | 1344 |
-| art. 31 | 1359 |
-| art. 31-A | 1444 |
-| art. 31-B | 1452 |
-| art. 31-C | 1459 |
-| art. 31-D | 1465 |
-| art. 31-E | 1471 |
-| art. 31-F | 1477 |
-| art. 32 | 1483 |
-| art. 33 | 1489 |
-| art. 34 | 1558 |
-| art. 35 | 1617 |
-| art. 36 | 1671 |
-| art. 37 | 1680 |
-| art. 38 | 1788 |
-| art. 41 | 1796 |
-| art. 84 | 1806 |
-| art. 201 | 1812 |
-| art. 202 | 1824 |
-| art. 203 | 1832 |
-| art. 209 | 1839 |
-| art. 212 | 1845 |
-| art. 224 | 1851 |
-| art. 252 | 1857 |
-| art. 311 | 1864 |
-| art. 312 | 1870 |
-| art. 316 | 1877 |
-| art. 331 | 1883 |
-| art. 353 | 1891 |
-| art. 373 | 1897 |
-| Citada sem dispositivo identificado | 1904 |
+| art. 26 | 1268 |
+| art. 27 | 1300 |
+| art. 28 | 1323 |
+| art. 29 | 1339 |
+| art. 30 | 1345 |
+| art. 31 | 1360 |
+| art. 31-A | 1445 |
+| art. 31-B | 1453 |
+| art. 31-C | 1460 |
+| art. 31-D | 1466 |
+| art. 31-E | 1472 |
+| art. 31-F | 1478 |
+| art. 32 | 1484 |
+| art. 33 | 1490 |
+| art. 34 | 1559 |
+| art. 35 | 1618 |
+| art. 36 | 1672 |
+| art. 37 | 1681 |
+| art. 38 | 1789 |
+| art. 41 | 1797 |
+| art. 84 | 1807 |
+| art. 201 | 1813 |
+| art. 202 | 1825 |
+| art. 203 | 1833 |
+| art. 209 | 1840 |
+| art. 212 | 1846 |
+| art. 224 | 1852 |
+| art. 252 | 1858 |
+| art. 311 | 1865 |
+| art. 312 | 1871 |
+| art. 316 | 1878 |
+| art. 331 | 1884 |
+| art. 353 | 1892 |
+| art. 373 | 1898 |
+| Citada sem dispositivo identificado | 1905 |
 
 ## art. 1º
 
@@ -1205,6 +1205,7 @@ Este subíndice tem 2032 linhas e uma leitura única é cortada em silêncio per
 | art. 25, inciso II | decisao-colegiado | 19957.006289/2018-37 | 2018-07-03 | outro | cvm-col-20180703-d1063 | fichas/colegiado/2018-11.md |
 | art. 25, inciso II | termo-compromisso | 19957.006614/2020-86 | 2021-11-30 | aceito | cvm-col-20211130-d2399 | fichas/tc/2021-08.md |
 | art. 25, inciso II | termo-compromisso | 19957.004339/2023-17 | 2025-05-20 | aceito | cvm-col-20250520-d3274 | fichas/tc/2025-03.md |
+| art. 25, inciso II | termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | art. 25, inciso II | pas | RJ2001/7557 | 2004-07-22 | condenacao | cvm-pas-rj2001-7557 | fichas/pas/2004-07.md |
 | art. 25, inciso II | pas | RJ2002/3087 | 2004-05-20 | condenacao | cvm-pas-rj2002-3087 | fichas/pas/2004-03.md |
 | art. 25, inciso II | pas | RJ2004/1278 | 2006-01-19 | parcial | cvm-pas-rj2004-1278 | fichas/pas/2006-02.md |

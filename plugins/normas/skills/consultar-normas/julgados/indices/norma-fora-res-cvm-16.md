@@ -11,7 +11,9 @@ Norma: fora do acervo.
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 1º | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | art. 1º | pas | 19957.001300/2023-30 | 2025-08-12 | condenacao | cvm-pas-19957-001300-2023-30 | fichas/pas/2025-06.md |
+| art. 1º, § 1º | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | art. 1º, § 1º | pas | 19957.009400/2019-28 | 2023-01-31 | condenacao | cvm-pas-19957-009400-2019-28 | fichas/pas/2023-01.md |
 | art. 1º, § 1º | pas | 19957.009288/2019-25 | 2024-03-19 | condenacao | cvm-pas-19957-009288-2019-25 | fichas/pas/2024-03.md |
 
@@ -19,6 +21,7 @@ Norma: fora do acervo.
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 3º | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | art. 3º | pas | 19957.001300/2023-30 | 2025-08-12 | condenacao | cvm-pas-19957-001300-2023-30 | fichas/pas/2025-06.md |
 
 ## art. 8º
@@ -94,6 +97,7 @@ Norma: fora do acervo.
 | art. 28 | pas | 19957.007266/2022-26 | 2023-12-20 | condenacao | cvm-pas-19957-007266-2022-26 | fichas/pas/2023-17.md |
 | art. 28 | pas | 19957.009400/2019-28 | 2023-01-31 | condenacao | cvm-pas-19957-009400-2019-28 | fichas/pas/2023-01.md |
 | art. 28 | pas | 19957.011331/2025-61 | 2026-07-28 | condenacao | cvm-pas-19957-011331-2025-61 | fichas/pas/2026-03.md |
+| art. 28, inciso I | acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | art. 28, inciso I | pas | 19957.000466/2023-39 | 2024-05-14 | condenacao | cvm-pas-19957-000466-2023-39 | fichas/pas/2024-05.md |
 | art. 28, inciso I | pas | 19957.009162/2023-37 | 2024-10-08 | parcial | cvm-pas-19957-009162-2023-37 | fichas/pas/2024-16.md |
 | art. 28, inciso I | pas | 19957.001300/2023-30 | 2025-08-12 | condenacao | cvm-pas-19957-001300-2023-30 | fichas/pas/2025-06.md |

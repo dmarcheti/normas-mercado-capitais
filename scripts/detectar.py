@@ -1053,6 +1053,8 @@ def pas(ctx, col, maximo_paginas=60):
                        "busca de notícias da CVM")
         html = r.texto()
         achados = jn.ler_busca(html)
+        if not achados and not inicio and 'class="noticias"' not in html:  # lista vazia é outra coisa
+            col.aviso("busca de notícias da CVM sem nenhum resultado: a página mudou? Só os extratos do SEI foram lidos")
         for it in achados:
             if jn.e_resultado(it):
                 resultado.setdefault(it["url"], it)
@@ -1176,6 +1178,9 @@ def crsfn(ctx, col, maximo_paginas=200):
     for a in anos:
         r = col.exigir(ctx.rede.get(CRSFN_ANO % a, ua=jc.USER_AGENT), "página do CRSFN de %d" % a)
         sessoes = re.findall(r'<div class="tab-content" data-id="([^"]*)" data-url="([^"]*)"', r.texto())
+        if not sessoes and a == ano and int(ctx.hoje[5:7]) <= 3:
+            col.aviso("página do CRSFN de %d ainda sem sessões" % a)  # o ano só começa com a 1ª sessão
+            continue
         if not sessoes:
             raise Falha("página do CRSFN de %d sem sessões (leiaute mudou?)" % a)
         for rotulo, url_sessao in sessoes:

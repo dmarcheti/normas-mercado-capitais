@@ -122965,5 +122965,413 @@
   "data": "2026-11-03",
   "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3649.html",
   "plugin": "julgados-colegiado-2016-2026"
+ },
+ {
+  "id": "cvm-col-20260804-d2696",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.009933/2021-24",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D2696.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3431",
+  "tipo": "decisao-colegiado",
+  "classe": "normativo",
+  "processo": "19957.016724/2025-61",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3431.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3485",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.016734/2025-04",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3485.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3101",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.000492/2015-57",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3101.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3503",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "19957.011018/2025-22",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3503.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3544",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.009090/2025-90",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3544.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3546",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.008954/2025-56",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3546.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3547",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.009408/2025-32",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3547.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3564",
+  "tipo": "decisao-colegiado",
+  "classe": "normativo",
+  "processo": "50/2021; 19957.009606/2026-87",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3564.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3565",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.009170/2026-26",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3565.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3051",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.003748/2021-26",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3051.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3541",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.000598/2026-11",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3541.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3542",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.000599/2026-58",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3542.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3548",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.011257/2025-82",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3548.html"
+ },
+ {
+  "id": "cvm-col-20260721-d3574",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.015128/2025-63",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3574.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3621",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.015353/2025-08",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3621.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3632",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "175/2022; 19957.001563/2026-91",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3632.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3650",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.014802/2026-73",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3650.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3651",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.006870/2026-69",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3651.html"
+ },
+ {
+  "id": "cvm-col-20260630-d3561",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.008474/2025-95",
+  "data": "2026-06-30",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260630_R1/20260630_D3561.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3558",
+  "tipo": "decisao-colegiado",
+  "classe": "registro",
+  "processo": "19957.008782/2026-00",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3558.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3560",
+  "tipo": "decisao-colegiado",
+  "classe": "institucional",
+  "processo": "19957.015319/2025-25",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3560.html"
+ },
+ {
+  "id": "cvm-col-20260714-d3567",
+  "tipo": "decisao-colegiado",
+  "classe": "outros",
+  "processo": "19957.007380/2026-80",
+  "data": "2026-07-14",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260714_R1/20260714_D3567.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3584",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.010124/2025-99",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3584.html"
+ },
+ {
+  "id": "cvm-col-20261027-d3584",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.010124/2025-99",
+  "data": "2026-10-27",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261027_R1/20261027_D3584.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3497",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.012115/2025-32",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3497.html"
+ },
+ {
+  "id": "cvm-col-20261027-d3644",
+  "tipo": "decisao-colegiado",
+  "classe": "registro",
+  "processo": "19957.016195/2026-86",
+  "data": "2026-10-27",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261027_R1/20261027_D3644.html"
+ },
+ {
+  "id": "cvm-col-20261116-d3662",
+  "tipo": "decisao-colegiado",
+  "classe": "outros",
+  "processo": "19957.018203/2026-29",
+  "data": "2026-11-16",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261116_R1/20261116_D3662.html"
+ },
+ {
+  "id": "cvm-pas-19957-001432-2026-12",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.001432/2026-12",
+  "data": "2026-11-11",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-julga-administradores-da-petrobras-em-processo-envolvendo-aquisicao-da-refinaria-de-pasadena"
+ },
+ {
+  "id": "cvm-pas-19957-002327-2025-10",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.002327/2025-10",
+  "data": "2026-11-11",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-julga-administradores-da-petrobras-em-processo-envolvendo-aquisicao-da-refinaria-de-pasadena"
+ },
+ {
+  "id": "cvm-pas-19957-011024-2019-31",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.011024/2019-31",
+  "data": "2026-11-11",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-julga-administradores-da-petrobras-em-processo-envolvendo-aquisicao-da-refinaria-de-pasadena"
+ },
+ {
+  "id": "cvm-pas-19957-015037-2023-66",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.015037/2023-66",
+  "data": "2026-11-11",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-julga-administradores-da-petrobras-em-processo-envolvendo-aquisicao-da-refinaria-de-pasadena"
+ },
+ {
+  "id": "cvm-pas-19957-011239-2025-09",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.011239/2025-09",
+  "data": "2026-11-12",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-012863-2025-15",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.012863/2025-15",
+  "data": "2026-11-12",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-021543-2024-75",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.021543/2024-75",
+  "data": "2026-11-12",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-017563-2025-22",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.017563/2025-22",
+  "data": "2026-11-12",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-002545-2023-84",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.002545/2023-84",
+  "data": "2026-11-18",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-mais-de-r-1-5-milhao-acusados-em-processo-de-irregularidades-relacionadas-aos-registros-contabeis-da-blue-tech-solutions-eqi-s-a"
+ },
+ {
+  "id": "cvm-pas-19957-011252-2025-50",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.011252/2025-50",
+  "data": "2026-11-18",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-mais-de-r-1-5-milhao-acusados-em-processo-de-irregularidades-relacionadas-aos-registros-contabeis-da-blue-tech-solutions-eqi-s-a"
+ },
+ {
+  "id": "cvm-col-20260721-d3525",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.011561/2025-20",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3525.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3193",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.001404/2024-25",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3193.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3568",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "175/2022; 19957.015127/2025-19",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3568.html"
+ },
+ {
+  "id": "cvm-pas-19957-014207-2022-12",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.014207/2022-12",
+  "data": "2026-12-15",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3101341&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-col-20251125-d3301",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.003286/2024-90",
+  "data": "2025-11-25",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2025/20251125_R1/20251125_D3301.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3130",
+  "tipo": "decisao-colegiado",
+  "classe": "reconsideracao",
+  "processo": "19957.000294/2024-84",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3130.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3554",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.012291/2022-21",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3554.html"
+ },
+ {
+  "id": "cvm-pas-19957-006202-2025-51",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.006202/2025-51",
+  "data": "2026-12-21",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3111153&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-007218-2020-76",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.007218/2020-76",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3112691&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-007581-2020-91",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.007581/2020-91",
+  "data": "2026-12-30",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3115571&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-008474-2025-95",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.008474/2025-95",
+  "data": "2026-12-30",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3115547&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-010747-2019-13",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.010747/2019-13",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3113215&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-010958-2018-75",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.010958/2018-75",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3111535&id_orgao_publicacao=0"
  }
 ]

@@ -7,37 +7,39 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 1068 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1070 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
-| 2025 | 41 |
-| 2024 | 56 |
-| 2023 | 89 |
-| 2022 | 116 |
-| 2021 | 157 |
-| 2020 | 213 |
-| 2019 | 282 |
-| 2018 | 322 |
-| 2017 | 358 |
-| 2016 | 395 |
-| 2015 | 441 |
-| 2014 | 490 |
-| 2013 | 546 |
-| 2012 | 595 |
-| 2011 | 642 |
-| 2010 | 717 |
-| 2009 | 754 |
-| 2008 | 801 |
-| 2007 | 846 |
-| 2006 | 890 |
-| 2005 | 928 |
-| 2004 | 960 |
-| 2003 | 991 |
-| 2002 | 1028 |
+| 2026 | 42 |
+| 2025 | 43 |
+| 2024 | 58 |
+| 2023 | 91 |
+| 2022 | 118 |
+| 2021 | 159 |
+| 2020 | 215 |
+| 2019 | 284 |
+| 2018 | 324 |
+| 2017 | 360 |
+| 2016 | 397 |
+| 2015 | 443 |
+| 2014 | 492 |
+| 2013 | 548 |
+| 2012 | 597 |
+| 2011 | 644 |
+| 2010 | 719 |
+| 2009 | 756 |
+| 2008 | 803 |
+| 2007 | 848 |
+| 2006 | 892 |
+| 2005 | 930 |
+| 2004 | 962 |
+| 2003 | 993 |
+| 2002 | 1030 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| decisao-colegiado | 50/2021; 19957.009606/2026-87 | 2026-06-30 | outro | O Colegiado aprovou a Resolução CVM nº 245/2026, que altera a Resolução CVM nº 50/2021 (PLD/FTP) para ajustar o tratamento de operações com… | cvm-col-20260630-d3564 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | — | 2025-12-03 | outro | O Colegiado concluiu a discussão sobre a Agenda Regulatória da CVM para 2026, exceto temas contábeis, a partir de proposta da SDM. A agenda… | cvm-col-20251203-d3468 | fichas/colegiado/2025-12.md |
 | decisao-colegiado | 19957.015256/2025-15 | 2025-11-05 | outro | O Colegiado aprovou submeter à Consulta Pública SNC 3/2025, em conjunto com CPC e CFC, minuta de resolução do Documento de Revisão de… | cvm-col-20251105-d3430 | fichas/colegiado/2025-11.md |
 | decisao-colegiado | 04/2024; 45/2021; 19957.002633/2024-67 | 2025-11-05 | outro | O Colegiado aprovou a Resolução CVM nº 235/2025, que altera pontualmente a Resolução CVM nº 45/2021 (rito dos PAS), após a Consulta Pública… | cvm-col-20251105-d3150 | fichas/colegiado/2025-11.md |

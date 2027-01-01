@@ -3,7 +3,7 @@ id: b3-manual-de-normas-de-registro-de-informacoes-e-condicoes-de-instrumento-fi
 orgao: b3
 tipo: manual
 numero:
-data: 2024-05-02
+data: 2026-11-16
 publicacao_dou:
 ementa: Manual de Normas de Registro de Informações e Condições de Instrumento Financeiro Derivativo Contratado no Exterior
 situacao: vigente
@@ -11,18 +11,18 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/DE/D2/81/DE/5C93F8100E866AE8AC094EA8/Manual%20de%20Normas%20DCE%20-%2002052024%20-%20Sem%20marca.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/DE/D2/81/DE/5C93F8100E866AE8AC094EA8/Manual%20de%20Normas%20DCE%20-%2002052024%20-%20Sem%20marca.pdf
-sha256_fonte: ac00b293b60d8a386173145c75338de5059532940de0f44a77a529b426e9b23c
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (versão de 2024-05-02), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/9B/52/27/8A/E16E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20DCE%20-%2016112026%20-%20sem%20marcas.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/9B/52/27/8A/E16E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20DCE%20-%2016112026%20-%20sem%20marcas.pdf
+sha256_fonte: 3c578b4da582015a2ddc9c636b3d13271df8ae9af15dddc83ed6b019728f693e
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (versão de 2026-11-16), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
-MANUAL DE NORMAS
+MANUAL DE NORMAS DE
 
-DE LETRA DE
+REGISTRO DE
 
 INFORMAÇÕES E
 
@@ -30,15 +30,13 @@ CONDIÇÕES DE
 
 INSTRUMENTO
 
-FINANCEIRO
-
-DERIVATIVO
+FINANCEIRO DERIVATIVO
 
 CONTRATADO NO
 
 EXTERIOR
 
-VERSÃO – 02/05/2024
+VERSÃO – 16/11/2026
 
 1
 
@@ -52,35 +50,25 @@ DERIVATIVO CONTRATADO NO EXTERIOR
 
 ÍNDICE
 
-REGISTRO DE ALTERAÇÕES ............................................................................................. 3
+REGISTRO DE ALTERAÇÕES ..................................................................................................... 3
 
-CAPÍTULO I – DO OBJETIVO .............................................................................................. 4
+CAPÍTULO I – DISPOSIÇÕES GERAIS ....................................................................................... 4
 
-CAPÍTULO II – DAS DEFINIÇÕES ....................................................................................... 4
+CAPÍTULO II – DISPOSIÇÕES ESPECÍFICAS DO DERIVATIVO CONTRATADO NO EXTERIOR
 
-CAPÍTULO III – DA POSSIBILIDADE DA PARTE DE INSTRUMENTO FINANCEIRO
+.................................................................................................................................................... 4
 
-DERIVATIVO LOCALIZADA NO PAÍS SER PARTICIPANTE OU CLIENTE ........................ 5
+Seção I – Procedimentos para registro, atualização e baixa de informação ...................................... 4
 
-CAPÍTULO IV – DO REGISTRO DAS INFORMAÇÕES E DAS CONDIÇÕES RELATIVAS
+Seção II – Monitoramento do registro e das condições do DCE no Serviço Informacional ........ 6
 
-AO INSTRUMENTO FINANCEIRO DERIVATIVO ................................................................. 6
+CAPÍTULO III – DEVERES E RESPONSABILIDADE DOS PARTICIPANTE ENVOLVIDOS NO
 
-CAPÍTULO V – DAS RESPONSABILIDADES DA INSTITUIÇÃO REGISTRADORA ........... 6
+SERVIÇO INFORMACIONAL DE DCE ........................................................................................ 7
 
-CAPÍTULO VI – DA BAIXA AUTOMÁTICA DO REGISTRO DAS INFORMAÇÕES E DAS
+CAPÍTULO IV – DISPOSIÇÕES FINAIS ...................................................................................... 8
 
-CONDIÇÕES RELATIVAS A INSTRUMENTO FINANCEIRO DERIVATIVO ........................ 7
-
-CAPÍTULO VII – DO PROCEDIMENTO PARA REGISTRO, PARA ATUALIZAÇÃO E PARA
-
-BAIXA DE INFORMAÇÕES E DE CONDIÇÕES RELATIVAS A INSTRUMENTO
-
-FINANCEIRO DERIVATIVO .................................................................................................. 7
-
-CAPÍTULO VIII – DOS PROCEDIMENTOS VEDADOS AO PARTICIPANTE....................... 7
-
-CAPÍTULO IX – DAS DISPOSIÇÕES GERAIS ..................................................................... 7
+2
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -104,7 +92,11 @@ alteração normativa*
 
 2 02/05/2024 063/2024-PRE
 
+3 16/11/2026 024/2026 -VPE
+
 *Ofício Circular por meio do qual a alteração foi divulgada.
+
+3
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -114,289 +106,307 @@ REGISTRO DE INFORMAÇÕES E CONDIÇÕES DE INSTRUMENTO FINANCEIRO
 
 DERIVATIVO CONTRATADO NO EXTERIOR
 
-CAPÍTULO I – DO OBJETIVO
+CAPÍTULO I – DISPOSIÇÕES GERAIS
 
 Artigo 1º
 
-O presente Manual de Normas é instituído pela B3 S.A. – BRASIL, BOLSA, BALCÃO
+Este Manual de Normas tem por objetivo definir disposições específicas aplicáveis ao
 
-e tem por objetivo definir as regras que disciplinam o registro, a atualização e a baixa
+Derivativo Contratado no Exterior (“DCE”), relativas:
 
-das informações e condições relativas a instrumento financeiro derivativo contratado
+I - ao Serviço Informacional prestado com relação ao Derivativo Contratado no
 
-no exterior por instituição financeira, ou por outra instituição autorizada a funcionar
+Exterior no Balcão B3;
 
-pelo Banco Central do Brasil, bem como por sua dependência ou por empresa
+II - aos Participantes envolvidos no registro, atualização e Baixa de Informações
 
-integrante do seu conglomerado financeiro, no Módulo de Derivativos Realizados no
-
-Exterior.
-
-CAPÍTULO II – DAS DEFINIÇÕES
+do Derivativo Contratado no Exterior.
 
 Artigo 2º
 
-Para os efeitos deste Manual de Normas entende-se por, na sua forma singular ou
+Às definições dos termos com iniciais em maiúscula, em suas formas no singular e no
 
-plural:
+plural, utilizadas neste Manual de Normas, aplicam-se as definições e os significados
 
-I - Instituição Registradora – a instituição financeira, ou outra instituição
-
-autorizada a funcionar pelo Banco Central do Brasil, que efetue o
-
-registro de condições e informações relativas à posição que tenha
-
-assumido em instrumento financeiro derivativo, ou que tenha sido
-
-assumida por dependência ou por empresa integrante de seu
-
-conglomerado financeiro, no MÓDULO, conforme disposto na
-
-Resolução do CMN nº 3.824, de 16 de dezembro de 2009.
-
-II - Conta de Cliente – a Conta mantida no Subsistema de Registro e a
-
-Conta mantida no Subsistema de Depósito Centralizado destinada,
-
-respectivamente:
-
-III - a) ao registro, dentre outras informações, das relativas aos
-
-Ativos Registrados de titularidade de Cliente no Sistema do Balcão
-
-B3, das relativas às operações com Ativos Registrados das quais o
-
-Cliente seja parte e aos débitos e créditos resultantes dessas
-
-operações; e
-
-IV - b) à manutenção dos Ativos Depositados de titularidade de
-
-Cliente no Sistema do Balcão B3 e das informações relativas às
-
-operações com Ativos Depositados das quais o Cliente seja parte e
-
-aos débitos e créditos resultantes dessas operações.
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-V - Cliente – pessoa natural ou jurídica, residente ou não residente no
-
-País, que não mantém relação direta com a B3 e que, na forma
-
-descrita em Norma do Balcão B3, opera por meio de Participante.
-
-VI - Dependência/Empresa Integrante de Conglomerado Financeiro – a
-
-dependência de Instituição Registradora, ou a empresa integrante do
-
-seu conglomerado financeiro, parte de Instrumento Financeiro
-
-Derivativo.
-
-VII - Instrumento Financeiro Derivativo – o instrumento financeiro
-
-derivativo contratado no exterior por instituição financeira, ou por
-
-outra instituição autorizada a funcionar pelo Banco Central do Brasil,
-
-bem como por sua dependência ou por empresa integrante do seu
-
-conglomerado financeiro.
-
-VIII - Módulo de Derivativos Realizados no Exterior (“MÓDULO”) –
-
-subdivisão do Sistema de Registro destinada ao registro e à
-
-manutenção das condições e informações relativas a instrumentos
-
-financeiros derivativos contratados no exterior.
-
-IX - Norma do Balcão B3 – Regulamento, Manual de Normas, Manual de
-
-Operações, Código de Conduta, Comunicado ou Ofício-Circular do
-
-Balcão B3.
-
-X - Participante – o detentor de Direito(s) de Acesso.
-
-XI - Regulamento – o Regulamento do Balcão B3 para Acesso de
-
-Participante, para Admissão de Ativo, para Negociação, para
-
-Registro de Operação, para Custódia Eletrônica e para Liquidação.
-
-XII - Subsistema de Registro – o subsistema operacionalizado pela B3, no
-
-Balcão B3, destinado ao registro de ativos e de operações.
-
-CAPÍTULO III – DA POSSIBILIDADE DA PARTE DE INSTRUMENTO FINANCEIRO
-
-DERIVATIVO LOCALIZADA NO PAÍS SER PARTICIPANTE OU CLIENTE
+constantes do Glossário das Normas do Balcão B3.
 
 Artigo 3º
 
-A Dependência/Empresa Integrante de Conglomerado Financeiro localizada no País
+A B3, no Sistema do Balcão B3, presta Serviço Informacional com relação ao DCE, nos
 
-poderá ser um Participante ou um Cliente da Instituição Registradora.
+termos do Regulamento do Balcão B3, deste Manual de Normas e das instruções
 
-§1º – A parte de Instrumento Financeiro Derivativo localizada no País que não for a
+constantes do Manual de Operações – Derivativos Contratados no Exterior.
 
-própria Instituição Registradora, sua dependência ou integrante do seu conglomerado
+CAPÍTULO II – DISPOSIÇÕES ESPECÍFICAS DO DERIVATIVO CONTRATADO NO
 
-financeiro deverá ser Cliente da Instituição Registradora.
+EXTERIOR
 
-§2º – Os dados identificadores do Cliente referido no caput e no §1º serão cadastrados
-
-no MÓDULO pela Instituição Registradora, por ocasião do registro das informações e
-
-das condições do Instrumento Financeiro Derivativo.
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-CAPÍTULO IV – DO REGISTRO DAS INFORMAÇÕES E DAS CONDIÇÕES
-
-RELATIVAS AO INSTRUMENTO FINANCEIRO DERIVATIVO
+Seção I – Procedimentos para registro, atualização e baixa de informação
 
 Artigo 4º
 
-O registro de informações e de condições de Instrumento Financeiro Derivativo deve
+4
 
-conter:
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-I - o(s) ativo(s) subjacente(s);
+O ingresso do DCE no Serviço Informacional do Balcão B3 é realizado por Participante
 
-II - o(s) valor(es) envolvido(s);
-
-III - a(s) moeda(s) contratada(s);
-
-IV - o(s) prazo(s) pactuado(s);
-
-V - a data de vencimento;
-
-VI - os dados identificadores da parte residente ou domiciliada no
-
-exterior;
-
-VII - os dados identificadores da Dependência/Empresa Integrante de
-
-Conglomerado Financeiro localizada no exterior, quando for o caso;
-
-VIII - o(s) parâmetro(s) utilizado(s);
-
-IX - a forma de liquidação; e
-
-X - as demais informações e condições previstas em Normas do Balcão
-
-B3.
-
-CAPÍTULO V – DAS RESPONSABILIDADES DA INSTITUIÇÃO REGISTRADORA
+com Direito de Acesso ao Módulo de Derivativos Realizados no Exterior.
 
 Artigo 5º
 
-A Instituição Registradora é responsável:
+O registro, a atualização e Baixa de Informações do DCE no Serviço Informacional
 
-I - pela exatidão das informações e das condições pertinentes a
+deverão observar as instruções e as informações mínimas indicadas no Manual de
 
-Instrumento Financeiro Derivativo registradas no MÓDULO;
-
-II - pela atualização das informações e das condições pertinentes a
-
-Instrumento Financeiro Derivativo no MÓDULO, sempre que forem
-
-alteradas; e
-
-III - por proceder à baixa do registro das informações e condições no
-
-MÓDULO, se ocorrer a liquidação antecipada do Instrumento
-
-Financeiro Derivativo.
+Operações – Derivativos Contratados no Exterior.
 
 Artigo 6º
 
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+Nos casos em que atuar em nome de Cliente, o Participante deve cadastrar no Módulo
 
-O descumprimento de qualquer das atribuições referidas no Artigo 5º caracteriza a
+de Derivativos Realizados no Exterior os dados identificadores do Cliente realizar o do
 
-Inadimplência Regulamentar da Instituição Registradora, sujeitando-a as penalidades
-
-estabelecidas no Regulamento.
-
-CAPÍTULO VI – DA BAIXA AUTOMÁTICA DO REGISTRO DAS INFORMAÇÕES E
-
-DAS CONDIÇÕES RELATIVAS A INSTRUMENTO FINANCEIRO DERIVATIVO
+ingresso do DCE ao Serviço Informacional.
 
 Artigo 7º
 
-Na data de vencimento, informada na forma do Artigo 4º, o registro das condições e
+O registro de informações e condições relativas a DCE, bem como a sua atualização e
 
-das informações relativas a Instrumento Financeiro Derivativo é automaticamente
+a Baixa de Informação no caso de vencimento antecipado, são efetuados mediante
 
-baixado do MÓDULO.
+Comando Único do Participante.
 
-CAPÍTULO VII – DO PROCEDIMENTO PARA REGISTRO, PARA ATUALIZAÇÃO E
+Parágrafo único – Os prazos limites para registro, atualização e baixa das informações
 
-PARA BAIXA DE INFORMAÇÕES E DE CONDIÇÕES RELATIVAS A
+e condições do DCE constam do Manual de Operações – Derivativos Contratados no
 
-INSTRUMENTO FINANCEIRO DERIVATIVO
+Exterior.
 
 Artigo 8º
 
-O registro de informações e condições relativas a Instrumento Financeiro Derivativo
+Ocorrendo a liquidação antecipada de Instrumento Financeiro Derivativo, o
 
-no MÓDULO, bem como a sua atualização e a sua baixa no caso de vencimento
+Participante deve proceder à Baixa da Informação no Módulo de Derivativos Realizados
 
-antecipado, são efetuados mediante comando único da Instituição Registradora.
-
-Parágrafo único – A Instituição Registradora deve efetuar o registro das informações
-
-e condições de Instrumento Financeiro Derivativo no prazo determinado na Resolução
-
-do CMN nº 3.824, de 16 de dezembro de 2009.
-
-CAPÍTULO VIII – DOS PROCEDIMENTOS VEDADOS AO PARTICIPANTE
+no Exterior.
 
 Artigo 9º
 
-É vedado ao Participante praticar qualquer ato que esteja em desacordo com o
+O Módulo de Derivativos Realizados no Exterior realiza a Baixa de Informação
 
-Regulamento, o presente Manual de Normas ou com as demais Normas do Balcão
-
-B3, assim como em desacordo com quaisquer disposições legais e regulamentares.
-
-CAPÍTULO IX – DAS DISPOSIÇÕES GERAIS
+automática do DCE na data de vencimento informada no referido módulo.
 
 Artigo 10
 
-Na hipótese de ambiguidade entre as disposições contidas neste Manual de Normas
+O Módulo de Derivativos Realizados no Exterior possibilita a consulta pelo Participante
 
-e nas demais Normas do Balcão B3 relacionada às disposições específicas aplicáveis
+às informações e condições relativas ao DCE em que foi responsável pelo ingresso no
 
-aos Ativos, às Atividades de Registro, de Depósito Centralizado, de Compensação e
+Serviço Informacional.
 
-Liquidação e ao Mercado de Balcão Organizado, deve prevalecer o normativo mais
-
-específico, considerando a matéria do objeto da ambiguidade. Caso os normativos e
-
-a matéria não estejam relacionados às disposições específicas aplicáveis aos Ativos,
+5
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-às Atividades de Registro, de Depósito Centralizado, de Compensação e Liquidação
-
-e ao Mercado de Balcão Organizado, deve prevalecer o Regulamento do Balcão B3.
+Seção II – Monitoramento das condições do DCE no Serviço Informacional
 
 Artigo 11
 
-A Diretoria Colegiada é competente para dirimir eventuais dúvidas decorrentes do
+No âmbito Serviço Informacional de DCE a B3 dispõe de mecanismos monitoramento
 
-disposto neste Manual de Normas ou de casos omissos, por meio de Ofício Circular
+destinados a aferir a consistência dos preços informados pelo Participante quando da
 
-ou outros instrumentos cujo conteúdo, para todos os efeitos, complementará o
+abertura e do encerramento do DCE, considerando referências de mercado,
 
-disposto neste Manual de Normas.
+metodologia e critérios definidos pela B3.
+
+§1º - Os mecanismos de monitoramento mencionados neste artigo possuem caráter
+
+exclusivamente informacional e não constituem validação, certificação, auditoria ou
+
+garantia, pela B3, da exatidão, adequação ou conformidade dos preços informados
+
+pelo Participante.
+
+§2º - A responsabilidade pela correta determinação, registro, atualização e veracidade
+
+dos preços e demais informações relativas ao DCE permanece integralmente com o
+
+Participante, observado o disposto neste Manual, no Regulamento do Balcão B3 e na
+
+regulamentação aplicável.
 
 Artigo 12
+
+Caso sejam identificados indícios de inconsistência entre os preços informados pelo
+
+Participante e as referências utilizadas nos processos de monitoramento da B3, esta
+
+poderá encaminhar comunicação ao Participante para ciência e avaliação, em caráter
+
+exclusivamente informacional.
+
+Artigo 13
+
+A realização das atividades de monitoramento previstas neste Capítulo não altera a
+
+natureza informacional do serviço prestado pela B3 nem transfere à B3 qualquer
+
+responsabilidade quanto à formação, validação ou conformidade dos preços
+
+registrados pelos Participantes.
+
+Artigo 14
+
+A B3 poderá ser requerida a compartilhar informações do DCE com entidades
+
+reguladoras ou órgãos competentes de modo a zelar pelo correto funcionamento do
+
+mercado e coerência nas informações prestadas pelas entidades de mercado, não se
+
+responsabilizando por informações divergentes entre ambos reportes.
+
+Artigo 15
+
+6
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+A B3 não é responsável pela conciliação das informações do DCE com os instrumentos
+
+derivativos registrados no exterior, bem avaliar a finalidade do uso de contratos
+
+derivativos com contrapartes no exterior, ainda que o DCE correspondente esteja
+
+registrado no Serviço Informacional.
+
+CAPÍTULO III – DEVERES E RESPONSABILIDADE DOS PARTICIPANTE ENVOLVIDOS
+
+NO SERVIÇO INFORMACIONAL DE DCE
+
+Artigo 16
+
+São atribuições do Participante que efetuar o ingresso de DCE ao Serviço
+
+Informacional:
+
+I - zelar pela exatidão das informações e das condições pertinentes ao
+
+DCE registradas no Módulo de Derivativos Realizados no Exterior;
+
+II - realizar atualização das informações e das condições pertinentes ao
+
+DCE no Módulo de Derivativos Realizados no Exterior, de modo a
+
+assegurar que todas as condições e características do DCE estejam
+
+corretamente informadas, conforme indicado no Manual de
+
+Operações – Derivativo Contratado no Exterior e atualizadas no
+
+Módulo de Derivativos Realizados no Exterior de DCE no Sistema do
+
+Balcão B3; e
+
+III - proceder à Baixa das Informações no Módulo de Derivativos
+
+Realizados no Exterior, se ocorrer a liquidação antecipada do
+
+Instrumento Financeiro Derivativo;
+
+IV - guardar a documentação relacionada ao DCE, direta ou
+
+indiretamente, bem como àquela relacionada a prestação de serviço
+
+de Digitação para DCE devendo apresentá-los à B3 mediante
+
+solicitação;
+
+V - assegurar a conformidade do DCE com as regulamentações
+
+aplicáveis;
+
+VI - assegurar a existência, autenticidade, validade e regularidade do DCE;
+
+VII - adotar procedimentos para assegurar a conciliação, de modo que as
+
+posições mantidas em seus controles internos coincidam com as
+
+posições mantidas no Serviço Informacional;
+
+7
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+VIII - avaliar e assegurar o cumprimento da regulamentação vigente
+
+aplicável às operações de cobertura de riscos realizadas por meio de
+
+contratos derivativos contratados no exterior, inclusive quanto aos
+
+requisitos contábeis e fiscais eventualmente incidentes.,
+
+responsabilizando-se pela aferição dos resultados obtidos em tais
+
+operações;
+
+IX - fornecer, tempestivamente, à B3, sempre que solicitado, documentos
+
+que comprovem a autenticidade dos comandos recebidos e
+
+características relacionadas ao Derivativo Contratado no Exterior;
+
+X - manter monitoramento das operações efetuadas em nome próprio
+
+ou por seus Clientes com base em critérios próprios da instituição,
+
+para verificação de indícios que possam configurar erro operacional
+
+ou ainda crime de lavagem de dinheiro e financiamento ao
+
+terrorismo ou indícios de operação fraudulenta, efetuando a
+
+comunicação das operações suspeitas à B3 e conforme o caso, às
+
+autoridades competentes.
+
+CAPÍTULO IV – DISPOSIÇÕES FINAIS
+
+Artigo 17
+
+Na hipótese de ambiguidade entre as disposições contidas neste Manual de Normas e
+
+nas demais Normas do Balcão B3 relacionada às disposições específicas aplicáveis aos
+
+Ativos, às Atividades de Registro, de Depósito Centralizado, de Compensação e
+
+Liquidação e ao Mercado de Balcão Organizado, deve prevalecer o normativo mais
+
+específico, considerando a matéria do objeto da ambiguidade. Caso os normativos e a
+
+matéria não estejam relacionados às disposições específicas aplicáveis aos Ativos, às
+
+Atividades de Registro, de Depósito Centralizado, de Compensação e Liquidação e ao
+
+Mercado de Balcão Organizado, deve prevalecer o Regulamento do Balcão B3.
+
+Artigo 18
+
+A Diretoria Colegiada é competente para dirimir eventuais dúvidas decorrentes do
+
+disposto neste Manual de Normas ou de casos omissos, por meio de Ofício Circular ou
+
+outros instrumentos cujo conteúdo, para todos os efeitos, complementará o disposto
+
+neste Manual de Normas.
+
+Artigo 19
+
+8
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 O presente Manual de Normas é aprovado pela Diretoria Colegiada da B3 e, conforme
 
@@ -404,16 +414,26 @@ aplicável, pelos órgãos reguladores competentes, nos termos da regulamentaç�
 
 editada por estes.
 
-Artigo 13
+Artigo 20
 
 O presente Manual de Normas cancela e substitui o Manual de Normas Registro de
 
-Informações e Condições de Instrumento Derivativo Contratado no Exterior em vigor
+Informações e Condições de Instrumento Financeiro Derivativo Vinculado ao Custo da
 
-desde 31 de julho de 2023.
+Dívida Originalmente Contratada em Empréstimo entre Residente ou Domiciliado no
 
-Artigo 14
+País e Residente ou Domiciliado no Exterior, o Manual de Normas Registro de
 
-Este Manual de Normas entra em vigor na data de 02 de maio de 2024.
+Informações e Condições de Operação Realizada com Instituição Financeira do Exterior
+
+ou em Bolsa Estrangeira e o Manual de Normas Registro de Informações e Condições
+
+de Instrumento Derivativo Contratado no Exterior em vigor desde 02 de maio de 2024.
+
+Artigo 21
+
+Este Manual de Normas entra em vigor na data de 16 de novembro de 2026.
+
+9
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION

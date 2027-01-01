@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 505 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 506 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -331,6 +331,7 @@ Este subíndice tem 505 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |
 | decisao-colegiado | 19957.004390/2024-00 | 2024-06-04 | parcial | cvm-col-20240604-d3072 | fichas/colegiado/2024-06.md |
 | decisao-colegiado | 19957.005279/2020-07 | 2022-12-13 | nao-provido | cvm-col-20221213-d2730 | fichas/colegiado/2022-17.md |

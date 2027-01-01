@@ -22,6 +22,8 @@ Por pasta da CVM (superintendência), do mais recente ao mais antigo. A CVM não
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício Circular CVM/SEP 08/26 | 2026-11-25 | Grupo de Trabalho de Tokenização da CVM - 3º Encontro com o Mercado. | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0826.md |
+| Ofício Circular CVM/SEP 07/26 | 2026-11-16 | Prorrogação excepcional do prazo de apresentação do Formulário de Informações Trimestrais – ITR | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0726.md |
 | Ofício Circular CVM/SEP 06/26 | 2026-09-02 | Novo quadro 6.1/2 (Controle e grupo econômico - Posição acionária) do Formulário de Referência (FRE). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0626.md |
 | Ofício Circular CVM/SEP 05/26 | 2026-08-19 | Alterações nos Formulários de Informações Trimestrais (ITR) e de Demonstrações Financeiras Padronizadas (DFP). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0526.md |
 | Ofício Circular CVM/SEP 04/26 | 2026-07-10 | Orientações às entidades administradoras de mercados organizados para pedidos de migração de registro de companhia aberta registrada para a condição de companhias de menor porte (CMP). | não informada pela CVM | cvm/oficios-circulares/sep/oc-sep-0426.md |
@@ -602,6 +604,7 @@ Por pasta da CVM (superintendência), do mais recente ao mais antigo. A CVM não
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício-Circular nº 1/2026/CVM/SOI | 2026-11-10 | Novo Sistema de Atendimento ao Cidadão (SAC-CVM) – orientações sobre o recebimento e o tratamento de demandas encaminhadas às Ouvidorias. | não informada pela CVM | cvm/oficios-circulares/soi/oc-soi-012026.md |
 | Ofício-Circular nº 1/2025/CVM/SOI | 2025-06-02 | Verificação dos Relatórios de Ouvidoria previstos na Resolução CVM 43/2022 | não informada pela CVM | cvm/oficios-circulares/soi/oc-soi-goi-0125.md |
 | Ofício-Circular n. 1/2016/CVM/SOI/GOI-1 | 2016-10-20 | Suspensão temporária da obrigação de envio periódico de arquivos. | não informada pela CVM | só verbete; texto não incluído ([link](https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/oc-soi-goi10116.pdf)) |
 | Ofício-Circular CVM/SOI 01/13 | 2013-06-14 | Orientações gerais sobre a entrada em vigor da Instrução CVM nº 529. | não informada pela CVM | só verbete; texto não incluído ([link](https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/oc-soi-0113.pdf)) |
@@ -672,12 +675,14 @@ Por pasta da CVM (superintendência), do mais recente ao mais antigo. A CVM não
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/26 | 2026-11-16 | Interpretação do art. 69 da Parte Geral da Resolução CVM nº 175 - demonstrações contábeis de fundos e classes em atividade há menos de 90 dias. | não informada pela CVM | cvm/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0126.md |
 | Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/25 | 2025-01-24 | Orientações gerais sobre a elaboração das demonstrações contábeis dos fundos de investimento e das classes de cotas, em relação à vigência da Resolução CVM 175/22. | não informada pela CVM | cvm/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0125.md |
 
 ## SSE1 (`sse1`)
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício Circular CVM/SSE 04/26 | 2026-11-16 | Divulgação de informações ao mercado pelas companhias securitizadoras | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0426.md |
 | Ofício Circular CVM/SSE 03/26 | 2026-09-11 | Impossibilidade de vinculação da taxa de performance de FIDC à remuneração da consultoria. | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0326.md |
 | Ofício Circular CVM/SSE 02/26 | 2026-04-30 | Esclarecimento sobre o preenchimento de CRIs no informe trimestral de FII | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0226.md |
 | Ofício Circular CVM/SSE 01/26 | 2026-02-06 | Envio das informações periódicas e as multas cominatórias ordinárias pelos atrasos. | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0126.md |

@@ -1538,3 +1538,32 @@ Retificações que não mudam o texto do acervo (sem passo novo):
 - Res. CVM 81, art. 45, inciso III: o auditor cego, aplicando a Res. CVM 204/24 ao pé da letra, tirou o inciso. A decisão do replay se mantém: o ato não revoga o inciso e o consolidado da CVM o mantém. Fica como ressalva em `VERIFICACAO.md` [verificar no DOU].
 - Res. CVM 232, art. 68: o auditor tirou os §§ 1º e 2º ao aplicar a nova redação da Res. CVM 236/25. O consolidado da CVM diz "Caput com redação dada pela Resolução CVM nº 236" e mantém os parágrafos. O acervo está certo.
 - Res. CVM 166, art. 1º ("Parágrafo único" × "§ 1º") e Res. CVM 80, art. 25 (§ 5º × § 6º, ato 173): divergências já registradas na Fase 2 e na onda 1, encontradas de novo pelo auditor.
+
+## Atos de outubro a dezembro de 2026 (2027-01-01)
+
+Cinco resoluções aplicadas no mesmo método do replay (teste 1: 0 linha fora do texto do ato nas cinco).
+
+| Ato (DOU) | Normas alteradas | Teste 2 (consolidado da CVM) |
+|---|---|---|
+| Res. CVM 247 (2026-10-06) | 60, 175 | 0 diferença nas duas |
+| Res. CVM 250 (2026-11-09) | 19 | 1 diferença de forma, aceita abaixo |
+| Res. CVM 251 (2026-11-09) | 9 | 7 diferenças de forma, aceitas abaixo |
+| Res. CVM 252 (2026-12-01) | 17, 80, 86, 160 | sem consolidado até 2027-01-01 (`aguarda_consolidado_oficial: true`) |
+| Res. CVM 254 (2026-12-24) | 19 | sem consolidado até 2027-01-01 (`aguarda_consolidado_oficial: true`) |
+
+### cvm-res-9
+
+- Art. 1º (3 entradas): o consolidado mantém o artigo antigo tachado, com os incisos I e II marcados como revogados, e repete o título do Capítulo I antes da redação nova. A norma traz só a redação da Res. CVM 251/26.
+- Anexo B, item 4.3 (4 entradas): o ato e a norma trazem o formulário em tabela de uma coluna; o consolidado, em parágrafos.
+- Saíram duas aceitas antigas (Art. 17, VI, e o item 4.3 na redação anterior), porque o ato mudou os dois trechos.
+
+### cvm-res-19
+
+- Anexo A, art. 1º (1 entrada): anotação do consolidado no plural ("Incisos VII, VIII, IX e X incluídos pela Resolução CVM nº 250, de 5 de novembro de 2026."), que a normalização não retira. Sem efeito no texto.
+
+### cvm-res-160 (Res. CVM 252/26), a conferir quando a CVM publicar o consolidado
+
+- Art. 2º: o ato transcreve só o caput e os incisos que mudam, sem linhas pontilhadas no lugar dos outros. Lido ao pé da letra, apagaria 18 incisos em vigor; não há revogação deles no ato nem na ementa. Decisão: os incisos ficam [verificar no consolidado].
+- Art. 67, § 9º: os incisos I e II vêm na mesma linha no ato; na norma, um por linha, com o mesmo texto.
+- Anexo G: o ato traz a linha "Dívida líquida/EBITDA" sem dizer se ela substitui "Valor da empresa/(EBITDA pro forma)". Decisão: as duas ficam [verificar no consolidado].
+- Notas de rodapé (6) e (19) a (24): estão no ato; a conversão as descartava e foram incluídas à mão, no ato e na norma.

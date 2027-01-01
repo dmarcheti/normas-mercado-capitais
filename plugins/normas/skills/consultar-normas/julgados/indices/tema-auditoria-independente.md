@@ -7,45 +7,46 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 538 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 52 |
-| 2024 | 79 |
-| 2023 | 106 |
-| 2022 | 122 |
-| 2021 | 142 |
-| 2020 | 159 |
-| 2019 | 179 |
-| 2018 | 210 |
-| 2017 | 241 |
-| 2016 | 275 |
-| 2015 | 309 |
-| 2014 | 325 |
-| 2013 | 341 |
-| 2012 | 356 |
-| 2011 | 367 |
-| 2010 | 388 |
-| 2009 | 402 |
-| 2008 | 415 |
-| 2007 | 428 |
-| 2006 | 440 |
-| 2005 | 461 |
-| 2004 | 477 |
-| 2003 | 492 |
-| 2002 | 503 |
-| 2001 | 511 |
-| 2000 | 514 |
-| 1999 | 521 |
-| 1998 | 528 |
-| 1997 | 535 |
+| 2025 | 53 |
+| 2024 | 80 |
+| 2023 | 107 |
+| 2022 | 123 |
+| 2021 | 143 |
+| 2020 | 160 |
+| 2019 | 180 |
+| 2018 | 211 |
+| 2017 | 242 |
+| 2016 | 276 |
+| 2015 | 310 |
+| 2014 | 326 |
+| 2013 | 342 |
+| 2012 | 357 |
+| 2011 | 368 |
+| 2010 | 389 |
+| 2009 | 403 |
+| 2008 | 416 |
+| 2007 | 429 |
+| 2006 | 441 |
+| 2005 | 462 |
+| 2004 | 478 |
+| 2003 | 493 |
+| 2002 | 504 |
+| 2001 | 512 |
+| 2000 | 515 |
+| 1999 | 522 |
+| 1998 | 529 |
+| 1997 | 536 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
 | pas | 19957.008389/2023-65 | 2026-10-21 | — | PAS CVM nº 19957.008389/2023-65. | cvm-pas-19957-008389-2023-65 | fichas/pas/2026-06.md |
 | pas | 19957.008202/2025-95 | 2026-10-21 | — | PAS contra a KPMG Auditores Independentes Ltda. por prestar auditoria aos fundos BB Joatinga e Opus One por mais de cinco exercícios… | cvm-pas-19957-008202-2025-95 | fichas/pas/2026-06.md |
+| decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | O Colegiado não conheceu, por unanimidade, de recurso contra o indeferimento de registro de auditor independente pessoa jurídica, por… | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 | acordao-crsfn | 19957.003685/2023-70 | 2026-06-10 | condenacao | RECURSOS ADMINISTRATIVOS. CVM. AUDITORIA INDEPENDENTE. INOBSERVÂNCIA DE NORMAS CONTÁBEIS NA CONDUÇÃO DE PROCESSOS DE AUDITORIA DE… | crsfn-19957-003685-2023-70 | fichas/crsfn/2026-02.md |
 | acordao-crsfn | 19957.011109/2019-10 | 2026-03-17 | condenacao | RECURSO ADMINISTRATIVO. CVM. AUDITORIA INDEPENDENTE. INOBSERVÂNCIA DE NORMAS EMANADAS PELO CONSELHO FEDERAL DE CONTABILIDADE… | crsfn-10372-000160-2024-60 | fichas/crsfn/2026-01.md |
 | acordao-crsfn | 19957.004715/2020-12 | 2026-03-17 | parcial | RECURSOS ADMINISTRATIVOS. CVM. AUDITORIA INDEPENDENTE. EXERCÍCIO DE ATIVIDADE DE AUDITORIA SEM REGISTRO NA CVM. PERMISSÃO DE ATUAÇÃO DE… | crsfn-10372-000118-2024-49 | fichas/crsfn/2026-01.md |

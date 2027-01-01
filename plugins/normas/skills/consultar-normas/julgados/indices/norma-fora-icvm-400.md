@@ -1979,7 +1979,7 @@ Citada sem dispositivo identificado (2292)
 | art. 56 | decisao-colegiado | 19957.006646/2021-62; 19957.006640/2021-95 | 2021-09-28 | — | cvm-col-20210928-d2313 | fichas/colegiado/2021-16.md |
 | art. 56 | decisao-colegiado | 19957.006646/2021-62; 19957.006640/2021-95 | 2021-10-14 | deferido | cvm-col-20211014-d2313 | fichas/colegiado/2021-17.md |
 | art. 56 | decisao-colegiado | 19957.008736/2021-98; 19957.008737/2021-32 | 2021-11-30 | deferido | cvm-col-20211130-d2416 | fichas/colegiado/2021-20.md |
-| art. 56 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 56 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 56 | pas | RJ2015/10276 | 2017-07-11 | absolvicao | cvm-pas-rj2015-10276 | fichas/pas/2017-06.md |
 | art. 56 | pas | 01/2011 | 2018-02-27 | parcial | cvm-pas-01-2011 | fichas/pas/2018-03.md |
 | art. 56 | pas | 19957.008274/2018-11; RJ2018/5469 | 2020-06-09 | condenacao | cvm-pas-19957-008274-2018-11 | fichas/pas/2020-04.md |
@@ -1994,7 +1994,7 @@ Citada sem dispositivo identificado (2292)
 | art. 56, § 1º, inciso I | decisao-colegiado | RJ2004/4376 | 2004-08-24 | parcial | cvm-col-20040824-d08 | fichas/colegiado/2004-10.md |
 | art. 56, § 1º, inciso I | termo-compromisso | RJ2008/4369 | 2009-03-31 | aceito | cvm-col-20090331-d04 | fichas/tc/2009-02.md |
 | art. 56, § 1º, inciso I | termo-compromisso | RJ2013/4432 | 2013-11-19 | aceito | cvm-col-20131119-d05 | fichas/tc/2013-05.md |
-| art. 56, § 1º, inciso I | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 56, § 1º, inciso I | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 56, § 7º | acordao-crsfn | 1/2011 | 2020-12-14 | parcial | crsfn-10372-100447-2018-41 | fichas/crsfn/2020-10.md |
 | art. 56, § 7º | pas | 01/2011 | 2018-02-27 | parcial | cvm-pas-01-2011 | fichas/pas/2018-03.md |
 

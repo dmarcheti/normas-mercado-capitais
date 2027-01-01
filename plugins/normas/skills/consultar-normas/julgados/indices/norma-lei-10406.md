@@ -9,7 +9,7 @@ Norma: [leis/lei-10406.md](../../normas/leis/lei-10406.md) (texto vigente hoje; 
 
 ## Sumário
 
-Este subíndice tem 3272 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 3279 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 2º (85); art. 3º (93); art. 4º (101); art. 5º (108); art. 9º (116); art. 11 (122); art. 18 (128)
 art. 38 (135); art. 41 (141); art. 44 (147); art. 45 (154); art. 47 (161); art. 49 (168); art. 50 (175)
@@ -78,9 +78,9 @@ art. 1.397 (2811); art. 1.398 (2819); art. 1.399 (2827); art. 1.400 (2835); art.
 art. 1.402 (2851); art. 1.403 (2859); art. 1.404 (2867); art. 1.405 (2875); art. 1.406 (2883)
 art. 1.407 (2891); art. 1.408 (2899); art. 1.409 (2907); art. 1.410 (2915); art. 1.411 (2923)
 art. 1.417 (2931); art. 1.418 (2937); art. 1.518 (2943); art. 1.521 (2951); art. 1.603 (2960)
-art. 1.723 (2968); art. 1.793 (2974); art. 1.845 (2980); art. 1.846 (2988); art. 2.035 (2996)
-art. 2.279 (3003); art. 2.359 (3009); art. 2.368 (3015); art. 2.373 (3021); art. 2.377 (3034)
-Citada sem dispositivo identificado (3040)
+art. 1.650 (2968); art. 1.723 (2974); art. 1.793 (2980); art. 1.845 (2986); art. 1.846 (2994)
+art. 2.035 (3002); art. 2.279 (3009); art. 2.359 (3015); art. 2.368 (3021); art. 2.373 (3027)
+art. 2.377 (3040); Citada sem dispositivo identificado (3046)
 
 ## art. 2º
 
@@ -163,14 +163,14 @@ Citada sem dispositivo identificado (3040)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 47 | acordao-crsfn | RJ-2005-305 | 2012-10-25 | parcial | crsfn-11417 | fichas/crsfn/2012-04.md |
-| art. 47 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| art. 47 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 
 ## art. 49
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 49 | acordao-crsfn | RJ2015/10545 | 2020-09-15 | condenacao | crsfn-10372-100237-2019-33 | fichas/crsfn/2020-06.md |
-| art. 49 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 49 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 50
 
@@ -323,7 +323,7 @@ Citada sem dispositivo identificado (3040)
 | art. 112 | decisao-colegiado | RJ2006/6209 | 2006-09-25 | nao-provido | cvm-col-20060925-d01 | fichas/colegiado/2006-14.md |
 | art. 112 | decisao-colegiado | 19957.008144/2016-17; RJ2016/2365 | 2018-03-13 | conhecimento | cvm-col-20180313-d0329 | fichas/colegiado/2018-05.md |
 | art. 112 | decisao-colegiado | 19957.008764/2021-13 | 2023-03-28 | — | cvm-col-20230328-d2617 | fichas/colegiado/2023-03.md |
-| art. 112 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 112 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 112 | pas | 07/2002 | 2004-11-22 | parcial | cvm-pas-07-2002 | fichas/pas/2004-14.md |
 | art. 112 | pas | RJ2011/2595 | 2014-07-29 | absolvicao | cvm-pas-rj2011-2595 | fichas/pas/2014-05.md |
 
@@ -335,8 +335,8 @@ Citada sem dispositivo identificado (3040)
 | art. 113 | decisao-colegiado | RJ2007/1996 | 2007-03-21 | parcial | cvm-col-20070321-d01 | fichas/colegiado/2007-04.md |
 | art. 113 | decisao-colegiado | 19957.008764/2021-13 | 2023-05-16 | nao-provido | cvm-col-20230516-d2617 | fichas/colegiado/2023-05.md |
 | art. 113 | decisao-colegiado | 19957.008764/2021-13 | 2023-08-08 | conhecimento | cvm-col-20230808-d2617 | fichas/colegiado/2023-08.md |
-| art. 113 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
-| art. 113 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 113 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
+| art. 113 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 113 | pas | RJ2001/4635 | 2004-12-16 | absolvicao | cvm-pas-rj2001-4635 | fichas/pas/2004-16.md |
 | art. 113 | pas | RJ2008/1815 | 2009-04-28 | parcial | cvm-pas-rj2008-1815 | fichas/pas/2009-03.md |
 | art. 113 | pas | 19957.005981/2016-86; RJ2016/7197 | 2019-11-19 | absolvicao | cvm-pas-19957-005981-2016-86 | fichas/pas/2019-19.md |
@@ -345,9 +345,9 @@ Citada sem dispositivo identificado (3040)
 | art. 113, § 1º | decisao-colegiado | 19957.012664/2022-64 | 2022-12-20 | parcial | cvm-col-20221220-d2727 | fichas/colegiado/2022-17.md |
 | art. 113, § 1º | decisao-colegiado | 19957.002560/2026-75 | 2026-05-06 | parcial | cvm-col-20260506-d3508 | fichas/colegiado/2026-02.md |
 | art. 113, § 1º, inciso I | decisao-colegiado | 19957.008764/2021-13 | 2023-03-28 | — | cvm-col-20230328-d2617 | fichas/colegiado/2023-03.md |
-| art. 113, § 1º, inciso II | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
-| art. 113, § 1º, inciso IV | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
-| art. 113, § 1º, inciso V | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 113, § 1º, inciso II | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
+| art. 113, § 1º, inciso IV | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
+| art. 113, § 1º, inciso V | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 114
 
@@ -492,7 +492,7 @@ Citada sem dispositivo identificado (3040)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 140 | termo-compromisso | 19957.008434/2019-03 | 2024-05-07 | aceito | cvm-col-20240507-d2200 | fichas/tc/2024-02.md |
-| art. 140 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 140 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 140 | pas | RJ2003/4953 | 2003-12-18 | absolvicao | cvm-pas-rj2003-4953 | fichas/pas/2003-10.md |
 
 ## art. 141
@@ -708,8 +708,8 @@ Citada sem dispositivo identificado (3040)
 | art. 187 | decisao-colegiado | 19957.007756/2018-46; 19957.007885/2018-34 | 2018-09-04 | indeferido | cvm-col-20180904-d1150 | fichas/colegiado/2018-16.md |
 | art. 187 | decisao-colegiado | 19957.002748/2023-71 | 2023-04-25 | indeferido | cvm-col-20230425-d2848 | fichas/colegiado/2023-04.md |
 | art. 187 | decisao-colegiado | 19957.000327/2024-96 | 2024-01-26 | indeferido | cvm-col-20240126-d3012 | fichas/colegiado/2024-01.md |
-| art. 187 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
-| art. 187 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 187 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
+| art. 187 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 187 | pas | 19957.004415/2016-57 | 2023-05-31 | parcial | cvm-pas-19957-004415-2016-57 | fichas/pas/2023-05.md |
 
 ## art. 188
@@ -843,7 +843,7 @@ Citada sem dispositivo identificado (3040)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 252 | decisao-colegiado | RJ2005/3062 | 2005-07-21 | nao-provido | cvm-col-20050721-d04 | fichas/colegiado/2005-11.md |
-| art. 252 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 252 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 253
 
@@ -1101,7 +1101,7 @@ Citada sem dispositivo identificado (3040)
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
-| art. 389 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 389 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 393
 
@@ -1193,7 +1193,7 @@ Citada sem dispositivo identificado (3040)
 | art. 422 | decisao-colegiado | RJ2012/9648 | 2013-01-29 | deferido | cvm-col-20130129-d14 | fichas/colegiado/2013-03.md |
 | art. 422 | termo-compromisso | 19957.010194/2019-07 | 2021-04-06 | rejeitado | cvm-col-20210406-d1973 | fichas/tc/2021-02.md |
 | art. 422 | termo-compromisso | 19957.005174/2019-14 | 2021-12-14 | rejeitado | cvm-col-20211214-d2430 | fichas/tc/2021-08.md |
-| art. 422 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| art. 422 | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | art. 422 | pas | RJ2011/2595 | 2014-07-29 | absolvicao | cvm-pas-rj2011-2595 | fichas/pas/2014-05.md |
 | art. 422 | pas | 19957.005981/2016-86; RJ2016/7197 | 2019-11-19 | absolvicao | cvm-pas-19957-005981-2016-86 | fichas/pas/2019-19.md |
 | art. 422 | pas | 19957.003175/2020-50 | 2022-11-08 | absolvicao | cvm-pas-19957-003175-2020-50 | fichas/pas/2022-11.md |
@@ -1821,7 +1821,7 @@ Citada sem dispositivo identificado (3040)
 |---|---|---|---|---|---|---|
 | art. 884 | decisao-colegiado | RJ2012/1312 | 2012-02-16 | nao-provido | cvm-col-20120216-d10 | fichas/colegiado/2012-03.md |
 | art. 884 | decisao-colegiado | 19957.003983/2022-89 | 2023-06-22 | nao-provido | cvm-col-20230622-d2882 | fichas/colegiado/2023-07.md |
-| art. 884 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 884 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 884 | pas | 19957.007285/2022-52 | 2024-08-20 | absolvicao | cvm-pas-19957-007285-2022-52 | fichas/pas/2024-12.md |
 
 ## art. 887
@@ -2026,7 +2026,7 @@ Citada sem dispositivo identificado (3040)
 | art. 991 | acordao-crsfn | RJ2015/7239 | 2017-09-19 | condenacao | crsfn-10372-100167-2017-51 | fichas/crsfn/2017-12.md |
 | art. 991 | acordao-crsfn | 19957.012126/2022-70 | 2024-02-07 | condenacao | crsfn-10372-100127-2023-58 | fichas/crsfn/2024-01.md |
 | art. 991 | decisao-colegiado | 19957.004747/2018-01 | 2019-09-10 | nao-provido | cvm-col-20190910-d1325 | fichas/colegiado/2019-14.md |
-| art. 991 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 991 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 991 | pas | RJ2018/3285 | 2019-01-29 | parcial | cvm-pas-rj2018-3285 | fichas/pas/2019-02.md |
 | art. 991 | pas | 19957.009778/2018-41 | 2022-06-14 | condenacao | cvm-pas-19957-009778-2018-41 | fichas/pas/2022-05.md |
 | art. 991 | pas | 19957.012126/2022-70 | 2023-06-06 | condenacao | cvm-pas-19957-012126-2022-70 | fichas/pas/2023-06.md |
@@ -2047,7 +2047,7 @@ Citada sem dispositivo identificado (3040)
 |---|---|---|---|---|---|---|
 | art. 993 | acordao-crsfn | RJ-2006-3364 | 2014-02-18 | parcial | crsfn-11644 | fichas/crsfn/2014-01.md |
 | art. 993 | acordao-crsfn | RJ2015/7239 | 2017-09-19 | condenacao | crsfn-10372-100167-2017-51 | fichas/crsfn/2017-12.md |
-| art. 993 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 993 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 993 | pas | RJ2015/7239 | 2016-11-29 | condenacao | cvm-pas-rj2015-7239 | fichas/pas/2016-13.md |
 | art. 993 | pas | 19957.009778/2018-41 | 2022-06-14 | condenacao | cvm-pas-19957-009778-2018-41 | fichas/pas/2022-05.md |
 | art. 993 | pas | 19957.006440/2021-32 | 2024-08-13 | condenacao | cvm-pas-19957-006440-2021-32 | fichas/pas/2024-12.md |
@@ -2302,7 +2302,7 @@ Citada sem dispositivo identificado (3040)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 1.089 | decisao-colegiado | RJ2005/5203 | 2005-08-24 | indeferido | cvm-col-20050824-d01 | fichas/colegiado/2005-12.md |
-| art. 1.089 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 1.089 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 1.092
 
@@ -2965,6 +2965,12 @@ Citada sem dispositivo identificado (3040)
 | art. 1.603 | pas | RJ2001/8023 | 2002-10-23 | condenacao | cvm-pas-rj2001-8023-2 | fichas/pas/2002-06.md |
 | art. 1.603 | pas | RJ2001/8023 | 2002-10-23 | condenacao | cvm-pas-rj2001-8023 | fichas/pas/2002-06.md |
 
+## art. 1.650
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 1.650 | decisao-colegiado | 19957.016195/2026-86 | 2026-10-27 | deferido | cvm-col-20261027-d3644 | fichas/colegiado/2026-04.md |
+
 ## art. 1.723
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
@@ -3042,6 +3048,7 @@ Citada sem dispositivo identificado (3040)
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
 | pas | 19957.005810/2024-67 | 2026-10-02 | — | cvm-pas-19957-005810-2024-67 | fichas/pas/2026-05.md |
+| decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 | termo-compromisso | 19957.005922/2025-07 | 2026-05-19 | rejeitado | cvm-col-20260519-d3522 | fichas/tc/2026-01.md |
 | pas | 19957.015871/2024-32 | 2025-11-11 | condenacao | cvm-pas-19957-015871-2024-32 | fichas/pas/2025-09.md |
 | pas | 19957.003158/2024-46 | 2025-11-11 | absolvicao | cvm-pas-19957-003158-2024-46 | fichas/pas/2025-09.md |

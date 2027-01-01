@@ -9,70 +9,70 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1585 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 77 |
 | art. 2º | 88 |
-| art. 2º-A | 409 |
-| art. 3º | 416 |
-| art. 4º | 452 |
-| art. 5º | 468 |
-| art. 6º | 477 |
-| art. 9º | 484 |
-| art. 10 | 502 |
-| art. 11 | 509 |
-| art. 12 | 515 |
-| art. 13 | 523 |
-| art. 15 | 532 |
-| art. 18 | 539 |
-| art. 19 | 552 |
-| art. 20 | 559 |
-| art. 21 | 569 |
-| art. 22 | 576 |
-| art. 23 | 595 |
-| art. 24 | 602 |
-| art. 25 | 612 |
-| art. 26 | 620 |
-| art. 27 | 674 |
-| art. 28 | 684 |
-| art. 29 | 693 |
-| art. 30 | 705 |
-| art. 34 | 713 |
-| art. 36 | 719 |
-| art. 37 | 744 |
-| art. 38 | 764 |
-| art. 42 | 799 |
-| art. 44 | 807 |
-| art. 45 | 814 |
-| art. 46 | 837 |
-| art. 49 | 848 |
-| art. 50 | 861 |
-| art. 51 | 1074 |
-| art. 52 | 1081 |
-| art. 53 | 1106 |
-| art. 54 | 1141 |
-| art. 55 | 1158 |
-| art. 56 | 1168 |
-| art. 57 | 1193 |
-| art. 58 | 1199 |
-| art. 59 | 1211 |
-| art. 60 | 1218 |
-| art. 61 | 1225 |
-| art. 62 | 1243 |
-| art. 63 | 1250 |
-| art. 64 | 1264 |
-| art. 64-A | 1283 |
-| art. 64-B | 1289 |
-| art. 65 | 1295 |
-| art. 66 | 1348 |
-| art. 67 | 1362 |
-| art. 69 | 1370 |
-| art. 69-A | 1390 |
-| art. 90 | 1396 |
-| art. 125 | 1402 |
-| Citada sem dispositivo identificado | 1408 |
+| art. 2º-A | 410 |
+| art. 3º | 417 |
+| art. 4º | 453 |
+| art. 5º | 469 |
+| art. 6º | 478 |
+| art. 9º | 485 |
+| art. 10 | 503 |
+| art. 11 | 510 |
+| art. 12 | 516 |
+| art. 13 | 524 |
+| art. 15 | 533 |
+| art. 18 | 540 |
+| art. 19 | 553 |
+| art. 20 | 560 |
+| art. 21 | 570 |
+| art. 22 | 577 |
+| art. 23 | 596 |
+| art. 24 | 603 |
+| art. 25 | 613 |
+| art. 26 | 621 |
+| art. 27 | 675 |
+| art. 28 | 685 |
+| art. 29 | 694 |
+| art. 30 | 706 |
+| art. 34 | 714 |
+| art. 36 | 720 |
+| art. 37 | 745 |
+| art. 38 | 765 |
+| art. 42 | 801 |
+| art. 44 | 809 |
+| art. 45 | 816 |
+| art. 46 | 839 |
+| art. 49 | 850 |
+| art. 50 | 864 |
+| art. 51 | 1077 |
+| art. 52 | 1084 |
+| art. 53 | 1109 |
+| art. 54 | 1144 |
+| art. 55 | 1161 |
+| art. 56 | 1171 |
+| art. 57 | 1197 |
+| art. 58 | 1203 |
+| art. 59 | 1215 |
+| art. 60 | 1222 |
+| art. 61 | 1229 |
+| art. 62 | 1247 |
+| art. 63 | 1254 |
+| art. 64 | 1268 |
+| art. 64-A | 1288 |
+| art. 64-B | 1294 |
+| art. 65 | 1300 |
+| art. 66 | 1353 |
+| art. 67 | 1367 |
+| art. 69 | 1375 |
+| art. 69-A | 1395 |
+| art. 90 | 1401 |
+| art. 125 | 1407 |
+| Citada sem dispositivo identificado | 1413 |
 
 ## art. 1º
 
@@ -183,7 +183,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 2º | decisao-colegiado | 19957.001207/2023-25 | 2024-08-27 | conhecimento | cvm-col-20240827-d2978 | fichas/colegiado/2024-09.md |
 | art. 2º | decisao-colegiado | 19957.001830/2021-16; 19957.019092/2024-14 | 2024-12-17 | nao-provido | cvm-col-20241217-d2938 | fichas/colegiado/2024-14.md |
 | art. 2º | decisao-colegiado | 19957.015252/2025-29 | 2026-04-01 | parcial | cvm-col-20260401-d3475 | fichas/colegiado/2026-02.md |
-| art. 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 2º | pas | 33/1999 | 2001-08-30 | parcial | cvm-pas-33-1999 | fichas/pas/2001-05.md |
 | art. 2º | pas | RJ2002/6982 | 2003-12-18 | absolvicao | cvm-pas-rj2002-6982 | fichas/pas/2003-10.md |
 | art. 2º | pas | RJ2003/4953 | 2003-12-18 | absolvicao | cvm-pas-rj2003-4953 | fichas/pas/2003-10.md |
@@ -301,6 +301,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 2º, parágrafo único, inciso VI | acordao-crsfn | 1/2011 | 2020-12-14 | parcial | crsfn-10372-100447-2018-41 | fichas/crsfn/2020-10.md |
 | art. 2º, parágrafo único, inciso VI | acordao-crsfn | 19957.011337/2019-90 | 2023-11-05 | condenacao | crsfn-10372-100043-2023-14 | fichas/crsfn/2023-08.md |
 | art. 2º, parágrafo único, inciso VI | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |
+| art. 2º, parágrafo único, inciso VI | acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
 | art. 2º, parágrafo único, inciso VI | termo-compromisso | RJ2006/1216 | 2006-08-29 | rejeitado | cvm-col-20060829-d05 | fichas/tc/2006-04.md |
 | art. 2º, parágrafo único, inciso VI | termo-compromisso | RJ2005/8134 | 2007-04-03 | aceito | cvm-col-20070403-d05 | fichas/tc/2007-02.md |
 | art. 2º, parágrafo único, inciso VI | decisao-colegiado | RJ2011/12415 | 2011-11-16 | nao-provido | cvm-col-20111116-d08 | fichas/colegiado/2011-25.md |
@@ -426,8 +427,8 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 3º | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
 | art. 3º, inciso II | decisao-colegiado | IA04/03 | 2004-11-30 | conhecimento | cvm-col-20041130-d02 | fichas/colegiado/2004-15.md |
 | art. 3º, inciso II | decisao-colegiado | RJ2011/2092 | 2011-05-24 | nao-provido | cvm-col-20110524-d02 | fichas/colegiado/2011-11.md |
-| art. 3º, inciso II | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
-| art. 3º, inciso II | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 3º, inciso II | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
+| art. 3º, inciso II | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 3º, inciso II | pas | RJ2005/6924 | 2006-10-31 | parcial | cvm-pas-rj2005-6924 | fichas/pas/2006-23.md |
 | art. 3º, inciso II | pas | 13/2005 | 2012-06-25 | parcial | cvm-pas-13-2005 | fichas/pas/2012-02.md |
 | art. 3º, inciso II | pas | 19957.009206/2018-61 | 2023-04-11 | parcial | cvm-pas-19957-009206-2018-61 | fichas/pas/2023-03.md |
@@ -534,7 +535,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 15 | decisao-colegiado | RJ2005/0250 | 2007-02-14 | provido | cvm-col-20070214-d02 | fichas/colegiado/2007-03.md |
-| art. 15 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 15 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 18
 
@@ -767,6 +768,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 |---|---|---|---|---|---|---|
 | art. 38 | acordao-crsfn | 17/97 | 2008-11-19 | parcial | crsfn-9226 | fichas/crsfn/2008-07.md |
 | art. 38 | acordao-crsfn | 19957.005248/2021-29 | 2025-11-11 | parcial | crsfn-10372-100147-2023-29 | fichas/crsfn/2025-06.md |
+| art. 38 | acordao-crsfn | 19957.004416/2016-00 | 2026-11-17 | outro | crsfn-10372-100118-2023-67-2 | fichas/crsfn/2026-04.md |
 | art. 38 | decisao-colegiado | RJ2014/8276 | 2015-04-14 | nao-provido | cvm-col-20150414-d9266 | fichas/colegiado/2015-06.md |
 | art. 38 | decisao-colegiado | 01/2011 | 2017-10-31 | indeferido | cvm-col-20171031-d9229-1 | fichas/colegiado/2017-18.md |
 | art. 38 | decisao-colegiado | 19957.003343/2025-11 | 2026-03-24 | parcial | cvm-col-20260324-d3438 | fichas/colegiado/2026-01.md |
@@ -843,7 +845,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 46 | decisao-colegiado | RJ2002/7471 | 2004-12-23 | nao-provido | cvm-col-20041223-d25 | fichas/colegiado/2004-17.md |
 | art. 46 | decisao-colegiado | 04/2009 | 2010-04-07 | nao-provido | cvm-col-20100407-d07 | fichas/colegiado/2010-11.md |
 | art. 46 | decisao-colegiado | 19957.005564/2020-10 | 2021-04-27 | parcial | cvm-col-20210427-d2019 | fichas/colegiado/2021-07.md |
-| art. 46 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 46 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 49
 
@@ -856,6 +858,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 49 | decisao-colegiado | RJ1999/3684 | 2008-10-28 | nao-provido | cvm-col-20081028-d02 | fichas/colegiado/2008-24.md |
 | art. 49 | decisao-colegiado | RJ2002/6504 | 2009-03-17 | nao-provido | cvm-col-20090317-d01-r2 | fichas/colegiado/2009-04.md |
 | art. 49 | decisao-colegiado | RJ2002/6553 | 2009-03-17 | nao-provido | cvm-col-20090317-d02 | fichas/colegiado/2009-04.md |
+| art. 49 | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | art. 49 | pas | 16/2002 | 2006-10-10 | condenacao | cvm-pas-16-2002 | fichas/pas/2006-20.md |
 
 ## art. 50
@@ -1063,7 +1066,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 50, § 1º | acordao-crsfn | 19957.001254/2023-79 | 2026-07-14 | condenacao | crsfn-19957-001254-2023-79 | fichas/crsfn/2026-02.md |
 | art. 50, § 1º | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |
 | art. 50, § 1º | decisao-colegiado | RJ2007/12058 | 2007-11-13 | provido | cvm-col-20071113-d14 | fichas/colegiado/2007-22.md |
-| art. 50, § 1º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 50, § 1º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 50, § 1º | pas | 19957.011654/2019-14; 06/2016 | 2020-11-03 | — | cvm-pas-19957-011654-2019-14 | fichas/pas/2020-09.md |
 | art. 50, § 1º | pas | 19957.004285/2019-03 | 2024-06-04 | absolvicao | cvm-pas-19957-004285-2019-03 | fichas/pas/2024-06.md |
 | art. 50, § 1º | pas | 19957.007122/2023-51 | 2024-04-30 | condenacao | cvm-pas-19957-007122-2023-51 | fichas/pas/2024-04.md |
@@ -1169,6 +1172,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| art. 56 | acordao-crsfn | 19957.004415/2016-57 | 2026-11-17 | outro | crsfn-10372-100149-2023-18-2 | fichas/crsfn/2026-04.md |
 | art. 56 | decisao-colegiado | RJ2000/5874 | 2002-03-19 | nao-provido | cvm-col-20020319-d14 | fichas/colegiado/2002-06.md |
 | art. 56 | decisao-colegiado | RJ2003/7878 | 2004-12-07 | nao-provido | cvm-col-20041207-d02 | fichas/colegiado/2004-15.md |
 | art. 56 | decisao-colegiado | 05/2008 | 2013-04-24 | nao-provido | cvm-col-20130424-d08 | fichas/colegiado/2013-09.md |
@@ -1245,7 +1249,7 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 62 | decisao-colegiado | RJ2001/12253 | 2002-10-15 | nao-provido | cvm-col-20021015-d02 | fichas/colegiado/2002-24.md |
-| art. 62 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 62 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 63
 
@@ -1272,13 +1276,14 @@ Este subíndice tem 1580 linhas e uma leitura única é cortada em silêncio per
 | art. 64 | acordao-crsfn | SP2007/033 | 2015-02-24 | condenacao | crsfn-13465 | fichas/crsfn/2015-01.md |
 | art. 64 | acordao-crsfn | SP2004/193 | 2016-02-23 | parcial | crsfn-10372-000585-2016-69 | fichas/crsfn/2016-01.md |
 | art. 64 | acordao-crsfn | 04/2009 | 2020-06-16 | condenacao | crsfn-10372-000070-2016-69 | fichas/crsfn/2020-04.md |
+| art. 64 | acordao-crsfn | 19957.004415/2016-57 | 2026-11-17 | outro | crsfn-10372-100149-2023-18-2 | fichas/crsfn/2026-04.md |
 | art. 64 | decisao-colegiado | RJ2015/1017 | 2015-07-14 | nao-provido | cvm-col-20150714-d9581 | fichas/colegiado/2015-13.md |
 | art. 64 | decisao-colegiado | RJ2015/00191 | 2022-07-12 | provido | cvm-col-20220712-d1732 | fichas/colegiado/2022-11.md |
 | art. 64, parágrafo único | acordao-crsfn | RJ-2001-8473 | 2011-06-15 | parcial | crsfn-7357 | fichas/crsfn/2011-03.md |
 | art. 64, parágrafo único | acordao-crsfn | RJ-2003-1631 | 2011-06-15 | parcial | crsfn-7637 | fichas/crsfn/2011-03.md |
 | art. 64, parágrafo único | acordao-crsfn | SP2004/193 | 2016-02-23 | parcial | crsfn-10372-000585-2016-69 | fichas/crsfn/2016-01.md |
 | art. 64, parágrafo único | acordao-crsfn | RJ2014/5099 | 2018-08-21 | parcial | crsfn-14487 | fichas/crsfn/2018-07.md |
-| art. 64, parágrafo único | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 64, parágrafo único | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 64-A
 

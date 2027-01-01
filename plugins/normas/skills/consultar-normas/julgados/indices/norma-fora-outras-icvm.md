@@ -10,7 +10,7 @@ Norma: fora do acervo. Cada norma desta família citada por menos de 10 julgados
 
 ## Sumário
 
-Este subíndice tem 4555 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 4556 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 icvm-0 (67); icvm-7 (93); icvm-11 (108); icvm-15 (129); icvm-16 (153); icvm-17 (172); icvm-19 (182)
 icvm-21 (198); icvm-22 (208); icvm-23 (223); icvm-24 (233); icvm-25 (259); icvm-26 (276); icvm-27 (285)
@@ -35,34 +35,34 @@ icvm-241 (1933); icvm-242 (1941); icvm-244 (1955); icvm-249 (1971); icvm-252 (19
 icvm-254 (2014); icvm-255 (2022); icvm-256 (2038); icvm-258 (2061); icvm-261 (2083); icvm-262 (2092)
 icvm-267 (2100); icvm-268 (2108); icvm-269 (2122); icvm-272 (2150); icvm-274 (2158); icvm-275 (2177)
 icvm-276 (2207); icvm-278 (2234); icvm-280 (2242); icvm-281 (2251); icvm-282 (2259); icvm-283 (2273)
-icvm-285 (2303); icvm-289 (2315); icvm-290 (2323); icvm-293 (2347); icvm-294 (2367); icvm-297 (2383)
-icvm-298 (2410); icvm-303 (2424); icvm-304 (2448); icvm-307 (2463); icvm-310 (2477); icvm-312 (2522)
-icvm-313 (2530); icvm-314 (2539); icvm-315 (2547); icvm-317 (2573); icvm-318 (2601); icvm-320 (2609)
-icvm-321 (2618); icvm-326 (2626); icvm-327 (2641); icvm-334 (2649); icvm-335 (2657); icvm-336 (2672)
-icvm-338 (2683); icvm-339 (2691); icvm-340 (2702); icvm-342 (2710); icvm-344 (2720); icvm-349 (2729)
-icvm-353 (2754); icvm-354 (2768); icvm-357 (2776); icvm-363 (2784); icvm-369 (2796); icvm-370 (2813)
-icvm-373 (2821); icvm-376 (2836); icvm-378 (2850); icvm-379 (2865); icvm-381 (2874); icvm-383 (2898)
-icvm-385 (2906); icvm-386 (2921); icvm-394 (2929); icvm-395 (2939); icvm-396 (2947); icvm-399 (2956)
-icvm-402 (2977); icvm-405 (3004); icvm-406 (3030); icvm-408 (3052); icvm-410 (3104); icvm-412 (3114)
-icvm-415 (3125); icvm-417 (3133); icvm-419 (3142); icvm-421 (3174); icvm-422 (3183); icvm-423 (3193)
-icvm-424 (3203); icvm-425 (3229); icvm-426 (3237); icvm-429 (3264); icvm-431 (3272); icvm-432 (3280)
-icvm-433 (3296); icvm-435 (3305); icvm-439 (3316); icvm-442 (3324); icvm-443 (3356); icvm-446 (3364)
-icvm-448 (3372); icvm-451 (3380); icvm-453 (3388); icvm-454 (3396); icvm-458 (3417); icvm-459 (3440)
-icvm-460 (3456); icvm-462 (3472); icvm-464 (3507); icvm-468 (3515); icvm-469 (3523); icvm-470 (3538)
-icvm-471 (3546); icvm-473 (3571); icvm-474 (3580); icvm-475 (3588); icvm-478 (3616); icvm-479 (3624)
-icvm-484 (3639); icvm-485 (3648); icvm-486 (3657); icvm-488 (3665); icvm-489-2005 (3673); icvm-490 (3681)
-icvm-492 (3703); icvm-495 (3712); icvm-496 (3721); icvm-498 (3729); icvm-499 (3737); icvm-503 (3747)
-icvm-504 (3756); icvm-506 (3774); icvm-509 (3799); icvm-511 (3813); icvm-512 (3826); icvm-513 (3837)
-icvm-514 (3853); icvm-520 (3862); icvm-523 (3880); icvm-525 (3888); icvm-526 (3896); icvm-527 (3904)
-icvm-529 (3914); icvm-530 (3925); icvm-533 (3958); icvm-534 (3968); icvm-537 (3976); icvm-544 (3992)
-icvm-545 (4000); icvm-547 (4011); icvm-549 (4022); icvm-556 (4031); icvm-557 (4044); icvm-559 (4052)
-icvm-562 (4062); icvm-564 (4071); icvm-566 (4080); icvm-569 (4096); icvm-576 (4121); icvm-577 (4129)
-icvm-580 (4145); icvm-585 (4154); icvm-590 (4166); icvm-593 (4180); icvm-594 (4188); icvm-596 (4197)
-icvm-597 (4206); icvm-598 (4220); icvm-599 (4284); icvm-601 (4292); icvm-606 (4301); icvm-609 (4312)
-icvm-610 (4325); icvm-611 (4334); icvm-613 (4344); icvm-614 (4352); icvm-615 (4362); icvm-616 (4370)
-icvm-618 (4378); icvm-619 (4394); icvm-620 (4402); icvm-621 (4412); icvm-622 (4421); icvm-623 (4432)
-icvm-624 (4440); icvm-625 (4448); icvm-626 (4458); icvm-627 (4479); icvm-642 (4498); icvm-670 (4506)
-icvm-684 (4514); icvm-697 (4522); icvm-718 (4530); icvm-849 (4538); icvm-897 (4547)
+icvm-285 (2304); icvm-289 (2316); icvm-290 (2324); icvm-293 (2348); icvm-294 (2368); icvm-297 (2384)
+icvm-298 (2411); icvm-303 (2425); icvm-304 (2449); icvm-307 (2464); icvm-310 (2478); icvm-312 (2523)
+icvm-313 (2531); icvm-314 (2540); icvm-315 (2548); icvm-317 (2574); icvm-318 (2602); icvm-320 (2610)
+icvm-321 (2619); icvm-326 (2627); icvm-327 (2642); icvm-334 (2650); icvm-335 (2658); icvm-336 (2673)
+icvm-338 (2684); icvm-339 (2692); icvm-340 (2703); icvm-342 (2711); icvm-344 (2721); icvm-349 (2730)
+icvm-353 (2755); icvm-354 (2769); icvm-357 (2777); icvm-363 (2785); icvm-369 (2797); icvm-370 (2814)
+icvm-373 (2822); icvm-376 (2837); icvm-378 (2851); icvm-379 (2866); icvm-381 (2875); icvm-383 (2899)
+icvm-385 (2907); icvm-386 (2922); icvm-394 (2930); icvm-395 (2940); icvm-396 (2948); icvm-399 (2957)
+icvm-402 (2978); icvm-405 (3005); icvm-406 (3031); icvm-408 (3053); icvm-410 (3105); icvm-412 (3115)
+icvm-415 (3126); icvm-417 (3134); icvm-419 (3143); icvm-421 (3175); icvm-422 (3184); icvm-423 (3194)
+icvm-424 (3204); icvm-425 (3230); icvm-426 (3238); icvm-429 (3265); icvm-431 (3273); icvm-432 (3281)
+icvm-433 (3297); icvm-435 (3306); icvm-439 (3317); icvm-442 (3325); icvm-443 (3357); icvm-446 (3365)
+icvm-448 (3373); icvm-451 (3381); icvm-453 (3389); icvm-454 (3397); icvm-458 (3418); icvm-459 (3441)
+icvm-460 (3457); icvm-462 (3473); icvm-464 (3508); icvm-468 (3516); icvm-469 (3524); icvm-470 (3539)
+icvm-471 (3547); icvm-473 (3572); icvm-474 (3581); icvm-475 (3589); icvm-478 (3617); icvm-479 (3625)
+icvm-484 (3640); icvm-485 (3649); icvm-486 (3658); icvm-488 (3666); icvm-489-2005 (3674); icvm-490 (3682)
+icvm-492 (3704); icvm-495 (3713); icvm-496 (3722); icvm-498 (3730); icvm-499 (3738); icvm-503 (3748)
+icvm-504 (3757); icvm-506 (3775); icvm-509 (3800); icvm-511 (3814); icvm-512 (3827); icvm-513 (3838)
+icvm-514 (3854); icvm-520 (3863); icvm-523 (3881); icvm-525 (3889); icvm-526 (3897); icvm-527 (3905)
+icvm-529 (3915); icvm-530 (3926); icvm-533 (3959); icvm-534 (3969); icvm-537 (3977); icvm-544 (3993)
+icvm-545 (4001); icvm-547 (4012); icvm-549 (4023); icvm-556 (4032); icvm-557 (4045); icvm-559 (4053)
+icvm-562 (4063); icvm-564 (4072); icvm-566 (4081); icvm-569 (4097); icvm-576 (4122); icvm-577 (4130)
+icvm-580 (4146); icvm-585 (4155); icvm-590 (4167); icvm-593 (4181); icvm-594 (4189); icvm-596 (4198)
+icvm-597 (4207); icvm-598 (4221); icvm-599 (4285); icvm-601 (4293); icvm-606 (4302); icvm-609 (4313)
+icvm-610 (4326); icvm-611 (4335); icvm-613 (4345); icvm-614 (4353); icvm-615 (4363); icvm-616 (4371)
+icvm-618 (4379); icvm-619 (4395); icvm-620 (4403); icvm-621 (4413); icvm-622 (4422); icvm-623 (4433)
+icvm-624 (4441); icvm-625 (4449); icvm-626 (4459); icvm-627 (4480); icvm-642 (4499); icvm-670 (4507)
+icvm-684 (4515); icvm-697 (4523); icvm-718 (4531); icvm-849 (4539); icvm-897 (4548)
 
 ## icvm-0
 
@@ -778,7 +778,7 @@ icvm-684 (4514); icvm-697 (4522); icvm-718 (4530); icvm-849 (4538); icvm-897 (45
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | cvm-col-20260918-d3619 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.015113/2026-86 | 2026-09-18 | indeferido | cvm-col-20260918-d3619 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.003070/2025-13 | 2025-04-04 | indeferido | cvm-col-20250404-d3254 | fichas/colegiado/2025-03.md |
 | pas | 19957.009206/2018-61 | 2023-04-11 | parcial | cvm-pas-19957-009206-2018-61 | fichas/pas/2023-03.md |
 | pas | 29/2000 | 2013-12-17 | parcial | cvm-pas-29-2000 | fichas/pas/2013-14.md |
@@ -2296,6 +2296,7 @@ icvm-684 (4514); icvm-697 (4522); icvm-718 (4530); icvm-849 (4538); icvm-897 (45
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.003748/2021-26 | 2025-09-16 | aceito | cvm-col-20250916-d3051 | fichas/tc/2025-04.md |
 | decisao-colegiado | 19957.011044/2019-11 | 2020-09-29 | outro | cvm-col-20200929-d1738 | fichas/colegiado/2020-16.md |
 | decisao-antiga | — | 2000-01-07 | — | cvm-dec-2000-0001 | fichas/decisoes-antigas/2000-30.md |

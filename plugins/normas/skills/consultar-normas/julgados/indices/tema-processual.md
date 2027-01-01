@@ -7,40 +7,42 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 844 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 846 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 44 |
-| 2025 | 52 |
-| 2024 | 70 |
-| 2023 | 93 |
-| 2022 | 124 |
-| 2021 | 147 |
-| 2020 | 171 |
-| 2019 | 222 |
-| 2018 | 259 |
-| 2017 | 322 |
-| 2016 | 353 |
-| 2015 | 390 |
-| 2014 | 428 |
-| 2013 | 452 |
-| 2012 | 500 |
-| 2011 | 542 |
-| 2010 | 563 |
-| 2009 | 593 |
-| 2008 | 636 |
-| 2007 | 672 |
-| 2006 | 711 |
-| 2005 | 750 |
-| 2004 | 790 |
-| 2003 | 811 |
-| 2002 | 820 |
-| 1999 | 838 |
-| 1996 | 840 |
+| 2025 | 54 |
+| 2024 | 72 |
+| 2023 | 95 |
+| 2022 | 126 |
+| 2021 | 149 |
+| 2020 | 173 |
+| 2019 | 224 |
+| 2018 | 261 |
+| 2017 | 324 |
+| 2016 | 355 |
+| 2015 | 392 |
+| 2014 | 430 |
+| 2013 | 454 |
+| 2012 | 502 |
+| 2011 | 544 |
+| 2010 | 565 |
+| 2009 | 595 |
+| 2008 | 638 |
+| 2007 | 674 |
+| 2006 | 713 |
+| 2005 | 752 |
+| 2004 | 792 |
+| 2003 | 813 |
+| 2002 | 822 |
+| 1999 | 840 |
+| 1996 | 842 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| acordao-crsfn | 19957.000198/2020-11; 21/2013 | 2026-10-13 | parcial | EMBARGOS DE DECLARAÇÃO. CVM. ALEGAÇÃO DE NULIDADE DE JULGAMENTO, OMISSÃO, CONTRADIÇÃO OU OBSCURIDADE NO ACÓRDÃO CRSFN 35/2006. Ausência de… | crsfn-10372-100091-2022-21-2 | fichas/crsfn/2026-04.md |
+| decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | O Colegiado não conheceu, por unanimidade, de expediente de fundo contra arquivamento de reclamação pela SEP, por intempestividade. O fundo… | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.005195/2025-70 | 2026-06-24 | nao-provido | O Colegiado, por unanimidade, acompanhando a área técnica, negou provimento a recurso de investigado contra decisão da SPS que concedeu… | cvm-col-20260624-d4-d3436 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.000952/2023-57 | 2026-05-06 | nao-provido | O Colegiado, por unanimidade, negou provimento a recurso, interposto em nome de associação de defesa do investidor, contra indeferimento… | cvm-col-20260506-d3518 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.003100/2023-11 | 2026-05-06 | nao-provido | O Colegiado, por unanimidade, acompanhando a área técnica, negou provimento a recurso contra decisão da SPS que concedeu acesso parcial a… | cvm-col-20260506-d3443 | fichas/colegiado/2026-02.md |

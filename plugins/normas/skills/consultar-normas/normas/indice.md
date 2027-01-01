@@ -2,7 +2,7 @@
 
 Material não oficial. Não substitui o Diário Oficial da União nem os sites dos órgãos e entidades de origem.
 Gerado por `scripts/indice.py`; não edite à mão.
-Fontes conferidas até 2026-11-04.
+Fontes conferidas até 2027-01-01.
 
 ## Perímetro
 
@@ -21,15 +21,15 @@ O detalhe de cada tipo (ementa, situação, data-base e arquivo) está no subín
 | Resoluções CVM | 155 | [indices/resolucoes.md](indices/resolucoes.md) |
 | Instruções CVM | 5 | [indices/instrucoes.md](indices/instrucoes.md) |
 | Pareceres de Orientação CVM | 41 | [indices/pareceres-orientacao.md](indices/pareceres-orientacao.md) |
-| Ofícios-Circulares CVM | 179 | [indices/oficios-circulares.md](indices/oficios-circulares.md) (mais 421 só verbete, sem texto) |
-| Leis, leis complementares e decretos | 29 | [indices/leis.md](indices/leis.md) |
-| Normas do CMN | 57 | [indices/cmn.md](indices/cmn.md) (mais 33 ato(s) só alterador(es), sem arquivo) |
-| Normas do BCB | 71 | [indices/bcb.md](indices/bcb.md) (mais 44 ato(s) só alterador(es), sem arquivo) |
+| Ofícios-Circulares CVM | 184 | [indices/oficios-circulares.md](indices/oficios-circulares.md) (mais 421 só verbete, sem texto) |
+| Leis, leis complementares e decretos | 30 | [indices/leis.md](indices/leis.md) |
+| Normas do CMN | 59 | [indices/cmn.md](indices/cmn.md) (mais 35 ato(s) só alterador(es), sem arquivo) |
+| Normas do BCB | 74 | [indices/bcb.md](indices/bcb.md) (mais 51 ato(s) só alterador(es), sem arquivo) |
 | Autorregulação ANBIMA | 39 | [indices/anbima.md](indices/anbima.md) |
 | Autorregulação B3 | 59 | [indices/b3.md](indices/b3.md) |
-| Atos alteradores (texto integral do ato) | 58 | [indices/alteradoras.md](indices/alteradoras.md) |
+| Atos alteradores (texto integral do ato) | 63 | [indices/alteradoras.md](indices/alteradoras.md) |
 
 ## Citações e julgados
 
-- [indices/citacoes.md](indices/citacoes.md): por norma e dispositivo, os pareceres, ofícios-circulares e documentos de autorregulação do acervo que o citam (70 norma(s) citada(s); extração por script).
+- [indices/citacoes.md](indices/citacoes.md): por norma e dispositivo, os pareceres, ofícios-circulares e documentos de autorregulação do acervo que o citam (71 norma(s) citada(s); extração por script).
 - Os índices dos julgados da CVM e do CRSFN estão em [../julgados/indice.md](../julgados/indice.md) e o texto deles, em `julgados/` na raiz do repositório. Julgado não é norma: diz o que se decidiu num caso, com a redação da época.

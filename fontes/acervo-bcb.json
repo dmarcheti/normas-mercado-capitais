@@ -2361,7 +2361,7 @@
     "Resolução CMN nº 4.950/2021 - Alteração, a partir de 1º/1/2022 - Revogação: art. 5º, caput, inciso V.",
     "Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/1/2025 - Revogação: art. 1º, incisos II, IV e V; e arts. 2º, 6º, 7º, 8º, 9º, 10, 11 e 12.",
     "Resolução CMN nº 4.966/2021 - Alteração, a partir de 1º/1/2025 - Revogação: art. 1º, §§ 2º, 3º, 4º e 5º; e art. 3º, § 4º.",
-    "Resolução CMN nº 4.966/2021 - Revogação total, a partir de 1º/1/2027."
+    "Resolução CMN nº 4.966/2021 - Revogação total, a partir de 1º/1/2028."
    ]
   },
   {
@@ -9206,16 +9206,25 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=506",
    "dou": "2024-07-06",
-   "versao": 3.0,
+   "versao": 4.0,
    "formato": "html",
-   "palavras": 5716,
-   "bytes_html": 219136,
-   "tachado": 24,
+   "palavras": 6087,
+   "bytes_html": 227673,
+   "tachado": 42,
    "tabelas": 4,
    "documentos": "",
    "atualizacoes": [
     "Instrução Normativa BCB nº 683/2025 - Alteração, produzindo efeitos a partir de 1º/12/2025 - Nova redação: art. 15, incisos III, IV, V e VI e § 2º, incisos I, II, III e IV, \"a\" e \"b\"; e Anexo II. Inclusão: art. 15, inciso III, \"a\" e \"b\", e § 2º, incisos I, \"a\", e V. Produzindo efeitos a partir de 2/3/2026 - Inclusão: art. 15, § 2º, inciso I, \"b\".",
-    "Instrução Normativa BCB nº 711/2026 - Alteração, produzindo efeitos a partir de 27/3/2026 - Nova redação: art. 16, inciso IV. Inclusão: art. 20-A. Revogação: arts. 12, 13 e 20."
+    "Instrução Normativa BCB nº 711/2026 - Alteração, produzindo efeitos a partir de 27/3/2026 - Nova redação: art. 16, inciso IV. Inclusão: art. 20-A. Revogação: arts. 12, 13 e 20.",
+    "Instrução Normativa BCB nº 789/2026 - Alteração a partir de 27/11/2026."
+   ],
+   "dou_texto": "Publicada no DOU de 6/7/2024, Seção 1, p. 117-120.",
+   "referencias": [
+    "Resolução BCB nº 55/2020.",
+    "Resolução BCB nº 340/2023, Anexo (Regimento Interno do BCB), art. 23, inciso I, “a”.",
+    "Cita Lei nº 12.865/2013, art. 6º, inciso III.",
+    "Cita Resolução CVM nº 13/2020, Anexo A, art. 1º, § 1º.",
+    "Revoga Instrução Normativa BCB nº 452/2024."
    ]
   },
   {
@@ -13226,6 +13235,40 @@
    "documentos": ""
   },
   {
+   "tipo": "instrucao-normativa-bcb",
+   "tipo_bcb": "Instrução Normativa BCB",
+   "numero": 789,
+   "data": "2026-11-19",
+   "assunto": "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=789",
+   "dou": "2026-11-24",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 531,
+   "bytes_html": 10437,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "instrucao-normativa-bcb",
+   "tipo_bcb": "Instrução Normativa BCB",
+   "numero": 800,
+   "data": "2026-12-23",
+   "assunto": "Altera as instruções de preenchimento, o leiaute e as instruções de programas públicos do documento de código 3040 – Dados de Risco de Crédito, do Sistema de Informações de Créditos – SCR, de que trata a Carta Circular nº 3.869, de 19 de março de 2018.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=800",
+   "dou": "2026-12-24",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1724,
+   "bytes_html": 28063,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-bcb",
    "tipo_bcb": "Resolução BCB",
    "numero": 1,
@@ -13901,16 +13944,26 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=55",
    "dou": "2020-12-17",
-   "versao": 3.0,
+   "versao": 4.0,
    "formato": "html",
-   "palavras": 16098,
-   "bytes_html": 254327,
-   "tachado": 64,
+   "palavras": 17448,
+   "bytes_html": 292135,
+   "tachado": 100,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
     "Resolução BCB nº 129/2021 - Alteração no Regulamento anexo - Nova redação: arts. 2º, caput; 29, incisos XVIII e XIX; e 52, inciso I. Inclusão: arts. 2º, incisos I e II; 29, inciso XX e § 3º; e 52, inciso I, \"a\" e \"b\".",
-    "Resolução BCB nº 409/2024 - Alteração no Regulamento anexo - Nova redação: arts. 4º, incisos I, II e III; 6º, incisos VIII e XVI; 7º, incisos II e III e § 1º, inciso II; 14, § 1º; 15; 1º; 20, caput e § 1º; 22, parágrafo único, incisos I e II; 23, § 2º; 25, § 2º; 50, incisos II e III; 52, incisos II e III, \"b\"; 57, inciso I e parágrafo único, incisos I, II e III; 69, parágrafo único; 70, § 2º; 80, incisos I, II e III; 81, parágrafo único, inciso I; 115, § 3º, incisos I e II; 116, § 3º; 117, §§ 2º e 3º; 119, parágrafo único; 122, § 1º; 123, § 1º. Inclusão: arts. 6º, incisos XVII-XXI; 7º, inciso IV; 12; 14, § 2º; 15, § 2º; 20, § 3º; 23, §3º; 50, incisos IV e V; 67, § 3º; 69, parágrafo único, incisos I, II e III; 115, § 3º, inciso III; 116, § 4º; 117, § 5º; 118, § 3º; 120, § 6º; 123, § 2º. Revogação: arts. 4º, inciso IV; 22, parágrafo único, inciso III; 40; 52, inciso IV; 57, inciso I, \"a\" e \"b\", e parágrafo único, inciso IV; 80, inciso IV; 83; 132 e 133."
+    "Resolução BCB nº 409/2024 - Alteração no Regulamento anexo - Nova redação: arts. 4º, incisos I, II e III; 6º, incisos VIII e XVI; 7º, incisos II e III e § 1º, inciso II; 14, § 1º; 15; 1º; 20, caput e § 1º; 22, parágrafo único, incisos I e II; 23, § 2º; 25, § 2º; 50, incisos II e III; 52, incisos II e III, \"b\"; 57, inciso I e parágrafo único, incisos I, II e III; 69, parágrafo único; 70, § 2º; 80, incisos I, II e III; 81, parágrafo único, inciso I; 115, § 3º, incisos I e II; 116, § 3º; 117, §§ 2º e 3º; 119, parágrafo único; 122, § 1º; 123, § 1º. Inclusão: arts. 6º, incisos XVII-XXI; 7º, inciso IV; 12; 14, § 2º; 15, § 2º; 20, § 3º; 23, §3º; 50, incisos IV e V; 67, § 3º; 69, parágrafo único, incisos I, II e III; 115, § 3º, inciso III; 116, § 4º; 117, § 5º; 118, § 3º; 120, § 6º; 123, § 2º. Revogação: arts. 4º, inciso IV; 22, parágrafo único, inciso III; 40; 52, inciso IV; 57, inciso I, \"a\" e \"b\", e parágrafo único, inciso IV; 80, inciso IV; 83; 132 e 133.",
+    "Resolução BCB nº 606/2026 - Alteração a partir de 27/11/2026."
+   ],
+   "dou_texto": "Publicada no DOU de 17/12/2020, Seção 1, p. 107-114, retificada no DOU de 21/12/2020, Seção 1, p. 167.",
+   "referencias": [
+    "Lei nº 4.595/1964, art. 11, inciso VII.",
+    "Lei nº 10.214/2001.",
+    "Lei nº 12.810/2013, art. 26.",
+    "Cita Lei nº 10.406/2002, art. 1.433, inciso IV.",
+    "Cita Lei nº 11.887/2008.",
+    "Revoga Circulares BCB ns. 3.587/2012, 3.610/2012, 3.808/2016, 3.954/2019 e 3.971/2019"
    ]
   },
   {
@@ -17315,15 +17368,28 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=304",
    "dou": "2023-03-21",
-   "versao": 2.0,
+   "versao": 3.0,
    "formato": "html",
-   "palavras": 30285,
-   "bytes_html": 556541,
-   "tachado": 1,
+   "palavras": 32075,
+   "bytes_html": 459825,
+   "tachado": 22,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
-    "Resolução BCB nº 469/2025 - Alteração do anexo - Nova redação: art. 140, caput."
+    "Resolução BCB nº 469/2025 - Alteração do anexo - Nova redação: art. 140, caput.",
+    "Resolução BCB nº 613/2026 - Alteração a partir da data de publicação."
+   ],
+   "dou_texto": "Publicada no DOU de 21/3/2023, Seção 1, p. 133-147, retificada no DOU de 28/3/2023, Seção 1, p. 108.",
+   "referencias": [
+    "Lei nº 10.214/2001, arts. 2º, parágrafo único, 5º, 6º, 7º e 10.",
+    "Lei nº 12.810/2013, arts. 22, inciso II, 26, §4º, e 28, inciso II.",
+    "Resolução CMN nº 4.952/2021, arts. 2º, incisos I, IV e V, e 12.",
+    "Cita Leis ns. 6.404/1976, 9.613/1998 e 13.260/2016.",
+    "Cita Medida Provisória nº 2.192-70/2001.",
+    "Cita Resolução CMN nº 4.088/2012.",
+    "Revoga, a partir de 2/5/2023, Circulares BCB ns. 3.057/2001, 3.116/2002, 3.437/2009, 3.439/2009, 3.469/2009, 3.539/2011, 3.695/2013, 3.709/2014, 3.743/2015, 3.772/2015, 3.773/2015, 3.838/2017, 3.912/2018, 3.968/2019, 3.980/2020 e 4.038/2020.",
+    "Revoga, a partir de 2/5/2023, Resoluções BCB ns. 73/2021, 94/2021, 106/2021, 174/2021 e 267/2022.",
+    "Revoga, a partir de 2/5/2023, Carta Circular BCB nº 3.229/2006."
    ]
   },
   {
@@ -17867,18 +17933,31 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=339",
    "dou": "2023-08-25",
-   "versao": 5.0,
+   "versao": 6.0,
    "formato": "html",
-   "palavras": 10764,
-   "bytes_html": 197132,
-   "tachado": 32,
+   "palavras": 10858,
+   "bytes_html": 200280,
+   "tachado": 36,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
     "Resolução BCB nº 372/2024 - Alteração a partir de 1º/4/2024 - Nova redação: art. 30, § 7º; art. 35, caput; e art. 36. Inclusão: art. 30, § 7º-A; art. 33, §§ 3º, 4º e 5º.",
     "Resolução BCB nº 456/2025 - Nova redação: art. 30, §§ 9º e 10; art. 33, §§ 3º, 4º e 5º; art. 34, § 3º. Inclusão: art. 30, § 10, incisos I e II; art. 33, §§ 6º, 7º e 8º.",
     "Resolução BCB nº 459/2025 - Nova redação: art. 35, § 1º, incisos I e II, \"a\" e \"b\"; e art. 39, incisos I, II, III e IV. Inclusão: art. 35, § 1º, inciso II, \"c\", \"d\" e \"e\". Revogação: art. 35, § 1º, incisos III, IV e V.",
-    "Resolução BCB nº 540/2025 - Alteração, a partir de 5/1/2026 - Nova redação: art. 2º, inciso VI; e art. 6º, incisos V e VI. Inclusão: art. 2º, inciso III-A; art. 6º, inciso VII e § 3º ; Capítulo III, Seção III; e art. 12-A."
+    "Resolução BCB nº 540/2025 - Alteração, a partir de 5/1/2026 - Nova redação: art. 2º, inciso VI; e art. 6º, incisos V e VI. Inclusão: art. 2º, inciso III-A; art. 6º, inciso VII e § 3º ; Capítulo III, Seção III; e art. 12-A.",
+    "Resolução BCB nº 622/2026 - Alteração a partir da data de publicação.",
+    "Resolução BCB nº 622/2026 - Alteração a partir de 5/7/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 25/8/2023, Seção 1, p. 162-165.",
+   "referencias": [
+    "Lei nº 4.595/1964, art 9º.",
+    "Lei nº 12.810/2013, art. 28, inciso II.",
+    "Lei nº 13.775/2018.",
+    "Decreto nº 9.769/2019.",
+    "Resolução CMN nº 4.815/2020.",
+    "Cita Lei nº 5.474/1968, art. 2º, § 3º.",
+    "Cita Resolução CMN nº 4.734/2019, art. 2º, inciso I.",
+    "Revoga, a partir de 1º/9/2023, Circular BCB nº 4.016/2020."
    ]
   },
   {
@@ -18077,11 +18156,11 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=352",
    "dou": "2023-11-27",
-   "versao": 6.0,
+   "versao": 7.0,
    "formato": "html",
-   "palavras": 24914,
-   "bytes_html": 362699,
-   "tachado": 19,
+   "palavras": 25119,
+   "bytes_html": 432098,
+   "tachado": 22,
    "tabelas": 2,
    "documentos": "",
    "atualizacoes": [
@@ -18089,7 +18168,22 @@
     "Resolução BCB nº 483/2025 - Alteração, a partir de 1º/7/2025 - Nova redação: art. 1º, § 4º, inciso IV, “b”.",
     "Resolução BCB nº 504/2025 - Alteração, a partir de 1º/10/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II.",
     "Resolução BCB nº 553/2026 - Nova redação: ementa; art. 1º, inciso I; denominação Título II; e art. 50, incisos II, \"c\", e III. Inclusão: art. 50, inciso IV.",
-    "Resolução BCB nº 571/2026 - Nova redação: art. 81, inciso I, \"a\" e \"b\". Inclusão: art. 81, inciso I, \"c\"."
+    "Resolução BCB nº 571/2026 - Nova redação: art. 81, inciso I, \"a\" e \"b\". Inclusão: art. 81, inciso I, \"c\".",
+    "Resolução BCB nº 618/2026 - Alteração a partir da data de publicação.",
+    "Resolução BCB nº 618/2026 - Alteração a partir de 1º/1/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 27/11/2023, Seção 1, p. 191-201.",
+   "referencias": [
+    "Lei nº 4.595/1964, art. 9º.",
+    "Lei nº 4.728/1965, art. 9º-A.",
+    "Lei nº 11.795/2008, arts. 6º e 7º, inciso III.",
+    "Lei nº 11.941/2009, art. 61.",
+    "Lei nº 12.865/2013, arts. 9º, inciso II, e 15.",
+    "Cita Lei nº 6.099/1974.",
+    "Cita Resoluções CMN ns. 4.817/2020, 4.818/2020 e 4.966/2021.",
+    "Cita Resolução BCB nº 2/2020.",
+    "Revoga, a partir de 1º/1/2024, Resoluções BCB ns. 219/2022 e 309/2023.",
+    "Revoga, a partir de 1º/1/2025, Circulares BCB ns. 2.535/1995, 2.951/1999, 3.001/2000, 3.233/2004, 3.252/2004, 3.693/2013, 3.722/2014, 3.738/2014 e 3.833/2017."
    ]
   },
   {
@@ -20816,7 +20910,18 @@
    "tachado": 0,
    "tabelas": 0,
    "documentos": "",
-   "atualizacoes": []
+   "atualizacoes": [
+    "Resolução BCB nº 637/2026 - Alteração a partir de 15/2/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 11/11/2025, Seção 1, p. 99-101.",
+   "referencias": [
+    "Lei nº 4.728/1965, art. 9º-A.",
+    "Lei nº 14.478/2022, arts. 2º, 4º, 5º, parágrafo único, 7º, 8º e 9º.",
+    "Decreto nº 11.563/2023, arts. 1º e 2º.",
+    "Resolução CMN nº 5.105/2023.",
+    "Cita Lei nº 6.404/1976.",
+    "Cita Lei nº 10.406/2002, art. 1.053, parágrafo único."
+   ]
   },
   {
    "tipo": "resolucao-bcb",
@@ -22249,6 +22354,125 @@
    "documentos": ""
   },
   {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 606,
+   "data": "2026-11-19",
+   "assunto": "Altera as Resoluções BCB ns. 75, de 23 de fevereiro de 2021, e 129, de 19 de agosto de 2021, e o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre o procedimento de adesão facultativa para a readequação dos valores financeiros das operações compromissadas com livre movimentação dos títulos efetuadas pelo Banco Central do Brasil, a constituição de depósitos voluntários a prazo de instituições financeiras não liquidantes no Banco Central do Brasil para fins de política monetária e a atualização de práticas operacionais e nomenclaturas no referido Regulamento.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=606",
+   "dou": "2026-11-23",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1650,
+   "bytes_html": 32737,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 609,
+   "data": "2026-11-25",
+   "assunto": "Altera a Resolução BCB nº 229, de 12 de maio de 2022, com vistas a fortalecer a disciplina na originação do crédito e a seletividade na assunção de riscos em processos estruturados.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=609",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1248,
+   "bytes_html": 24191,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 613,
+   "data": "2026-12-03",
+   "assunto": "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=613",
+   "dou": "2026-12-07",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1697,
+   "bytes_html": 31844,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 618,
+   "data": "2026-12-10",
+   "assunto": "Altera as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=618",
+   "dou": "2026-12-14",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 851,
+   "bytes_html": 14281,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 622,
+   "data": "2026-12-15",
+   "assunto": "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, que dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=622",
+   "dou": "2026-12-17",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 386,
+   "bytes_html": 6823,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 627,
+   "data": "2026-12-15",
+   "assunto": "Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+   "situacao": "cancelada",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=627",
+   "dou": null,
+   "versao": 0.0,
+   "formato": "html",
+   "palavras": 598,
+   "bytes_html": 7942,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 637,
+   "data": "2026-12-17",
+   "assunto": "Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=637",
+   "dou": "2026-12-21",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 663,
+   "bytes_html": 13373,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-cmn",
    "tipo_bcb": "Resolução",
    "numero": 102,
@@ -23361,7 +23585,8 @@
    "atualizacoes": [
     "Resolução CMN nº 2.836/2001 - Alteração: art. 1º, caput; art. 2º, inciso III.",
     "Resolução CMN nº 3.490/2007 - Revogação, a partir de 1º/7/2008: art. 3º.",
-    "Resolução CMN nº 4.693/2018 - Revogação, a partir de 1º/1/2019: art. 4º, inciso II."
+    "Resolução CMN nº 4.693/2018 - Revogação, a partir de 1º/1/2019: art. 4º, inciso II.",
+    "Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."
    ]
   },
   {
@@ -23554,7 +23779,9 @@
    "tachado": 0,
    "tabelas": 0,
    "documentos": "Res_2843_v1_O.pdf;126#;",
-   "atualizacoes": []
+   "atualizacoes": [
+    "Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."
+   ]
   },
   {
    "tipo": "resolucao-cmn",
@@ -23593,7 +23820,18 @@
    "atualizacoes": [
     "Resolução CMN nº 4.694/2018 - Nova redação: art. 1º, § 1º; art. 1º, § 2º, incisos I e II; art. 2º, incisos IV e V. Revogação: art. 1º, § 2º, inciso VI; art. 1º, § 3º.",
     "Resolução CMN nº 5.343/2026 - Alteração a partir de 13/10/2026.",
-    "Resolução CMN nº 5.343/2026 - Alteração a partir de 4/1/2027."
+    "Resolução CMN nº 5.343/2026 - Alteração a partir de 4/1/2027.",
+    "Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 3/12/2001, p. 10 (Edição Extra). ",
+   "referencias": [
+    "Lei nº 4.595/1964, arts. 4º, inciso VI; e 9º.",
+    "Leis ns. 4.728/1965 e 7.132/1983.",
+    "Lei nº 6.099/1974, art. 23.",
+    "Lei nº 6.385/1976, art. 3º.",
+    "Lei nº 10.198/2001, art. 1º.",
+    "Cita Resoluções CMN ns. 2.686/2000 e 2.724/2000.",
+    "Cita Resolução CMN nº 2.836/2001, art. 6º, caput, incisos I e II; art. 6º, § 2º."
    ]
   },
   {
@@ -29916,18 +30154,33 @@
    "situacao": "vigente",
    "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=4966",
    "dou": "2021-11-29",
-   "versao": 5.0,
+   "versao": 6.0,
    "formato": "html",
-   "palavras": 17591,
-   "bytes_html": 295266,
-   "tachado": 23,
+   "palavras": 17794,
+   "bytes_html": 296609,
+   "tachado": 28,
    "tabelas": 0,
    "documentos": "",
    "atualizacoes": [
     "Resolução CMN nº 5.019/2022 - Nova redação: art. 76, caput.",
     "Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/10/2023 - Nova redação: art. 1º, § 1º, inciso I; art. 2º, incisos XXIV e XXV; art. 23; art. 37, § 5º; art. 74, caput; art. 75, caput; e art. 81, incisos I, \"c\", e II. Inclusão: art. 2º, inciso XXVI e parágrafo único; art. 13, §§ 1º, 2º, 3º e 4º; art. 17, §§ 1º e 2º; art. 20, § 4º; art. 40, § 5º; e art. 81, incisos II, \"a\" e \"b\", e III. Revogação: art. 13, parágrafo único; art. 17, parágrafo único; e art. 23, incisos I e II.",
     "Resolução CMN nº 5.146/2024 - Alteração, a partir de 1º/8/2024 - Nova redação: art. 3º, caput; art. 12, § 1º, inciso I; art. 51, § 4º; art. 77, caput; art. 80, incisos XVIII e XIX; e art. 81, inciso II, “b”. Inclusão: art. 50, §§ 5º e 6º; arts. 71-A, 72-A e 72-B; e art. 80, incisos XX a XXV.",
-    "Resolução CMN nº 5.244/2025 - Alteração a partir de 1º/9/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II."
+    "Resolução CMN nº 5.244/2025 - Alteração a partir de 1º/9/2025 - Nova redação: art. 49, § 2º. Inclusão: art. 3º, § 6º; e art. 49, § 2º, incisos I e II.",
+    "Resolução CMN nº 5.346/2026 - Alteração a partir da data de publicação.",
+    "Resolução CMN nº 5.346/2026 - Alteração a partir de 1º/1/2027."
+   ],
+   "dou_texto": "Publicada no DOU de 29/11/2021, Seção 1, p. 393-400.",
+   "referencias": [
+    "Lei nº 4.595/1964, arts. 4º, incisos VIII e XII; e 9º.",
+    "Lei nº 11.941/2009, art. 61.",
+    "Cita Resolução CMN nº 4.818/2020.",
+    "Altera, a partir de 1º/1/2022, Resolução CMN nº 4.858/2020 - Revoga: art. 13.",
+    "Altera, a partir de 1º/1/2025, Resolução CMN nº 4.846/2020 - Revoga: arts. 6º e 7º.",
+    "Altera, a partir de 1º/1/2025, Circular BCB nº 3.082/2002 - Revoga: art. 1º, §§ 2º, 3º, 4º e 5º; e art. 3º, § 4º.",
+    "Revoga, a partir de 1º/1/2025, Resoluções CMN ns. 2.682/1999, 2.697/2000, 3.181/2004, 3.533/2008, 3.534/2008, 4.036/2011, 4.175/2012, 4.512/2016,  4.803/2020, 4.855/2020, 5.133/2024, 5.134/2024 e 5.137/2024.",
+    "Revoga, a partir de 1º/1/2025, Circulares BCB ns. 1.273/1987, 2.106/1991, 3.068/2001, 3.123/2002, 3.129/2002 e 3.150/2002.",
+    "Revoga, a partir de 1º/1/2027, Resolução CMN nº 4.524/2016.",
+    "Revoga, a partir de 1º/1/2027, Circular BCB nº 3.082/2002."
    ]
   },
   {
@@ -30513,7 +30766,11 @@
    "bytes_html": 26655,
    "tachado": 0,
    "tabelas": 0,
-   "documentos": ""
+   "documentos": "",
+   "atualizacoes": [
+    "Resolução CMN nº 5.112/2023 - Alteração, a partir de 1º/7/2024 - Inclusão: art. 4º, §§ 3º, 4º e 5º.",
+    "Resolução CMN nº 5.350/2026 - Alteração a partir de 1º/7/2027."
+   ]
   },
   {
    "tipo": "resolucao-cmn",
@@ -36160,6 +36417,40 @@
    "documentos": ""
   },
   {
+   "tipo": "resolucao-cmn",
+   "tipo_bcb": "Resolução CMN",
+   "numero": 5346,
+   "data": "2026-11-19",
+   "assunto": "Altera a Resolução CMN nº 4.966, de 25 de novembro de 2021, que dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, e a Resolução CMN nº 4.842, de 30 de julho de 2020, que consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5346",
+   "dou": null,
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 891,
+   "bytes_html": 14927,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-cmn",
+   "tipo_bcb": "Resolução CMN",
+   "numero": 5350,
+   "data": "2026-11-25",
+   "assunto": "Altera a Resolução CMN nº 5.004, de 24 de março de 2022, que dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5350",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 807,
+   "bytes_html": 10506,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-conjunta",
    "tipo_bcb": "Resolução Conjunta",
    "numero": 1,
@@ -36498,6 +36789,23 @@
    "formato": "html",
    "palavras": 3272,
    "bytes_html": 58246,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-conjunta",
+   "tipo_bcb": "Resolução Conjunta",
+   "numero": 22,
+   "data": "2026-11-25",
+   "assunto": "Estabelece condições para a negociação de direitos creditórios por instituições financeiras, sociedades de arrendamento mercantil e instituições autorizadas a funcionar pelo Banco Central do Brasil e dispõe sobre as obrigações relativas à prestação de informações ao Banco Central do Brasil e ao atendimento do devedor.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+Conjunta&numero=22",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 3424,
+   "bytes_html": 50307,
    "tachado": 0,
    "tabelas": 0,
    "documentos": ""

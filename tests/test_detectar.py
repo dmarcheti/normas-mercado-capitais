@@ -493,6 +493,14 @@ class TestPAS(Cenarios, unittest.TestCase):
                 '<h2 class="titulo"><a href="%s">CVM julga caso</a></h2><span class="data">20/10/2026</span>'
                 '</div></li></ul></body></html>' % (sub, url))
 
+    def test_busca_de_noticias_vazia_gera_aviso_e_os_extratos_seguem(self):
+        # em 2026-12-10 a CVM passou a montar a lista por JavaScript: a página responde 200 sem notícia
+        c = ctx([(jn.URL_BUSCA, ok("<html><body>Resultados da pesquisa: Carregando</body></html>")),
+                 ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
+        s, _ = self.rodar(c)
+        self.assertEqual(s["fontes"]["pas"]["status"], "ok")
+        self.assertIn("busca de notícias da CVM sem nenhum resultado", s["fontes"]["pas"]["motivo"])
+
     def test_noticia_nao_lida_vira_j_com_leitura_falhou(self):
         url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/caso-b"
         c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.busca_com(url))),
@@ -587,6 +595,15 @@ class TestCRSFN(Cenarios, unittest.TestCase):
 
     def todos(self):
         return [url_crsfn(a, n) for a in (2025, 2026) for n in (11111, 22222, 33333)]
+
+    def test_pagina_do_ano_sem_sessao_so_e_falha_depois_de_marco(self):
+        # em janeiro a página do ano novo existe, mas ainda não há sessão de julgamento
+        vazia = lambda u: u == dt.CRSFN_ANO % 2026  # noqa: E731
+        for hoje, falha in (("2026-01-02", False), ("2026-07-01", True)):
+            c = self.c(self.todos()[:3])
+            c.hoje, c.rede = hoje, Rede([(vazia, ok("<html>x</html>"))] + self.rotas())
+            s, _ = self.rodar(c)
+            self.assertEqual(s["fontes"]["crsfn"]["status"] == "falha", falha, s["fontes"]["crsfn"])
 
     def nada(self):
         return self.c(self.todos())

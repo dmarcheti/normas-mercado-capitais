@@ -11,7 +11,7 @@ Norma: [cvm/resolucoes/0048.md](../../normas/cvm/resolucoes/0048.md) (texto vige
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
-| art. 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 3º
 
@@ -25,7 +25,7 @@ Norma: [cvm/resolucoes/0048.md](../../normas/cvm/resolucoes/0048.md) (texto vige
 | art. 3º | decisao-colegiado | 19957.006191/2025-17 | 2025-09-09 | nao-provido | cvm-col-20250909-d3348 | fichas/colegiado/2025-09.md |
 | art. 3º | decisao-colegiado | 19957.003749/2024-13 | 2025-09-23 | nao-provido | cvm-col-20250923-d3357 | fichas/colegiado/2025-09.md |
 | art. 3º | decisao-colegiado | 19957.003343/2025-11 | 2026-03-24 | parcial | cvm-col-20260324-d3438 | fichas/colegiado/2026-01.md |
-| art. 3º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 3º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 | art. 3º, inciso I | decisao-colegiado | 19957.004478/2018-75 | 2022-05-10 | parcial | cvm-col-20220510-d1339 | fichas/colegiado/2022-07.md |
 | art. 3º, inciso I | decisao-colegiado | 19957.013283/2024-64 | 2025-09-02 | nao-provido | cvm-col-20250902-d3302 | fichas/colegiado/2025-09.md |
 | art. 3º, inciso I | decisao-colegiado | 19957.000952/2023-57 | 2026-05-06 | nao-provido | cvm-col-20260506-d3518 | fichas/colegiado/2026-02.md |
@@ -35,7 +35,7 @@ Norma: [cvm/resolucoes/0048.md](../../normas/cvm/resolucoes/0048.md) (texto vige
 | art. 3º, inciso III | decisao-colegiado | 19957.013283/2024-64 | 2025-09-02 | nao-provido | cvm-col-20250902-d3302 | fichas/colegiado/2025-09.md |
 | art. 3º, inciso III | decisao-colegiado | 19957.006682/2025-50 | 2025-09-23 | conhecimento | cvm-col-20250923-d3320 | fichas/colegiado/2025-09.md |
 | art. 3º, inciso III | decisao-colegiado | 19957.000952/2023-57 | 2026-05-06 | nao-provido | cvm-col-20260506-d3518 | fichas/colegiado/2026-02.md |
-| art. 3º, inciso III | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 3º, inciso III | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
 
 ## art. 5º
 
