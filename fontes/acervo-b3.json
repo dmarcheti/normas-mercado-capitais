@@ -127,6 +127,33 @@
    "chave": "glossario do balcao b3"
   },
   {
+   "url": "https://www.b3.com.br/data/files/D6/52/42/8A/E16E1A108E6A2C1AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marca",
+    "GLOSSÁRIO DAS NORMAS DO BALCÃO B3 - Sem Marcas"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/central-depositaria.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/distribuicao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/garantias-bilaterais.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/negociacao.htm",
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/registro-e-liquidacao.htm"
+   ],
+   "http": 200,
+   "bytes": 697814,
+   "last_modified": "Mon, 16 Nov 2026 20:48:53 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Glossario do Balcao B3 - 16112026 - sem marcas.pdf",
+   "titulo": "Glossário das Normas do Balcão B3",
+   "chave": "glossario do balcao b3"
+  },
+  {
    "url": "https://www.b3.com.br/data/files/2F/A2/FC/A9/34E50A105BF9020AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2031082026%20-%20sem%20marcas.pdf",
    "arquivo": "Glossario do Balcao B3 - 31082026 - sem marcas.pdf",
    "rotulos": [
@@ -299,6 +326,27 @@
    "categoria": "acesso",
    "entra": true,
    "motivo": "regulamento, manual de normas ou procedimento",
+   "titulo": "Manual de Normas de Direito de Acesso do Balcão B3",
+   "chave": "manual de normas de direito de acesso"
+  },
+  {
+   "url": "https://www.b3.com.br/data/files/F1/52/5E/7A/E16E1A108E6A2C1AAC094EA8/Manual%20de%20Normas%20de%20Direito%20de%20Acesso%20-%2016112026%20-%20sem%20marcas.pdf",
+   "arquivo": "Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
+   "rotulos": [
+    "MANUAL DE NORMAS DE DIREITO DE ACESSO DO BALCÃO B3 - Sem Marca (.PDF, 763KB)"
+   ],
+   "paginas": [
+    "https://www.b3.com.br/pt_br/regulacao/estrutura-normativa/regulamentos-e-manuais/acesso.htm"
+   ],
+   "http": 200,
+   "bytes": 706910,
+   "last_modified": "Mon, 16 Nov 2026 20:48:53 GMT",
+   "marcas": "sem",
+   "data_nome": "2026-11-16",
+   "formato": "pdf",
+   "categoria": "acesso",
+   "entra": false,
+   "motivo": "versão anterior ou cópia de Manual de Normas de Direito de Acesso - 16112026 - sem marcas.pdf",
    "titulo": "Manual de Normas de Direito de Acesso do Balcão B3",
    "chave": "manual de normas de direito de acesso"
   },
