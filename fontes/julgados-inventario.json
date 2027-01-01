@@ -123245,5 +123245,133 @@
   "processo": "19957.021543/2024-75",
   "data": "2026-11-12",
   "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-017563-2025-22",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.017563/2025-22",
+  "data": "2026-11-12",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multa-no-valor-total-de-r-3-7-milhoes-a-fbs-markets-inc-e-mitsui-markets-limited"
+ },
+ {
+  "id": "cvm-pas-19957-002545-2023-84",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.002545/2023-84",
+  "data": "2026-11-18",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-mais-de-r-1-5-milhao-acusados-em-processo-de-irregularidades-relacionadas-aos-registros-contabeis-da-blue-tech-solutions-eqi-s-a"
+ },
+ {
+  "id": "cvm-pas-19957-011252-2025-50",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.011252/2025-50",
+  "data": "2026-11-18",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-mais-de-r-1-5-milhao-acusados-em-processo-de-irregularidades-relacionadas-aos-registros-contabeis-da-blue-tech-solutions-eqi-s-a"
+ },
+ {
+  "id": "cvm-col-20260721-d3525",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.011561/2025-20",
+  "data": "2026-07-21",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260721_R1/20260721_D3525.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3193",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.001404/2024-25",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3193.html"
+ },
+ {
+  "id": "cvm-col-20261103-d3568",
+  "tipo": "decisao-colegiado",
+  "classe": "dispensa",
+  "processo": "175/2022; 19957.015127/2025-19",
+  "data": "2026-11-03",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20261103_R1/20261103_D3568.html"
+ },
+ {
+  "id": "cvm-pas-19957-014207-2022-12",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.014207/2022-12",
+  "data": "2026-12-15",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3101341&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-col-20251125-d3301",
+  "tipo": "termo-compromisso",
+  "classe": "",
+  "processo": "19957.003286/2024-90",
+  "data": "2025-11-25",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2025/20251125_R1/20251125_D3301.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3130",
+  "tipo": "decisao-colegiado",
+  "classe": "reconsideracao",
+  "processo": "19957.000294/2024-84",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3130.html"
+ },
+ {
+  "id": "cvm-col-20260804-d3554",
+  "tipo": "decisao-colegiado",
+  "classe": "recurso",
+  "processo": "19957.012291/2022-21",
+  "data": "2026-08-04",
+  "url": "https://conteudo.cvm.gov.br/decisoes/2026/20260804_R1/20260804_D3554.html"
+ },
+ {
+  "id": "cvm-pas-19957-006202-2025-51",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.006202/2025-51",
+  "data": "2026-12-21",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3111153&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-007218-2020-76",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.007218/2020-76",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3112691&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-007581-2020-91",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.007581/2020-91",
+  "data": "2026-12-30",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3115571&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-008474-2025-95",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.008474/2025-95",
+  "data": "2026-12-30",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3115547&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-010747-2019-13",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.010747/2019-13",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3113215&id_orgao_publicacao=0"
+ },
+ {
+  "id": "cvm-pas-19957-010958-2018-75",
+  "tipo": "pas",
+  "classe": "",
+  "processo": "19957.010958/2018-75",
+  "data": "2026-12-22",
+  "url": "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3111535&id_orgao_publicacao=0"
  }
 ]
