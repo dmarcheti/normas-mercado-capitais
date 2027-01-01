@@ -480,6 +480,16 @@ class TestClasses(Base):
         self.assertEqual([(d["url"], d["entra"]) for d in docs], [(URL_B3_NOVO, True)])
         self.assertNotIn("texto_vigente.py", [c[0] for c in self.sim.chamadas])
 
+    def test_i_b3_mesmo_arquivo_em_dois_enderecos_vira_copia(self):
+        # a B3 liga o mesmo PDF por dois endereços; trocar um pelo outro geraria aviso a cada rodada
+        it = self.i_b3(1000, anterior=URL_B3_VELHO)
+        self.rotas[URL_B3_VELHO] = ok(b"%PDF", {"content-length": "1000"})
+        _, r = self.um([it])
+        self.assertEqual(r["estado"], "sem-mudanca")
+        docs = ler(self.raiz, "fontes/acervo-b3.json")["documentos"]
+        self.assertEqual([(d["url"], d["entra"]) for d in docs], [(URL_B3_VELHO, True), (URL_B3_NOVO, False)])
+        self.assertIn("cópia de", docs[1]["motivo"])
+
     def test_i_b3_mesma_url_com_conteudo_novo_troca_o_pdf_do_cache(self):
         velho = os.path.join(self.raiz, at.tv._cache_pdf(URL_B3_VELHO, at.tv.CACHE_PDF["b3"]))
         os.makedirs(os.path.dirname(velho), exist_ok=True)

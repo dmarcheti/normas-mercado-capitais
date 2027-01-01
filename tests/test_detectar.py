@@ -493,6 +493,14 @@ class TestPAS(Cenarios, unittest.TestCase):
                 '<h2 class="titulo"><a href="%s">CVM julga caso</a></h2><span class="data">20/10/2026</span>'
                 '</div></li></ul></body></html>' % (sub, url))
 
+    def test_busca_de_noticias_vazia_gera_aviso_e_os_extratos_seguem(self):
+        # em 2026-12-10 a CVM passou a montar a lista por JavaScript: a página responde 200 sem notícia
+        c = ctx([(jn.URL_BUSCA, ok("<html><body>Resultados da pesquisa: Carregando</body></html>")),
+                 ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
+        s, _ = self.rodar(c)
+        self.assertEqual(s["fontes"]["pas"]["status"], "ok")
+        self.assertIn("busca de notícias da CVM sem nenhum resultado", s["fontes"]["pas"]["motivo"])
+
     def test_noticia_nao_lida_vira_j_com_leitura_falhou(self):
         url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/caso-b"
         c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.busca_com(url))),

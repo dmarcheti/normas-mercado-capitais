@@ -809,9 +809,14 @@ def aplicar_i(amb, it, r, guarda):
     if b3:
         registro["data_nome"] = ib3.data_do_nome(arquivo)
     if not mesma_url and tam and velho.get("bytes") and tam == velho["bytes"]:
-        velho.update(registro)
-        det.gravar_json(cam, acervo)
         r["estado"], r["motivo"] = "sem-mudanca", "só troca de URL (tamanho igual): registro atualizado"
+        if b3 and det.head_com_tamanho(amb.rede, velho["url"]).status == 200:
+            # os dois endereços respondem: o novo entra como cópia, senão o aviso voltaria a cada rodada
+            docs.insert(pos + 1, dict(velho, **dict(registro, entra=False, motivo="versão anterior ou cópia de %s" % arquivo)))
+            r["motivo"] = "mesmo arquivo em outro endereço: registrado como cópia"
+        else:
+            velho.update(registro)
+        det.gravar_json(cam, acervo)
         return r
     if mesma_url:
         guardar_pdf_antigo(amb, "b3" if b3 else "anbima", it["url"], velho.get("last_modified"))
