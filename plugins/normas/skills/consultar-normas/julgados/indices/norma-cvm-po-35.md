@@ -11,7 +11,7 @@ Norma: [cvm/pareceres-orientacao/0035.md](../../normas/cvm/pareceres-orientacao/
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.012499/2026-74 | 2026-07-28 | deferido | cvm-col-20260728-d3586 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.012499/2026-74 | 2026-07-28 | deferido | cvm-col-20260728-d3586 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.009067/2025-03 | 2025-08-04 | indeferido | cvm-col-20250804-d3331 | fichas/colegiado/2025-07.md |
 | decisao-colegiado | 19957.007766/2025-19; 19957.008161/2025-37 | 2025-07-11 | deferido | cvm-col-20250711-d3311 | fichas/colegiado/2025-06.md |
 | decisao-colegiado | 19957.006603/2025-19; 19957.006664/2025-78 | 2025-06-16 | deferido | cvm-col-20250616-d3297 | fichas/colegiado/2025-05.md |

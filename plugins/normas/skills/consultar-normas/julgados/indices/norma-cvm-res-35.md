@@ -40,12 +40,18 @@ Norma: [cvm/resolucoes/0035.md](../../normas/cvm/resolucoes/0035.md) (texto vige
 | art. 5º, inciso I | decisao-colegiado | 19957.011889/2022-01 | 2023-09-19 | deferido | cvm-col-20230919-d2923 | fichas/colegiado/2023-10.md |
 | art. 5º, inciso II | decisao-colegiado | 19957.011889/2022-01 | 2023-09-19 | deferido | cvm-col-20230919-d2923 | fichas/colegiado/2023-10.md |
 | art. 5º, § 6º | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
+| art. 5º, § 6º | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 5º, § 6º, inciso I | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 5º, § 6º, inciso I, alínea a | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
 | art. 5º, § 6º, inciso I, alínea b | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
 | art. 5º, § 6º, inciso II | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
+| art. 5º, § 6º, inciso II | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 5º, § 6º, inciso II, alínea a | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
 | art. 5º, § 6º, inciso III | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
+| art. 5º, § 6º, inciso III | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
+| art. 5º, § 6º, inciso IV | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 5º, § 6º, inciso V | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
+| art. 5º, § 6º, inciso V | termo-compromisso | 19957.009090/2025-90 | 2026-06-30 | aceito | cvm-col-20260630-d3544 | fichas/tc/2026-02.md |
 | art. 5º, § 6º, inciso V, alínea a | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
 | art. 5º, § 6º, inciso V, alínea b | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |
 | art. 5º, § 6º, inciso V, alínea c | termo-compromisso | 19957.014625/2023-82 | 2025-01-28 | aceito | cvm-col-20250128-d3205 | fichas/tc/2025-01.md |

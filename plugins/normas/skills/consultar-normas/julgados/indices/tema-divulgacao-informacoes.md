@@ -7,48 +7,53 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 1233 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1238 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 48 |
-| 2025 | 65 |
-| 2024 | 96 |
-| 2023 | 134 |
-| 2022 | 171 |
-| 2021 | 207 |
-| 2020 | 244 |
-| 2019 | 275 |
-| 2018 | 311 |
-| 2017 | 358 |
-| 2016 | 409 |
-| 2015 | 457 |
-| 2014 | 501 |
-| 2013 | 553 |
-| 2012 | 624 |
-| 2011 | 685 |
-| 2010 | 734 |
-| 2009 | 822 |
-| 2008 | 902 |
-| 2007 | 980 |
-| 2006 | 1033 |
-| 2005 | 1092 |
-| 2004 | 1112 |
-| 2003 | 1130 |
-| 2002 | 1155 |
-| 2001 | 1181 |
-| 2000 | 1187 |
-| 1999 | 1209 |
-| 1998 | 1226 |
-| 1997 | 1228 |
-| 1996 | 1230 |
+| 2025 | 70 |
+| 2024 | 101 |
+| 2023 | 139 |
+| 2022 | 176 |
+| 2021 | 212 |
+| 2020 | 249 |
+| 2019 | 280 |
+| 2018 | 316 |
+| 2017 | 363 |
+| 2016 | 414 |
+| 2015 | 462 |
+| 2014 | 506 |
+| 2013 | 558 |
+| 2012 | 629 |
+| 2011 | 690 |
+| 2010 | 739 |
+| 2009 | 827 |
+| 2008 | 907 |
+| 2007 | 985 |
+| 2006 | 1038 |
+| 2005 | 1097 |
+| 2004 | 1117 |
+| 2003 | 1135 |
+| 2002 | 1160 |
+| 2001 | 1186 |
+| 2000 | 1192 |
+| 1999 | 1214 |
+| 1998 | 1231 |
+| 1997 | 1233 |
+| 1996 | 1235 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| decisao-colegiado | 19957.018203/2026-29 | 2026-11-16 | deferido | O Colegiado aprovou, acompanhando a SEP, a prorrogação excepcional por até 2 dias do prazo de entrega dos ITR do terceiro trimestre de 2026… | cvm-col-20261116-d3662 | fichas/colegiado/2026-04.md |
+| termo-compromisso | 19957.006870/2026-69 | 2026-11-03 | rejeitado | O Colegiado rejeitou proposta de termo de compromisso de acionista de companhia aberta, por não divulgar tempestivamente alterações de… | cvm-col-20261103-d3651 | fichas/tc/2026-03.md |
+| pas | 19957.002327/2025-10 | 2026-10-27 | parcial | Apurar o descumprimento, pelos administradores da Auzza Securitizadora S.A., das obrigações de elaboração e envio de informações periódicas… | cvm-pas-19957-002327-2025-10 | fichas/pas/2026-07.md |
+| pas | 19957.001432/2026-12 | 2026-10-27 | condenacao | Apurar responsabilidade pelo envio intempestivo da comunicação prevista no art. 12 da Resolução CVM nº 44/2021, relativa à aquisição de… | cvm-pas-19957-001432-2026-12 | fichas/pas/2026-06.md |
 | pas | 19957.011231/2025-34 | 2026-10-02 | — | PAS, rito simplificado, contra diretores de companhia aberta por não elaborar as demonstrações financeiras de 2024 e os ITR de 1º e 2º… | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
 | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. ATRASO E NÃO ENTREGA DE INFORMAÇÕES PERIÓDICAS OBRIGATÓRIAS DE FUNDOS DE INVESTIMENTO. A… | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | pas | 19957.001811/2025-13 | 2026-09-08 | condenacao | Apurar a responsabilidade de [pessoa física], na qualidade de ex-Diretora de Relações com Investidores da Ybirá Capital S.A., por infração… | cvm-pas-19957-001811-2025-13 | fichas/pas/2026-04.md |
 | pas | 19957.003612/2020-35 | 2026-07-28 | absolvicao | Apuração de eventuais irregularidades relacionadas à divulgação de informações por parte do IRB - BRASIL RESSEGUROS S.A. ("IRBR3") e seus… | cvm-pas-19957-003612-2020-35 | fichas/pas/2026-02.md |
+| termo-compromisso | 19957.015128/2025-63 | 2026-07-21 | aceito | O Colegiado aceitou proposta conjunta de termo de compromisso de dois diretores de companhia aberta, por não divulgar adequadamente, no… | cvm-col-20260721-d3574 | fichas/tc/2026-02.md |
 | pas | 19957.011363/2024-85 | 2026-07-14 | parcial | Apurar a responsabilidade de administradores da Fertilizantes Heringer S.A. pela divulgação de informações incompletas ou inconsistentes ao… | cvm-pas-19957-011363-2024-85 | fichas/pas/2026-02.md |
 | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | Apurar a responsabilidade de administradores da Ammo Varejo S.A. por deixarem de elaborar e enviar tempestivamente informações periódicas… | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | O Colegiado aceitou proposta conjunta de dois diretores da Braskem, nos termos ajustados pelo Comitê: R$ 510.000,00 e R$ 255.000,00… | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |

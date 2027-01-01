@@ -7,6 +7,18 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 Norma: [cvm/resolucoes/0020.md](../../normas/cvm/resolucoes/0020.md) (texto vigente hoje; o julgado aplicou a redação da época).
 
+## art. 1º
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 1º | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-04.md |
+
+## art. 4º
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| art. 4º | decisao-colegiado | 19957.016724/2025-61 | 2026-08-04 | outro | cvm-col-20260804-d3431 | fichas/colegiado/2026-04.md |
+
 ## art. 20
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |

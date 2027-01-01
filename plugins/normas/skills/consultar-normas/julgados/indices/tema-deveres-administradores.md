@@ -7,43 +7,45 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 677 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 679 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 51 |
-| 2024 | 65 |
-| 2023 | 82 |
-| 2022 | 115 |
-| 2021 | 142 |
-| 2020 | 161 |
-| 2019 | 196 |
-| 2018 | 227 |
-| 2017 | 277 |
-| 2016 | 318 |
-| 2015 | 349 |
-| 2014 | 378 |
-| 2013 | 403 |
-| 2012 | 432 |
-| 2011 | 447 |
-| 2010 | 462 |
-| 2009 | 486 |
-| 2008 | 516 |
-| 2007 | 538 |
-| 2006 | 556 |
-| 2005 | 579 |
-| 2004 | 600 |
-| 2003 | 620 |
-| 2002 | 648 |
-| 2001 | 659 |
-| 2000 | 667 |
-| 1998 | 673 |
-| 1997 | 674 |
-| 1996 | 675 |
+| 2025 | 53 |
+| 2024 | 67 |
+| 2023 | 84 |
+| 2022 | 117 |
+| 2021 | 144 |
+| 2020 | 163 |
+| 2019 | 198 |
+| 2018 | 229 |
+| 2017 | 279 |
+| 2016 | 320 |
+| 2015 | 351 |
+| 2014 | 380 |
+| 2013 | 405 |
+| 2012 | 434 |
+| 2011 | 449 |
+| 2010 | 464 |
+| 2009 | 488 |
+| 2008 | 518 |
+| 2007 | 540 |
+| 2006 | 558 |
+| 2005 | 581 |
+| 2004 | 602 |
+| 2003 | 622 |
+| 2002 | 650 |
+| 2001 | 661 |
+| 2000 | 669 |
+| 1998 | 675 |
+| 1997 | 676 |
+| 1996 | 677 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| pas | 19957.011024/2019-31 | 2026-10-27 | parcial | Apurar o possível descumprimento de deveres fiduciários por administradores da Petrobras S.A., quando da aquisição da Refinaria de… | cvm-pas-19957-011024-2019-31 | fichas/pas/2026-07.md |
+| termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | O Colegiado aceitou proposta de termo de compromisso de membro do conselho de administração e presidente do comitê de auditoria de… | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.002545/2023-84 | 2026-05-12 | rejeitado | O Colegiado, acompanhando o Comitê, rejeitou proposta de termo de compromisso apresentada por um administrador: R$ 15.000,00 e cinco anos… | cvm-col-20260512-d3391 | fichas/tc/2026-01.md |
 | acordao-crsfn | 19957.013476/2024-15 | 2026-04-08 | outro | EMBARGOS DE DECLARAÇÃO. CVM. ALEGAÇÃO DE OMISSÕES E CONTRADIÇÃO NO ACÓRDÃO CRSFN 167/2025. Inexistência de incongruência entre os… | crsfn-19957-013476-2024-15-2 | fichas/crsfn/2026-02.md |
 | acordao-crsfn | 19957.004415/2016-57 | 2026-04-08 | condenacao | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE VALORES MOBILIÁRIOS. COMPANHIA ABERTA. DEVERES FIDUCIÁRIOS DOS ADMINISTRADORES. DEVER DE… | crsfn-10372-100149-2023-18 | fichas/crsfn/2026-02.md |

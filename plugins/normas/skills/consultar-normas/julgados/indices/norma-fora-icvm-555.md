@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 1111 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1113 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 1º (28); art. 2º (47); art. 5º (63); art. 7º (70); art. 7º-A (76); art. 7º-B (83); art. 8º (89)
 art. 10 (95); art. 13 (101); art. 15 (110); art. 16 (116); art. 17 (123); art. 27 (129); art. 37 (135)
@@ -17,13 +17,13 @@ art. 39 (141); art. 40 (148); art. 41 (154); art. 44 (160); art. 45 (171); art. 
 art. 59 (195); art. 60 (318); art. 65 (326); art. 66 (332); art. 69 (350); art. 71 (357); art. 72 (364)
 art. 73 (370); art. 76 (376); art. 78 (384); art. 79 (396); art. 80 (412); art. 81 (420); art. 82 (426)
 art. 83 (433); art. 84 (439); art. 85 (449); art. 86 (459); art. 87 (465); art. 88 (471); art. 89 (478)
-art. 90 (486); art. 91 (534); art. 92 (551); art. 93 (648); art. 94 (654); art. 95 (660); art. 98 (669)
-art. 101 (676); art. 102 (685); art. 103 (704); art. 104 (712); art. 105 (730); art. 107 (738); art. 110 (746)
-art. 111 (754); art. 112 (760); art. 115 (766); art. 117 (777); art. 118 (786); art. 119 (792); art. 120 (802)
-art. 121 (808); art. 122 (814); art. 125 (827); art. 126 (834); art. 129 (840); art. 130 (849); art. 131 (857)
-art. 132 (863); art. 134 (869); art. 135 (879); art. 138 (885); art. 139 (891); art. 140 (898); art. 141 (906)
-art. 142 (931); art. 143 (1002); art. 151 (1011); art. 152 (1017); art. 156 (1023); art. 157 (1029)
-art. 177 (1035); Citada sem dispositivo identificado (1041)
+art. 90 (486); art. 91 (534); art. 92 (551); art. 93 (649); art. 94 (655); art. 95 (661); art. 98 (670)
+art. 101 (677); art. 102 (686); art. 103 (705); art. 104 (713); art. 105 (731); art. 107 (739); art. 110 (747)
+art. 111 (755); art. 112 (761); art. 115 (767); art. 117 (778); art. 118 (787); art. 119 (793); art. 120 (803)
+art. 121 (809); art. 122 (815); art. 125 (828); art. 126 (835); art. 129 (841); art. 130 (850); art. 131 (858)
+art. 132 (864); art. 134 (870); art. 135 (880); art. 138 (886); art. 139 (892); art. 140 (899); art. 141 (907)
+art. 142 (933); art. 143 (1004); art. 151 (1013); art. 152 (1019); art. 156 (1025); art. 157 (1031)
+art. 177 (1037); Citada sem dispositivo identificado (1043)
 
 ## art. 1º
 
@@ -619,6 +619,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 92, inciso I | termo-compromisso | 19957.002600/2020-93 | 2025-06-03 | rejeitado | cvm-col-20250603-d3224 | fichas/tc/2025-03.md |
 | art. 92, inciso I | termo-compromisso | 19957.003570/2020-32 | 2025-06-10 | rejeitado | cvm-col-20250610-d3289 | fichas/tc/2025-03.md |
 | art. 92, inciso I | decisao-colegiado | 19957.008240/2024-67 | 2025-06-17 | nao-provido | cvm-col-20250617-d3251 | fichas/colegiado/2025-05.md |
+| art. 92, inciso I | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 92, inciso I | pas | 19957.001921/2020-71 | 2022-11-08 | parcial | cvm-pas-19957-001921-2020-71 | fichas/pas/2022-11.md |
 | art. 92, inciso I | pas | 19957.002899/2020-86 | 2022-11-29 | condenacao | cvm-pas-19957-002899-2020-86 | fichas/pas/2022-11.md |
 | art. 92, inciso I | pas | 19957.008901/2016-44 | 2022-05-17 | condenacao | cvm-pas-19957-008901-2016-44 | fichas/pas/2022-05.md |
@@ -921,6 +922,7 @@ art. 177 (1035); Citada sem dispositivo identificado (1041)
 | art. 141, inciso XIII | termo-compromisso | 19957.008514/2019-51 | 2021-02-18 | aceito | cvm-col-20210218-d2063 | fichas/tc/2021-01.md |
 | art. 141, inciso XIII | termo-compromisso | 19957.004381/2021-68 | 2022-07-26 | rejeitado | cvm-col-20220726-d2479 | fichas/tc/2022-03.md |
 | art. 141, inciso XIII | termo-compromisso | 19957.004982/2021-71 | 2023-02-07 | rejeitado | cvm-col-20230207-d2567 | fichas/tc/2023-02.md |
+| art. 141, inciso XIII | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | art. 141, inciso XIII | pas | 19957.002899/2020-86 | 2022-11-29 | condenacao | cvm-pas-19957-002899-2020-86 | fichas/pas/2022-11.md |
 | art. 141, inciso XIII | pas | 19957.004318/2021-21 | 2023-12-06 | parcial | cvm-pas-19957-004318-2021-21 | fichas/pas/2023-16.md |
 | art. 141, inciso XIII | pas | 19957.005213/2021-90 | 2024-08-06 | condenacao | cvm-pas-19957-005213-2021-90 | fichas/pas/2024-11.md |

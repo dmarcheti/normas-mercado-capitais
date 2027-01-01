@@ -9,32 +9,32 @@ Norma: [cvm/resolucoes/0044.md](../../normas/cvm/resolucoes/0044.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 533 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 2º | 39 |
 | art. 3º | 90 |
-| art. 4º | 148 |
-| art. 5º | 164 |
-| art. 6º | 173 |
-| art. 8º | 231 |
-| art. 11 | 248 |
-| art. 12 | 269 |
-| art. 13 | 291 |
-| art. 14 | 358 |
-| art. 15 | 404 |
-| art. 16 | 410 |
-| art. 18 | 421 |
-| art. 19 | 427 |
-| art. 27 | 448 |
-| art. 28 | 454 |
-| art. 44 | 461 |
-| art. 45 | 467 |
-| art. 49 | 473 |
-| art. 66 | 479 |
-| art. 83 | 485 |
-| Citada sem dispositivo identificado | 498 |
+| art. 4º | 149 |
+| art. 5º | 165 |
+| art. 6º | 174 |
+| art. 8º | 232 |
+| art. 11 | 249 |
+| art. 12 | 270 |
+| art. 13 | 295 |
+| art. 14 | 362 |
+| art. 15 | 408 |
+| art. 16 | 414 |
+| art. 18 | 425 |
+| art. 19 | 431 |
+| art. 27 | 452 |
+| art. 28 | 458 |
+| art. 44 | 465 |
+| art. 45 | 471 |
+| art. 49 | 477 |
+| art. 66 | 483 |
+| art. 83 | 489 |
+| Citada sem dispositivo identificado | 502 |
 
 ## art. 2º
 
@@ -127,6 +127,7 @@ Este subíndice tem 533 linhas e uma leitura única é cortada em silêncio pert
 | art. 3º | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
 | art. 3º | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
 | art. 3º | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
+| art. 3º | decisao-colegiado | 19957.007380/2026-80 | 2026-07-14 | — | cvm-col-20260714-d3567 | fichas/colegiado/2026-03.md |
 | art. 3º | pas | 19957.005390/2017-90 | 2023-10-31 | parcial | cvm-pas-19957-005390-2017-90 | fichas/pas/2023-13.md |
 | art. 3º | pas | 19957.009010/2021-72 | 2023-08-15 | condenacao | cvm-pas-19957-009010-2021-72 | fichas/pas/2023-09.md |
 | art. 3º | pas | 19957.003980/2023-26 | 2024-12-03 | parcial | cvm-pas-19957-003980-2023-26 | fichas/pas/2024-20.md |
@@ -277,14 +278,17 @@ Este subíndice tem 533 linhas e uma leitura única é cortada em silêncio pert
 | art. 12 | decisao-colegiado | 19957.002328/2025-56 | 2025-08-12 | nao-provido | cvm-col-20250812-d3324 | fichas/colegiado/2025-08.md |
 | art. 12 | termo-compromisso | 19957.018146/2024-16 | 2025-08-12 | rejeitado | cvm-col-20250812-d3326 | fichas/tc/2025-04.md |
 | art. 12 | decisao-colegiado | 19957.001127/2025-31 | 2025-12-09 | nao-provido | cvm-col-20251209-d3360 | fichas/colegiado/2025-12.md |
-| art. 12 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 12 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
+| art. 12 | termo-compromisso | 19957.006870/2026-69 | 2026-11-03 | rejeitado | cvm-col-20261103-d3651 | fichas/tc/2026-03.md |
 | art. 12 | pas | 19957.005866/2018-73 | 2022-12-16 | parcial | cvm-pas-19957-005866-2018-73 | fichas/pas/2022-13.md |
 | art. 12 | pas | 19957.009010/2021-72 | 2023-08-15 | condenacao | cvm-pas-19957-009010-2021-72 | fichas/pas/2023-09.md |
+| art. 12 | pas | 19957.001432/2026-12 | 2026-10-27 | condenacao | cvm-pas-19957-001432-2026-12 | fichas/pas/2026-06.md |
 | art. 12, inciso II | termo-compromisso | 19957.003174/2024-39 | 2025-04-29 | — | cvm-col-20250429-d3255 | fichas/tc/2025-02.md |
 | art. 12, inciso II | termo-compromisso | 19957.003174/2024-39 | 2025-05-06 | rejeitado | cvm-col-20250506-d3255 | fichas/tc/2025-02.md |
 | art. 12, inciso II | termo-compromisso | 19957.018146/2024-16 | 2025-08-12 | rejeitado | cvm-col-20250812-d3326 | fichas/tc/2025-04.md |
-| art. 12, § 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
-| art. 12, § 3º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-03.md |
+| art. 12, § 2º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
+| art. 12, § 3º | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
+| art. 12, § 4º | pas | 19957.001432/2026-12 | 2026-10-27 | condenacao | cvm-pas-19957-001432-2026-12 | fichas/pas/2026-06.md |
 | art. 12, § 5º | termo-compromisso | 19957.003174/2024-39 | 2025-04-29 | — | cvm-col-20250429-d3255 | fichas/tc/2025-02.md |
 | art. 12, § 5º | termo-compromisso | 19957.003174/2024-39 | 2025-05-06 | rejeitado | cvm-col-20250506-d3255 | fichas/tc/2025-02.md |
 

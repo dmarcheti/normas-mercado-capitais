@@ -5189,6 +5189,62 @@
     "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol249.docx"
    },
    "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
+  },
+  {
+   "numero": 254,
+   "titulo": "Resolução CVM 254",
+   "data": "2026-12-23",
+   "dou": "2026-12-24",
+   "ementa": "Altera o Anexo A à Resolução CVM nº 19, de 25 de fevereiro de 2021, para incluir exame de certificação no rol de exames reconhecidos para o exercício da atividade de consultoria de valores mobiliários.",
+   "no_estoque": false,
+   "situacao": "so-alteradora",
+   "revogada": "",
+   "alteradoras": [],
+   "consolidado": {},
+   "consolidado_em_partes": 0,
+   "ato": {
+    "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol254.pdf",
+    "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol254.docx"
+   },
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol254.html"
+  },
+  {
+   "numero": 250,
+   "titulo": "Resolução CVM 250",
+   "data": "2026-11-05",
+   "dou": "2026-11-09",
+   "ementa": "Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021.",
+   "no_estoque": false,
+   "situacao": "so-alteradora",
+   "revogada": "",
+   "alteradoras": [],
+   "consolidado": {},
+   "consolidado_em_partes": 0,
+   "ato": {
+    "htm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.htm",
+    "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol250.pdf",
+    "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.docx"
+   },
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+  },
+  {
+   "numero": 251,
+   "titulo": "Resolução CVM 251",
+   "data": "2026-11-05",
+   "dou": "2026-11-09",
+   "ementa": "Altera a Resolução CVM nº 9, de 27 de outubro de 2020.",
+   "no_estoque": false,
+   "situacao": "so-alteradora",
+   "revogada": "",
+   "alteradoras": [],
+   "consolidado": {},
+   "consolidado_em_partes": 0,
+   "ato": {
+    "htm": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol251.htm",
+    "pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol251.pdf",
+    "docx": "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol251.docx"
+   },
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html"
   }
  ],
  "instrucoes": [
@@ -20305,6 +20361,64 @@
    "ementa": "Pareceres de auditoria/Relatórios sem Revisão Limitada - Omissão de Ressalvas ou Redação Inadequada.",
    "url_pagina": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/snc/oc-snc-0296.html",
    "url_pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/snc/anexos/oc-snc-0296.pdf",
+   "url_pdf_origem": "pagina",
+   "cita": []
+  },
+  {
+   "titulo": "Ofício Circular CVM/SEP 08/26",
+   "data": "2026-11-25",
+   "superintendencia": "sep",
+   "slug": "oc-sep-0826",
+   "slug_cvm": "oc-sep-0826",
+   "id": "cvm-oc-sep-0826",
+   "descricao": "Grupo de Trabalho de Tokenização da CVM - 3º Encontro com o Mercado.",
+   "ementa": "Grupo de Trabalho de Tokenização da CVM - 3º Encontro com o Mercado.",
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0826.html",
+   "url_pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0826.pdf",
+   "url_pdf_origem": "pagina",
+   "cita": []
+  },
+  {
+   "titulo": "Ofício Circular CVM/SEP 07/26",
+   "data": "2026-11-16",
+   "superintendencia": "sep",
+   "slug": "oc-sep-0726",
+   "slug_cvm": "oc-sep-0726",
+   "id": "cvm-oc-sep-0726",
+   "descricao": "Prorrogação excepcional do prazo de apresentação do Formulário de Informações Trimestrais – ITR",
+   "ementa": "Prorrogação excepcional do prazo de apresentação do Formulário de Informações Trimestrais – ITR",
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sep/oc-sep-0726.html",
+   "url_pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sep/anexos/oc-sep-0726.pdf",
+   "url_pdf_origem": "pagina",
+   "cita": []
+  },
+  {
+   "titulo": "Ofício Circular Conjunto CVM/SNC/SSE/SIN N° 01/26",
+   "data": "2026-11-16",
+   "superintendencia": "sse-sin-snc",
+   "slug": "oc-snc-sse-sin-0126",
+   "slug_cvm": "oc-snc-sse-sin-0126",
+   "id": "cvm-oc-snc-sse-sin-0126",
+   "descricao": "Interpretação do art. 69 da Parte Geral da Resolução CVM nº 175 - demonstrações contábeis de fundos e classes em atividade há menos de 90 dias.",
+   "ementa": "Interpretação do art. 69 da Parte Geral da Resolução CVM nº 175 - demonstrações contábeis de fundos e classes em atividade há menos de 90 dias.",
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/sse-sin-snc/oc-snc-sse-sin-0126.html",
+   "url_pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/sse-sin-snc/anexos/ocsncssesin0126.pdf",
+   "url_pdf_origem": "pagina",
+   "cita": [
+    "Resolução 175"
+   ]
+  },
+  {
+   "titulo": "Ofício-Circular nº 1/2026/CVM/SOI",
+   "data": "2026-11-10",
+   "superintendencia": "soi",
+   "slug": "oc-soi-012026",
+   "slug_cvm": "oc-soi-012026",
+   "id": "cvm-oc-soi-012026",
+   "descricao": "Novo Sistema de Atendimento ao Cidadão (SAC-CVM) – orientações sobre o recebimento e o tratamento de demandas encaminhadas às Ouvidorias.",
+   "ementa": "Novo Sistema de Atendimento ao Cidadão (SAC-CVM) – orientações sobre o recebimento e o tratamento de demandas encaminhadas às Ouvidorias.",
+   "url_pagina": "https://conteudo.cvm.gov.br/legislacao/oficios-circulares/soi/oc-soi-012026.html",
+   "url_pdf": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/oficios-circulares/soi/anexos/ocsoi0126.pdf",
    "url_pdf_origem": "pagina",
    "cita": []
   }
