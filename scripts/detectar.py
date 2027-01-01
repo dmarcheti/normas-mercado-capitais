@@ -1053,7 +1053,7 @@ def pas(ctx, col, maximo_paginas=60):
                        "busca de notícias da CVM")
         html = r.texto()
         achados = jn.ler_busca(html)
-        if not achados and not inicio:
+        if not achados and not inicio and 'class="noticias"' not in html:  # lista vazia é outra coisa
             col.aviso("busca de notícias da CVM sem nenhum resultado: a página mudou? Só os extratos do SEI foram lidos")
         for it in achados:
             if jn.e_resultado(it):
