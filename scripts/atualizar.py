@@ -67,6 +67,7 @@ sys.path.insert(0, AQUI)
 
 import detectar as det  # noqa: E402
 import inventario_acervo as ia  # noqa: E402
+import inventario_b3 as ib3  # noqa: E402
 import inventario_bcb as ibcb  # noqa: E402
 import julgados_comum as jc  # noqa: E402
 import julgados_extracao as je  # noqa: E402
@@ -783,31 +784,57 @@ def aplicar_h(amb, it, r, guarda):
 
 
 def aplicar_i(amb, it, r, guarda):
+    """Versão nova de documento da ANBIMA ou da B3. Cada acervo marca a versão que vale de um jeito:
+    `situacao` "vigente" na ANBIMA, `entra` true na B3. Sem `anterior`, o PDF mudou na mesma URL."""
     d = it.get("dados") or {}
-    cam = amb.p("fontes", "acervo-anbima.json")
-    anb = ler_json(cam)
-    pos = next((k for k, x in enumerate(anb["documentos"])
-                if x.get("situacao") == "vigente" and x.get("url") == d.get("anterior")), None)
+    b3 = it.get("fonte") == "b3" or it["id"].startswith("b3-")
+    nome = "acervo-b3.json" if b3 else "acervo-anbima.json"
+    cam = amb.p("fontes", nome)
+    acervo = ler_json(cam)
+    docs = acervo["documentos"]
+    mesma_url = not d.get("anterior") or d["anterior"] == it["url"]
+    procurada = it["url"] if mesma_url else d["anterior"]
+    pos = next((k for k, x in enumerate(docs) if x.get("url") == procurada
+                and (x.get("entra") is True if b3 else x.get("situacao") == "vigente")), None)
     if pos is None:
-        return para_diogo(r, "documento vigente anterior não achado em acervo-anbima.json")
-    velho = anb["documentos"][pos]
+        return para_diogo(r, "documento vigente anterior não achado em %s" % nome)
+    velho = docs[pos]
     h = det.head_com_tamanho(amb.rede, it["url"])
     if h.status != 200:
         return para_diogo(r, "HEAD do PDF novo: HTTP %s %s" % (h.status, h.erro))
     tam, lm = int(h.cab.get("content-length") or 0), h.cab.get("last-modified") or ""
-    if tam and velho.get("bytes") and tam == velho["bytes"]:
-        velho.update({"url": it["url"], "arquivo": d.get("arquivo") or velho.get("arquivo"),
-                      "bytes": tam, "last_modified": lm})
-        det.gravar_json(cam, anb)
+    arquivo = d.get("arquivo") or velho.get("arquivo")
+    registro = {"url": it["url"], "arquivo": arquivo, "bytes": tam, "last_modified": lm}
+    if b3:
+        registro["data_nome"] = ib3.data_do_nome(arquivo)
+    if not mesma_url and tam and velho.get("bytes") and tam == velho["bytes"]:
+        velho.update(registro)
+        det.gravar_json(cam, acervo)
         r["estado"], r["motivo"] = "sem-mudanca", "só troca de URL (tamanho igual): registro atualizado"
         return r
-    novo = dict(velho, url=it["url"], arquivo=d.get("arquivo") or velho.get("arquivo"),
-                vigente_desde=it.get("data") or None, bytes=tam, last_modified=lm)
-    velho["situacao"] = "anterior"
-    anb["documentos"].insert(pos, novo)
-    det.gravar_json(cam, anb)
+    if mesma_url:
+        guardar_pdf_antigo(amb, "b3" if b3 else "anbima", it["url"], velho.get("last_modified"))
+        velho.update(registro)
+    else:
+        novo = dict(velho, **registro)
+        if b3:
+            velho["entra"], velho["motivo"] = False, "versão anterior ou cópia de %s" % arquivo
+        else:
+            novo["vigente_desde"] = it.get("data") or None
+            velho["situacao"] = "anterior"
+        docs.insert(pos, novo)
+    det.gravar_json(cam, acervo)
     converter_e_aceitar(amb, r, guarda, 5, it["id"])
     return r
+
+
+def guardar_pdf_antigo(amb, orgao, url, last_modified):
+    """O cache padrão do texto_vigente usa a URL como nome: com o PDF trocado na mesma URL, a próxima
+    conversão à mão leria o antigo."""
+    cam = amb.p(tv._cache_pdf(url, tv.CACHE_PDF[orgao]))
+    if os.path.exists(cam):
+        marca = det.data_lm(last_modified) or "sem-data"
+        os.replace(cam, "%s-anterior-%s.pdf" % (cam[:-len(".pdf")], marca))
 
 
 # ---------------------------------------------------------------- julgados
