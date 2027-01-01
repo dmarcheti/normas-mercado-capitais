@@ -3,7 +3,7 @@ id: b3-manual-de-procedimentos-operacionais-da-camara-b3
 orgao: b3
 tipo: manual
 numero:
-data: 2026-10-26
+data: 2026-11-10
 publicacao_dou:
 ementa: Manual de procedimentos operacionais da Câmara B3
 situacao: vigente
@@ -11,12 +11,12 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/24/66/4B/07/42871A10F2BF771AAC094EA8/MPO%20da%20Camara%20B3.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/24/66/4B/07/42871A10F2BF771AAC094EA8/MPO%20da%20Camara%20B3.pdf
-sha256_fonte: 406188de78749706190f40b3ba70c8aa217d57c380cd31e401d74fa45e623542
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (data 2026-10-26 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/23/04/ED/06/335C1A108E6A2C1AAC094EA8/MPO%20da%20Camara%20B3.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/23/04/ED/06/335C1A108E6A2C1AAC094EA8/MPO%20da%20Camara%20B3.pdf
+sha256_fonte: 459fe92e2335112ea16be4ad1cd009a770b90c21ae04b39b84c1a0578dc25ee7
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (data 2026-11-10 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -28,7 +28,7 @@ OPERACIONAIS DA
 
 CÂMARA B3
 
-26/10/2026
+10/11/2026
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
@@ -222,21 +222,21 @@ MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.1.1.1. Horário-limite para captura de operações ........................................................................... 102
 
-6.1.2. Cancelamento de operações ..................................................................................................... 102
+6.1.2. Cancelamento de operações ..................................................................................................... 103
 
 6.1.3. Captura de operações em bloco ............................................................................................... 103
 
-6.1.3.1. Cancelamento de operação contida em um bloco ............................................................ 104
+6.1.3.1. Cancelamento de operação contida em um bloco ............................................................ 105
 
 6.1.3.2. Cancelamento de bloco de operações ................................................................................... 105
 
-6.2. Alocação de operações ........................................................................................................105
+6.2. Alocação de operações ........................................................................................................106
 
 6.2.1. Procedimentos relativos à alocação de operações ............................................................ 106
 
-6.2.2. Alocação por preço médio .......................................................................................................... 111
+6.2.2. Alocação por preço médio .......................................................................................................... 112
 
-6.2.2.1. Criação de bloco de operações agregadas por preço médio ......................................... 112
+6.2.2.1. Criação de bloco de operações agregadas por preço médio ......................................... 113
 
 5/407
 
@@ -244,33 +244,33 @@ INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
-6.2.2.2. Manutenção de bloco de operações agregadas por preço médio ................................ 115
+6.2.2.2. Manutenção de bloco de operações agregadas por preço médio ................................ 116
 
 6.2.2.3. Cancelamento de operação pertencente a um bloco ....................................................... 117
 
 6.2.3. Procedimentos relativos à alocação de operações de swap cambial com origem em
 
-leilão do BCB ....................................................................................................................................................... 117
+leilão do BCB ....................................................................................................................................................... 118
 
 6.2.4. Cancelamento de alocação de operação .............................................................................. 118
 
-6.2.5. Alteração de alocação de operação ........................................................................................ 119
+6.2.5. Alteração de alocação de operação ........................................................................................ 120
 
 6.2.6. Procedimentos adotados para operações não alocadas em contas definitivas no
 
-encerramento do prazo limite de alocação .............................................................................................. 121
+encerramento do prazo limite de alocação .............................................................................................. 122
 
 6.2.7. Grade de horários para alocação de comitentes ............................................................... 123
 
 6.3. Repasse de operações ..........................................................................................................130
 
-6.3.1. Tipos de repasse ............................................................................................................................. 131
+6.3.1. Tipos de repasse ............................................................................................................................. 132
 
-6.3.2. Procedimentos de repasse .......................................................................................................... 132
+6.3.2. Procedimentos de repasse .......................................................................................................... 133
 
 6.3.3. Grade de horários para repasse e confirmação ou rejeição de repasse .................... 134
 
-6.3.4. Tratamento de violação de regras de repasse .................................................................... 137
+6.3.4. Tratamento de violação de regras de repasse .................................................................... 138
 
 6.3.5. Vedações ........................................................................................................................................... 141
 
@@ -776,7 +776,7 @@ Capítulo Alteração Data
 
 1. Introdução 07 02/05/2024 2. Contas, vínculos e carteiras 12 23/02/2026 3. Modalidades de operações 10 28/10/2024 4. Gestão de ativos de operações de renda
 
-fixa pública 02 28/10/2024 5. Contratação de operações na câmara 23 23/02/2026 6. Captura, alocação e repasse de operações 31 20/04/2026 7. Controle de posições 38 09/03/2026 8. Compensação multilateral 15 23/02/2026 9. Liquidação pelo saldo líquido multilateral 26 23/02/2026 10. Liquidação bruta e liquidação pelo saldo
+fixa pública 02 28/10/2024 5. Contratação de operações na câmara 23 23/02/2026 6. Captura, alocação e repasse de operações 32 10/11/2026 7. Controle de posições 38 09/03/2026 8. Compensação multilateral 15 23/02/2026 9. Liquidação pelo saldo líquido multilateral 26 23/02/2026 10. Liquidação bruta e liquidação pelo saldo
 
 líquido bilateral 07 26/10/2026 11. Rol de Comitentes Inadimplentes 07 26/10/2026 12. Ofertas de distribuição e de aquisição de
 
@@ -800,7 +800,7 @@ Circular*
 
 009/2026-VNC
 
-010/2026-VPE
+023/2026-VPE
 
 006/2026-VPE
 
@@ -4792,13 +4792,13 @@ ou de recompra, em data futura, do mesmo título público federal, sendo tal ati
 
 identificado no momento da contratação.
 
-A forma de contratação de operação compromissada específica é o registro.
-
 87/407
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
+A forma de contratação de operação compromissada específica é o registro.
 
 Os participantes de negociação plenos e os participantes de liquidação estão
 
@@ -5588,13 +5588,47 @@ liquidação bruta”
 
 classe de cota do fundo emissor devem ser do tipo normal.
 
+7. A conta informada pelo participante de liquidação, nas operações de
+
+integralização e resgate de cotas de fundos de investimento listados, que
+
+deve atender aos seguintes critérios:
+
+i. Estar devidamente cadastrada nos sistemas de cadastro da B3 e não
+
+estar em situação “inativa” ou “suspensa”;
+
+ii. Estar na situação “ativa” ou “suspensa parcialmente”. No segundo
+
+caso, somente serão aceitas operações que não causem aumento de
+
+posições registradas na conta;
+
+iii. O instrumento-objeto da operação deve ser compatível com os
+
+mercados habilitados para a conta;
+
+iv. Nas modalidades “com garantia total” e “sem garantia e com
+
+liquidação bruta”, a conta do comitente e a conta do fundo ou da
+
+classe de cota do fundo emissor devem ser do tipo normal.
+
 Na inobservância dos itens de i a vi, do item 6, a operação é alocada automaticamente
 
-para a conta erro do participante de negociação pleno. Na inobservância dos demais
+para a conta erro do participante de negociação pleno ou do participante de
 
-itens, ou seja, itens 1, 2, 3, 4, 5 e 6 (itens de vii a xi), as operações não são capturadas
+liquidação, no caso do item 7, itens i a iii. Na inobservância dos demais itens, ou seja,
 
-pela câmara.
+itens 1, 2, 3, 4, 5 e 6 (itens de vii a xi), e 7 (item iv) as operações não são capturadas pela
+
+câmara.
+
+101/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 Caso não seja informada nenhuma conta quando da transmissão da oferta no ambiente
 
@@ -5604,11 +5638,13 @@ participante de negociação pleno.
 
 As operações que atenderem aos requisitos estabelecidos terão seus detalhes
 
-informados aos participantes de negociação plenos, por meio de tela do sistema da
+informados aos participantes de negociação plenos e aos participantes de
 
-câmara, ou de mensagens e arquivos eletrônicos, conforme formatos estabelecidos no
+liquidação, por meio de tela do sistema da câmara, ou de mensagens e arquivos
 
-catálogo de mensagens e arquivos da B3.
+eletrônicos, conforme formatos estabelecidos no catálogo de mensagens e arquivos da
+
+B3.
 
 O participante de negociação pleno pode ainda solicitar arquivo com os detalhes das
 
@@ -5623,12 +5659,6 @@ sistema externo deve observar as regras, os procedimentos e os formatos estabele
 no manual de integração para serviços de compensação e liquidação oferecidos pela
 
 câmara ao sistema externo.
-
-101/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.1.1.1. Horário-limite para captura de operações
 
@@ -5645,6 +5675,12 @@ externo em caso de antecipação ou de postergação do horário-limite para cap
 operações. No caso de postergação, a comunicação somente será realizada caso o
 
 atraso possa gerar impacto aos processos das referidas entidades ou participantes.
+
+102/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.1.2. Cancelamento de operações
 
@@ -5674,12 +5710,6 @@ e de arquivos eletrônicos, conforme formatos estabelecidos no catálogo de mens
 
 e arquivos da B3.
 
-102/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 Para o envio de mensagens eletrônicas à câmara, a entidade administradora de
 
 sistema externo deve observar as regras, os procedimentos e os formatos estabelecidos
@@ -5701,6 +5731,12 @@ realizará o agrupamento dos negócios utilizando os seguintes critérios: instr
 preço, data de pregão, sessão automatizada, natureza da operação, participante e
 
 conta. Adicionalmente, é facultado à câmara incluir como critério o tipo da transação
+
+103/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 (trade type), o identificador da mesa de operações (deskid) e o código do operador. Os
 
@@ -5730,12 +5766,6 @@ agregação cria blocos distintos por natureza de operação, preço e dados de 
 
 automatizada.
 
-103/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 O bloco de operações é fechado e enviado para o processo de alocação quando o
 
 intervalo de agregação, contado desde o horário de captura da primeira operação do
@@ -5759,6 +5789,12 @@ Além das mensagens regulares de captura e repasse que são normalmente
 disponibilizadas após a criação do bloco, a câmara também informa aos participantes
 
 os detalhes das operações contidas em cada bloco por meio de tela, de mensagens e
+
+104/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 de arquivos eletrônicos, conforme formatos estabelecidos no catálogo de mensagens e
 
@@ -5784,12 +5820,6 @@ Caso o bloco de operações tenha sido alocado ou repassado, as alocações e os
 
 relacionados a este bloco são automaticamente cancelados e todos os participantes
 
-104/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 envolvidos são informados através de mensagens e de arquivos eletrônicos, conforme
 
 formatos estabelecidos no catálogo de mensagens e arquivos da B3.
@@ -5813,6 +5843,12 @@ Por demanda dos participantes envolvidos ou sempre que julgar necessário, a câ
 pode cancelar um bloco de operações já criado e enviar para o processo de alocação
 
 os negócios originais que faziam parte do bloco.
+
+105/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 Para realizar este procedimento o sistema da câmara efetua o cancelamento das
 
@@ -5838,12 +5874,6 @@ aplicável, como (i) o direcionamento da entrega de ativos, (ii) a carteira de d
 
 (iii) a quantidade negociada pelo comitente.
 
-105/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 No caso em que o participante de negociação pleno ou o participante de liquidação,
 
 responsável pelo processo de alocação da operação, também seja o agente de
@@ -5865,6 +5895,12 @@ alocação na câmara.
 O processo de alocação é realizado operação a operação, de maneira incremental,
 
 sendo composto de 3 (três) etapas:
+
+106/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 1. Fornecimento de informações à câmara, com destaque para:
 
@@ -5892,19 +5928,13 @@ operações, conforme descrito na subseção 6.1.3 deste manual, a
 
 quantidade somente pode ser o total do bloco; e
 
-106/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 iii. Demais informações para liquidação, quando necessárias, como
 
 direcionamento de entrega de ativos a outro agente de custódia e
 
 carteira de custódia.
 
-a. b. Direcionamento de entrega de ativos. O participante de
+a. Direcionamento de entrega de ativos. O participante de
 
 negociação pleno ou o participante de liquidação deve indicar
 
@@ -5924,7 +5954,13 @@ ser realizado de duas maneiras: (i) na alocação de operações ou
 
 (ii) por meio da indicação de conta sob o participante de
 
-negociação pleno ou sob o participante de liquidação com
+107/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
+b. negociação pleno ou sob o participante de liquidação com
 
 vínculo (custodiante opcional) preestabelecido no cadastro.
 
@@ -5956,12 +5992,6 @@ participante de negociação pleno ou o participante de liquidação,
 
 responsável pela operação doadora ou pela operação tomadora, com as
 
-107/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 informações do comitente tomador ou do comitente doador, pode
 
 direcionar a entrega ou o recebimento de ativos a outro agente de
@@ -5989,6 +6019,12 @@ depósito atribuídos ao vínculo da conta do comitente,
 preestabelecido no cadastro, são indicados para a entrega ou o
 
 recebimento de ativo. Caso contrário, o agente de custódia do próprio
+
+108/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 participante de negociação pleno ou do participante de liquidação
 
@@ -6022,12 +6058,6 @@ agente de custódia direcionado, o direcionamento é cancelado e o
 
 agente de custódia do próprio participante de negociação pleno ou
 
-108/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 do participante de liquidação e a conta do comitente são indicados
 
 para fins de entrega ou de recebimento de ativos. Caso o participante
@@ -6051,6 +6081,12 @@ doadoras.
 por meio do fornecimento de informações pelo participante de negociação
 
 pleno ou pelo participante de liquidação, a câmara confirma, para os
+
+109/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 participantes envolvidos, (i) a efetivação do processo de alocação ou (ii) a
 
@@ -6082,12 +6118,6 @@ As operações com grandes lotes, caracterizadas desta forma conforme a
 
 regulamentação em vigor, não podem ser alocadas para mais de um comitente, exceto
 
-109/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 operações de grandes lotes de titularidade de fundos ou de classes de cota de fundos
 
 de investimento, comitentes não residentes e carteiras administradas cujas decisões de
@@ -6107,6 +6137,12 @@ operação, exceto no caso de operação indicada para conta máster e destinada
 a contas normais de comitentes residentes vinculadas à referida conta máster,
 
 ou no caso de operação alocada para comitente não residente cujo gestor,
+
+110/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 identificado no cadastro da conta do comitente, seja o mesmo em todas as
 
@@ -6142,12 +6178,6 @@ da operação de grande lote, restando toda a alocação na conta erro do partic
 
 As operações com irregularidade de alocação que estiverem alocadas em contas sob
 
-110/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 participantes diferentes em virtude de repasse de operação terão o referido repasse
 
 rejeitado. A avaliação de conformidade de operação de grande lote é realizada
@@ -6165,6 +6195,12 @@ necessidade prévia de cancelamento de alocação, conforme disposto na subseç�
 No caso de conta máster, é permitida a inclusão somente de contas vinculadas à conta
 
 máster previamente indicada.
+
+111/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 No caso de operações de empréstimo de ativos que compõem uma intermediação, a
 
@@ -6196,12 +6232,6 @@ A alocação por preço médio é o processo que permite ao participante de nego
 
 pleno ou participante de liquidação, este último quando recebedor de repasse, criar,
 
-111/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 no processo de alocação, bloco de operações agregadas com preço médio calculado
 
 pelo sistema da câmara.
@@ -6223,6 +6253,12 @@ e de mesma natureza; e
 ▪ originalmente alocadas em contas transitórias do tipo admincon, máster ou
 
 intermediária.
+
+112/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.2.2.1. Criação de bloco de operações agregadas por preço médio
 
@@ -6248,12 +6284,6 @@ Operações com alocação com status pendente, ou que sejam parte de outro bloc
 
 são consideradas na composição do bloco.
 
-112/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 A câmara pode determinar um limite para o número de alocações que podem ser
 
 incluídas no bloco a cada solicitação. Caso o participante queira criar um bloco com
@@ -6273,6 +6303,12 @@ do bloco não é acatada e o participante é informado por meio da mensagem de
 resposta da solicitação.
 
 O sistema da câmara efetua as seguintes validações iniciais na solicitação:
+
+113/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 (i) (ii) (iii) Conta informada: deve ser uma conta ativa e elegível para criação de bloco
 
@@ -6302,12 +6338,6 @@ câmara, o bloco não é criado e o participante é informado por meio da mensag
 
 resposta de criação do bloco.
 
-113/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 Utilizando a data da sessão de negociação, instrumento, natureza da operação e número
 
 da alocação, é verificado se existem operações alocadas na conta informada para
@@ -6332,6 +6362,12 @@ partes de outro bloco de operações, seja oriundo do processo de captura em blo
 
 seja oriundo de alocação por preço médio. Caso seja informada alocação pertencente
 
+114/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 a outro bloco, será rejeitada sua inclusão no bloco ao qual se refere a solicitação e o
 
 participante será informado por meio de mensagem de resposta da solicitação.
@@ -6352,19 +6388,13 @@ na solicitação, o sistema da câmara gera o bloco de operações com numeraç�
 
 específica, com:
 
-(i) quantidade de ativos ou contratos do bloco igual ao somatório das
+(i) (ii) quantidade de ativos ou contratos do bloco igual ao somatório das
 
 quantidades de ativos ou contratos das alocações das operações que
 
 compõem o bloco; e
 
-114/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-(ii) preço igual à média ponderada dos preços das operações que compõem o
+preço igual à média ponderada dos preços das operações que compõem o
 
 bloco pelas respectivas quantidades, apurado com até 6 (seis) casas decimais.
 
@@ -6386,6 +6416,12 @@ horários de execução das operações que compõem o bloco pelas respectivas
 
 quantidades.
 
+115/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 O participante de negociação pleno ou participante de liquidação, este último
 
 quando recebedor de repasse, pode solicitar a criação de bloco por meio de tela do
@@ -6406,15 +6442,9 @@ esteja totalmente alocado na conta em que foi gerado.
 
 Para inclusão de operação no bloco, o participante deve informar:
 
-(i) (ii) Data da sessão de negociação das operações no bloco;
+(i) Data da sessão de negociação das operações no bloco;
 
-Conta de geração do bloco;
-
-115/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+(ii) Conta de geração do bloco;
 
 (iii) Número do bloco;
 
@@ -6442,6 +6472,12 @@ Para exclusão de operação do bloco, o participante deve informar:
 
 (vi) Número da alocação do bloco; e
 
+116/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 (vii) Opcionalmente, o número de alocação da operação a ser excluída do bloco.
 
 Caso não seja informado, o sistema da câmara considera que todas as
@@ -6466,12 +6502,6 @@ O participante de negociação pleno ou participante de liquidação, este últi
 
 quando recebedor de repasse, podem realizar a manutenção de blocos por meio de tela
 
-116/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 do sistema da câmara destinado à alocação ou do envio de mensagens eletrônicas à
 
 câmara, conforme formato estabelecido no catálogo de mensagens e arquivos da B3.
@@ -6495,6 +6525,12 @@ bloco; e
 esta atualização é disponibilizada para o participante, que poderá proceder
 
 novamente com o processo de alocação do bloco.
+
+117/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.2.3. Procedimentos relativos à alocação de operações de swap cambial
 
@@ -6522,12 +6558,6 @@ Após a validação dos dados informados, o sistema da câmara gera uma operaç�
 
 swap cambial com data de início de valorização, quantidade, taxa e natureza de acordo
 
-117/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 com a proposta gerada no leilão do BCB. A confirmação da proposta aceita no leilão
 
 deve ser realizada pelo participante de negociação pleno até às 18h00 do mesmo dia.
@@ -6549,6 +6579,12 @@ comitente anteriormente alocado para tal operação.
 Após o cancelamento da alocação pelo participante de negociação pleno ou pelo
 
 participante de liquidação, a câmara aloca a operação, automaticamente, para a conta
+
+118/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 erro do participante requisitante do cancelamento, salvo quando do cancelamento de
 
@@ -6576,12 +6612,6 @@ tela do sistema da câmara ou do envio de mensagens eletrônicas ou arquivos, co
 
 formato estabelecido no catálogo de mensagens e arquivos da B3.
 
-118/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 Não é permitido o cancelamento de alocação de:
 
 ▪ operações de empréstimo de ativos (i) registradas em conta de intermediação;
@@ -6603,6 +6633,12 @@ A solicitação de cancelamento de alocação está sujeita à análise e à aut
 câmara, que contemplando a verificação dos critérios de risco das operações e das
 
 posições, conforme descrito em seu manual de administração de risco.
+
+119/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.2.5. Alteração de alocação de operação
 
@@ -6630,12 +6666,6 @@ liquidação bruta”
 
 , não estão sujeitas à alteração de alocação.
 
-119/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 Em qualquer hipótese, alterações de alocação envolvendo contas de diferentes
 
 comitentes somente são admitidas em função de erro operacional. Tais alterações
@@ -6659,6 +6689,12 @@ utilizados na situação de alocação regular, ou seja, tela do sistema da câm
 à alocação ou envio de mensagens ou arquivos eletrônicos à câmara, conforme formato
 
 estabelecido no catálogo de mensagens e arquivos da B3.
+
+120/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 Quando se tratar de uma solicitação fora da grade horária, conforme estabelecido na
 
@@ -6688,12 +6724,6 @@ não a assinou constar entre os destinatários da mensagem eletrônica de envio 
 
 carta; ou
 
-120/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 2. Apenas pelos procuradores do participante, desde que a carta seja substituída por
 
 outra, no prazo máximo de 7 (sete) dias corridos, de igual conteúdo assinada por
@@ -6715,6 +6745,12 @@ A notificação descrita no parágrafo acima também será encaminhada à BSM, p
 tenha conhecimento e possa exercer a supervisão direta no participante e aplicar, se for
 
 o caso, as medidas de enforcement previstas em seu Regulamento Processual.
+
+121/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 6.2.6. Procedimentos adotados para operações não alocadas em contas
 
@@ -6742,12 +6778,6 @@ operacional ou sistêmica até o encerramento do prazo limite sejam segregadas e
 
 contas distintas, evitando a compensação entre operações de naturezas opostas e
 
-121/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 possibilitando o tratamento no dia subsequente por meio de transferências de posição
 
 aos comitentes.
@@ -6771,6 +6801,12 @@ por exemplo, conta não ativa, conta com mercados não autorizados ou conta sem
 vínculo de exercício, no caso de participante de liquidação, o sistema da câmara efetua
 
 a alocação automática das operações para a conta erro do participante. No caso de
+
+122/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 mais de uma conta cadastrada para recebimento de operações de compra ou de venda,
 
@@ -6798,12 +6834,6 @@ participantes para que tenha conhecimento e possa exercer a sua supervisão e ap
 
 se for o caso, as medidas de enforcement previstas em seu Regulamento Processual.
 
-122/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 6.2.7. Grade de horários para alocação de comitentes
 
 As operações dos mercados à vista de renda variável, de renda fixa privada, de
@@ -6825,6 +6855,12 @@ A câmara pode, a qualquer momento, para qualquer tipo de comitente e a seu crit
 determinar a antecipação ou exigir a alocação imediata da operação, por razões
 
 prudenciais e de administração de risco.
+
+123/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 A câmara pode, por razões prudenciais ou operacionais, a seu exclusivo critério,
 
@@ -6874,16 +6910,6 @@ liquidação
 
 conta máster.
 
-123/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-Grades e Horários Limites para Alocação - Derivativos Financeiros e Commodities
-
-Situação Grades e horários limites Observações
-
 Comitentes vinculados
 
 à conta máster
@@ -6930,6 +6956,12 @@ comitentes não residentes.
 
 Tabela 4
 
+124/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 O horário-limite para alocação de operações dos mercados derivativos financeiros e
 
 de commodities é às 20h30 do dia da realização da operação, com exceção para:
@@ -6943,12 +6975,6 @@ realizada em sessão regular de negociação; e
 2. Operações de commodities em período de entrega física: até às 18h00 do dia da
 
 realização da operação.
-
-124/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 ii. Mercado de renda variável
 
@@ -7046,6 +7072,16 @@ operação, para indicação da
 
 conta admincon
 
+125/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
+Grades e Horários Limites para Alocação - Renda Variável
+
+Situação Grades e horários limites Observações
+
 A partir de uma conta
 
 admincon, até às 20h30 do dia
@@ -7075,16 +7111,6 @@ comitentes do mercado à vista
 quando o comitente for não
 
 residente
-
-125/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-Grades e Horários Limites para Alocação - Renda Variável
-
-Situação Grades e horários limites Observações
 
 Até 30 minutos da realização da
 
@@ -7146,18 +7172,6 @@ mercado à vista quando o
 
 comitente for residente
 
-A partir de uma conta fintermo,
-
-até às 15h00 do dia seguinte da
-
-realização da operação para
-
-identificação de comitentes do
-
-mercado à vista quando o
-
-comitente for não residente
-
 Conta exclusiva para alocação de
 
 operações de venda no mercado a
@@ -7172,25 +7186,41 @@ que com finalidade de cobertura
 
 do financiamento a termo.
 
-Tabela 5
-
-O horário-limite para alocação de operações do mercado de renda variável é às 15h00
-
-do dia útil seguinte da realização da operação, com exceção para:
-
-1. 2. Comitentes residentes: até às 20h30 do dia da realização da operação;
-
-Operações de contrato futuro sobre ativos negociados no mercado de renda
-
-variável: até às 19h30 do dia da realização da operação;
-
 126/407
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
-3. Operações de opção sobre ativos negociados no mercado de renda variável,
+Grades e Horários Limites para Alocação - Renda Variável
+
+Situação Grades e horários limites Observações
+
+A partir de uma conta fintermo,
+
+até às 15h00 do dia seguinte da
+
+realização da operação para
+
+identificação de comitentes do
+
+mercado à vista quando o
+
+comitente for não residente
+
+Tabela 5
+
+O horário-limite para alocação de operações do mercado de renda variável é às 15h00
+
+do dia útil seguinte da realização da operação, com exceção para:
+
+1. 2. 3. Comitentes residentes: até às 20h30 do dia da realização da operação;
+
+Operações de contrato futuro sobre ativos negociados no mercado de renda
+
+variável: até às 19h30 do dia da realização da operação;
+
+Operações de opção sobre ativos negociados no mercado de renda variável,
 
 com possibilidade de exercício automático, realizadas na data de vencimento da
 
@@ -7211,6 +7241,12 @@ até o dia seguinte ao da realização da operação, com os seguintes limites d
 se a indicação for feita no dia seguinte ao da realização da operação.
 
 iii. Mercado de renda fixa privada, modalidade “com garantia total”
+
+127/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 Grades e Horários Limites para Alocação - Renda Fixa Privada, para o módulo líquido
 
@@ -7292,16 +7328,6 @@ Até às 20h30 do dia da
 
 realização da operação, para
 
-127/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-Grades e Horários Limites para Alocação - Renda Fixa Privada, para o módulo líquido
-
-Situação Grades e horários limites Observações
-
 operação com liquidação no
 
 dia seguinte da sua realização
@@ -7346,9 +7372,13 @@ operação para indicação da
 
 conta intermediária
 
+Conta intermediária
+
 Até às 12h30 do dia da
 
-Conta intermediária
+Identificação somente de
+
+comitentes não residentes.
 
 realização da operação, para
 
@@ -7356,11 +7386,17 @@ operação com liquidação no
 
 dia da sua realização
 
+128/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
+Grades e Horários Limites para Alocação - Renda Fixa Privada, para o módulo líquido
+
+Situação Grades e horários limites Observações
+
 Até às 20h30 do dia da
-
-Identificação somente de
-
-comitentes não residentes.
 
 realização da operação, para
 
@@ -7377,12 +7413,6 @@ modalidade “com garantia total”, conforme a data de liquidação, são:
 • 12h30 da data da realização da operação, no caso de operações com liquidação
 
 na mesma data; e
-
-128/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 • 20h30 da data da realização da operação, no caso de operações com liquidação
 
@@ -7432,6 +7462,18 @@ comitentes vinculados a qualquer
 
 conta máster.
 
+129/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
+Grades e horários-limites para alocação – Empréstimo de ativos contratadas por meio de
+
+negociação eletrônica com liquidação em D+1
+
+Situação Grades e horários-limites Observações
+
 Operações originalmente
 
 indicadas para determinada conta
@@ -7472,12 +7514,6 @@ eletrônica, conforme a data de liquidação, são:
 
 liquidação em D+0; e
 
-129/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 • 20h30 da data de realização da operação, no caso de operações com
 
 liquidação em D+1.
@@ -7499,6 +7535,12 @@ uma operação e o respectivo membro de compensação, transferem a responsabili
 pela administração de risco, pela administração de posição e pela liquidação, derivadas
 
 da operação, ao participante-destino e ao respectivo membro de compensação,
+
+130/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 mediante a confirmação, explícita ou tácita, do participante-destino.
 
@@ -7526,12 +7568,6 @@ participante estrangeiro.
 
 O participante-origem é responsável pelas seguintes atividades:
 
-130/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 1. 2. Registro da ordem no sistema do participante e execução da ordem no
 
 ambiente de negociação; e
@@ -7553,6 +7589,12 @@ máster, conta admincon ou uma conta brokerage;
 Controle da posição, inclusive no que diz respeito à administração de risco;
 
 e
+
+131/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 3. Compensação e liquidação da operação.
 
@@ -7580,12 +7622,6 @@ de cada parte. Tal contrato envolve apenas os referidos participantes, sendo
 
 dever do participante-destino manter seu comitente informado de que as
 
-131/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 ordens por ele emitidas podem ser cumpridas, nos ambientes de
 
 negociação, por outros participantes; e
@@ -7612,6 +7648,12 @@ comitente deve manter contrato de intermediação com os dois
 
 participantes (podendo-se adotar um único instrumento com tal finalidade,
 
+132/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 envolvendo as três partes), e também ser regularmente cadastrado em
 
 ambos.
@@ -7636,12 +7678,6 @@ indica, na oferta, o código da conta com vínculo de repasse para uma
 
 conta do participante-destino; e
 
-132/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 ii. No ambiente de pós-negociação. por meio de alocação da operação
 
 para uma conta com vínculo de repasse para uma conta no
@@ -7665,6 +7701,12 @@ ou rejeitar a operação repassada, nos prazos e nos horários estabelecidos nes
 manual, via tela do sistema da câmara destinado à alocação ou por meio de
 
 mensagens eletrônicas, conforme formato estabelecido no catálogo de
+
+133/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 mensagens e arquivos da câmara. Não poderão ser rejeitados pelo
 
@@ -7692,12 +7734,6 @@ confirmado o repasse e o sistema da câmara atribui a operação ao
 
 participante-destino (confirmação tácita).
 
-133/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
 No caso de repasse rejeitado pelo participante-destino, a operação retorna
 
 para a conta erro do participante-origem do repasse. Nesse caso, o
@@ -7720,6 +7756,12 @@ e para o participante-destino confirmar ou rejeitar tal solicitação, conforme 
 
 apresentados a seguir:
 
+134/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 1. O participante-origem do repasse poderá solicitá-lo em até 20 (vinte)
 
 minutos a partir do registro da operação no ambiente de negociação,
@@ -7733,16 +7775,6 @@ Grades e Horários de indicação de repasse - Renda Variável
 Situação Grades e horários limites Observações
 
 Até às 18h50 do dia da
-
-Comitentes com
-
-vínculo de repasse a
-
-partir de alocação de
-
-ordem administrada
-
-concorrente
 
 realização da operação, para
 
@@ -7758,6 +7790,16 @@ no mercado de renda variável
 
 Até às 19h00 do dia da
 
+Comitentes com
+
+vínculo de repasse a
+
+partir de alocação de
+
+ordem administrada
+
+concorrente
+
 realização da operação, para
 
 contrato futuro sobre ativos
@@ -7765,16 +7807,6 @@ contrato futuro sobre ativos
 negociados no mercado de
 
 renda variável
-
-134/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-Grades e Horários de indicação de repasse - Renda Variável
-
-Situação Grades e horários limites Observações
 
 Até às 13h20 do dia seguinte
 
@@ -7838,6 +7870,12 @@ mercado à vista, quando o
 
 comitente for não residente
 
+135/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 Tabela 8
 
 O prazo-limite para repasse de operações de opção sobre ativos negociados no
@@ -7859,12 +7897,6 @@ commodities é às 20h10 do dia da realização da operação, com exceção par
 BCB e CVM 13/2024: até às 17h10 do dia da realização da operação quando
 
 realizada em sessão regular de negociação; e
-
-135/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 2. Operações de commodities em período de entrega física: até às 17h40 do dia
 
@@ -7912,6 +7944,12 @@ Os horários-limites para repasse de operações de empréstimo de ativos, na fo
 
 negociação eletrônica, conforme a data de liquidação, são:
 
+136/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 • 10h05 da data de realização da operação, no caso de operações com
 
 liquidação em D+0; e
@@ -7935,12 +7973,6 @@ participante-destino em até 40 (quarenta) minutos a partir da realização da
 operação no ambiente de negociação implica a confirmação automática
 
 do repasse.
-
-136/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 3. O participante-destino poderá confirmar ou rejeitar o repasse em até 40
 
@@ -7972,6 +8004,12 @@ realização da operação ou da indicação do repasse, conforme o caso, o
 
 participante-destino poderá efetuar a rejeição pelos meios usuais de repasse; e
 
+137/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 2. se a operação estiver fora do prazo de 40 (quarenta) minutos, contados da
 
 realização da operação ou da indicação do repasse, conforme o caso, o
@@ -7991,12 +8029,6 @@ São consideradas violações das regras de repasse o envio ou a rejeição de r
 dos horários estabelecidos neste manual, bem como a alteração da titularidade do
 
 comitente no processo de repasse.
-
-137/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 Os seguintes eventos são caracterizados como envio ou rejeição de repasse fora do
 
@@ -8024,6 +8056,12 @@ tópico 1 do item 6.3.3 e na situação em que o repasse foi indicado fora de
 
 horário e aprovado pelo participante-destino.
 
+138/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 Nas situações 2 e 3 acima, como a solicitação original havia sido aprovada pelo
 
 participante-destino do repasse por meio do sistema ou de forma tácita, o
@@ -8041,12 +8079,6 @@ permanecerá no participante-destino.
 Os seguintes eventos são caracterizados como alteração de titularidade do comitente
 
 no processo de repasse:
-
-138/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 1. Inclusão de alocação, de operação alocada na conta erro, para uma conta
 
@@ -8082,6 +8114,12 @@ envio de mensagens eletrônicas à câmara conforme formato estabelecido no cat�
 
 de mensagens da câmara.
 
+139/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 Os participantes devem indicar no sistema da câmara a justificativa da violação da regra
 
 de repasse e identificar o participante faltoso (origem ou destino). Após a aprovação
@@ -8099,12 +8137,6 @@ de inclusão da conta pelo participante-origem ou de rejeição de repasse pelo
 participante-destino, o participante, identificado no processo como faltoso, deve
 
 enviar à câmara, eletronicamente, no dia da ocorrência da violação, carta contendo as
-
-139/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 informações das operações envolvidas e declaração de que a violação decorreu de erro
 
@@ -8138,6 +8170,12 @@ participante a relação das violações das regras de repasse verificadas no m�
 
 solicitando a adoção de providências para evitar sua recorrência.
 
+140/407
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
+
 Sempre que julgar necessário, a câmara notificará o participante e solicitará a
 
 regularização imediata dos processos operacionais, com o intuito de eliminar as
@@ -8155,12 +8193,6 @@ A rejeição do repasse de operação cuja alocação tenha sido alterada ou can
 participante-destino não pode ser realizada por este participante. Neste cenário,
 
 somente a câmara, com base nas justificativas apresentadas pelos participantes,
-
-140/407
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
-
-MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 poderá, a seu exclusivo critério, efetuar a rejeição do repasse, bem como a respectiva
 
@@ -11530,13 +11562,13 @@ agente de custódia responsável pela conta de depósito Selic objeto da altera�
 
 • Agente de custódia; e
 
+• Conta de depósito.
+
 202/407
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
-
-• Conta de depósito.
 
 No momento da alteração do contrato, a câmara verifica se a conta de depósito na
 
@@ -12780,7 +12812,7 @@ MANUAL DE PROCEDIMENTOS OPERACIONAIS DA CÂMARA B3
 
 VL=Máximo(PE−PA,0)∗Q
 
-Onde:
+onde:
 
 VL= valor de liquidação da posição;
 
@@ -20438,7 +20470,7 @@ regulação, educação financeira e sociais.
 
 ( )Devedor Fechamento Devedor Credor Devedor V Q P P P P max , , 0 =  − −
 
-onde
+onde:
 
 Devedor V : valor debitado do saldo líquido multilateral do comitente devedor faltoso;
 
@@ -21080,7 +21112,7 @@ regulação e educação financeira.
 
 ( )Devedor Fechamento Devedor Credor Devedor V Q P P P P max , , 0 =  − −
 
-onde
+onde:
 
 Devedor V : valor debitado do saldo líquido multilateral do comitente devedor faltoso;
 

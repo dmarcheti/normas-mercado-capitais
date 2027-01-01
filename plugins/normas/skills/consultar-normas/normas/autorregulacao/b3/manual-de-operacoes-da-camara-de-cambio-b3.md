@@ -3,7 +3,7 @@ id: b3-manual-de-operacoes-da-camara-de-cambio-b3
 orgao: b3
 tipo: manual
 numero:
-data: 2026-10-26
+data: 2026-11-30
 publicacao_dou:
 ementa: Manual de operações da Câmara de Câmbio B3
 situacao: vigente
@@ -11,12 +11,12 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/6F/56/97/07/42871A10F2BF771AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/6F/56/97/07/42871A10F2BF771AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf
-sha256_fonte: 165fe196dee2c683ac38729fc2480d1fbc6f4745d92a9593905e6b731afacb7b
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (data 2026-10-26 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/05/F5/8D/4E/25C22A100E75222AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/05/F5/8D/4E/25C22A100E75222AAC094EA8/Manual%20de%20Operacoes%20da%20Camara%20de%20Cambio%20B3.pdf
+sha256_fonte: 4c9d0ef32edc70d12516777d790df5e6801a083a9d6282237f86008adba5aae5
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (data 2026-11-30 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -26,7 +26,7 @@ DA CÂMARA DE CÂMBIO
 
 B3
 
-26/10/2026
+30/11/2026
 
 Página 1
 
@@ -226,6 +226,8 @@ Alteração Data Ofício Circular*
 
 11 26/10/2026 051/2026-VNC
 
+12 30/11/2026 027/2026-VPE
+
 * Ofício Circular por meio do qual a alteração foi divulgada.
 
 Página 5
@@ -356,19 +358,11 @@ regulamentação em vigor.
 
 5.1 Agentes
 
-(i) (ii) Os Agentes podem ser, conforme o caso:
+Os Agentes podem ser, conforme o caso, aqueles autorizados pelo Bacen a
 
-bancos autorizados pelo Bacen a operar no mercado interbancário de câmbio
+realizar operações no mercado interbancário de câmbio pronto, nos termos do
 
-pronto, nos termos da regulamentação em vigor; ou
-
-sociedades corretoras de títulos e valores mobiliários, sociedades e
-
-distribuidoras de títulos e valores mobiliários e sociedades corretoras de
-
-câmbio autorizadas pelo Bacen a realizar operações no mercado interbancário
-
-de câmbio pronto, nos termos da legislação e regulamentação em vigor.
+Manual de Acesso da B3, da legislação e regulamentação em vigor.
 
 5.2 Intermediadores
 

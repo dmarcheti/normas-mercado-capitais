@@ -3,7 +3,7 @@ id: b3-criterios-para-criacao-e-exclusao-de-vencimentos-futuros-e-series-de-opco
 orgao: b3
 tipo: manual
 numero:
-data: 2026-10-20
+data: 2026-11-13
 publicacao_dou:
 ementa: Critérios para Criação e Exclusão de Vencimentos Futuros e Séries de Opções
 situacao: vigente
@@ -13,10 +13,10 @@ aguarda_consolidado_oficial: false
 historico_parcial: true
 fonte_original: https://www.b3.com.br/data/files/A1/F6/30/53/F2FF0A10C90F7F0AAC094EA8/Criterios%20para%20Criacao%20e%20Exclusao%20de%20Vencimentos%20Futuros%20e%20Series%20de%20Opcoes%20de%20Derivativos%20Acoes%20ETFs%20Indices%20e%20BDRs.pdf
 fonte_consolidada: https://www.b3.com.br/data/files/A1/F6/30/53/F2FF0A10C90F7F0AAC094EA8/Criterios%20para%20Criacao%20e%20Exclusao%20de%20Vencimentos%20Futuros%20e%20Series%20de%20Opcoes%20de%20Derivativos%20Acoes%20ETFs%20Indices%20e%20BDRs.pdf
-sha256_fonte: 77f17f99f3a42d80ff120e89a28eb0a1b688804386b15faf8019cc810ca835dc
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (data 2026-10-20 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+sha256_fonte: 4b2e444a700d8c3c4c6a7831d7a61c13b0333704364c005a6bce67e018e81af5
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (data 2026-11-13 do cabeçalho Last-Modified do PDF [verificar a vigência]), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -34,7 +34,7 @@ E SÉRIES DE OPÇÕES DE DERIVATIVOS,
 
 AÇÕES, ETFS, ÍNDICES E BDRS
 
-Versão – Outubro/2026
+Versão – Novembro/2026
 
 bSEfutu
 
@@ -608,29 +608,23 @@ De 6 a 15 anos: início de semestre Até 1 ano: todos os meses.
 
 De 1 até 5 anos: início de
 
-DDI – Cupom Cambial de DI1
-
 trimestre.
 
-DCO – Cupom Cambial de OC1
+DDI – Cupom Cambial de DI1
 
-Todos os
+FRC – FRA de DDI Todos os
+
+meses.
 
 De 6 a 10 anos: anual
 
 De 6 a 15 anos: início de semestre.
 
-FRC – FRA de DDI
-
-meses.
-
 (janeiro).
-
-FRO – FRA de DCO
 
 Vencimento coincidente
 
-com série de SCC/SCS.
+com série de SCS.
 
 6 primeiros meses.
 
@@ -670,9 +664,9 @@ de DI1.
 
 Existência do mesmo vencimento
 
-de FRC/FRO em caso de criação
+de FRC em caso de criação de
 
-de DDI/DCO.
+DDI.
 
 Existência do mesmo vencimento
 
@@ -4273,6 +4267,28 @@ anos, (T1U) US Treasury Note de 10 anos Ultra, (TBN) US
 Treasury Bond
 
 OUT/26
+
+4
+
+Exclusão dos critérios de abertura para Futuro de Cupom
+
+Cambial de Operações Compromissadas de Um dia (DCO),
+
+Operações Estruturadas de Forward Rate Agreement de
+
+Cupom Cambial de OC1 (FRO), Operações Estruturadas de
+
+Forward Points com Contrato Futuro de Mini Dólar Comercial
+
+(FRW), Swap Cambial de Ajuste Periódico (SCC), Opção sobre
+
+Índice da Taxa Média de Operações Compromissadas de Um
+
+Dia com Lastro em Títulos Públicos Federais (ITC) e Futuro de
+
+IPCA (IAP) (Deslistados)
+
+NOV/26
 
 50
 

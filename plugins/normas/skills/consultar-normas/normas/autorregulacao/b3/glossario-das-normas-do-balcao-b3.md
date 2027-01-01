@@ -3,7 +3,7 @@ id: b3-glossario-das-normas-do-balcao-b3
 orgao: b3
 tipo: glossario
 numero:
-data: 2026-08-31
+data: 2026-11-16
 publicacao_dou:
 ementa: Glossário das Normas do Balcão B3
 situacao: vigente
@@ -11,12 +11,12 @@ versao_texto: original
 vigente_ate_ato:
 aguarda_consolidado_oficial: false
 historico_parcial: true
-fonte_original: https://www.b3.com.br/data/files/2F/A2/FC/A9/34E50A105BF9020AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2031082026%20-%20sem%20marcas.pdf
-fonte_consolidada: https://www.b3.com.br/data/files/2F/A2/FC/A9/34E50A105BF9020AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2031082026%20-%20sem%20marcas.pdf
-sha256_fonte: 7ce96342c644f1f36082f0c6a18770885735573f5f4f29f89622d56a5f4a40e6
-baixado_em: 2026-10-29
-verificado_em: 2026-10-29
-incerteza: Documento de autorregulação da B3 (versão de 2026-08-31), extraído por script do PDF, data-base 2026-10-29. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
+fonte_original: https://www.b3.com.br/data/files/12/22/E2/EC/716E1A108E6A2C1AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2016112026%20-%20sem%20marcas.pdf
+fonte_consolidada: https://www.b3.com.br/data/files/12/22/E2/EC/716E1A108E6A2C1AAC094EA8/Glossario%20do%20Balcao%20B3%20-%2016112026%20-%20sem%20marcas.pdf
+sha256_fonte: 5826a4ea25de39fcb2552e8f02a070cad8fc1d28b8aaf61a32aa6ba9342e9405
+baixado_em: 2027-01-01
+verificado_em: 2027-01-01
+incerteza: Documento de autorregulação da B3 (versão de 2026-11-16), extraído por script do PDF, data-base 2027-01-01. Vincula só as instituições aderentes ou participantes. Texto de titularidade da B3, reproduzido para uso informativo; retirado a pedido (ver autorregulacao/README.md). Extraído de PDF: quebras de linha, tabelas e numeração podem estar deslocadas [verificar].
 nivel_verificacao: pdf-extraido
 ---
 
@@ -28,7 +28,7 @@ BALCÃO B3
 
 al
 
-VERSÃO – 31/agosto/2026
+VERSÃO – 16/novembro/2026
 
 1
 
@@ -130,6 +130,8 @@ substituído por 067/2024-PRE
 
 37 31/08/2026 018/2026-VPE
 
+38 16/11/2026 024/2026 -VPE
+
 *Ofício Circular por meio do qual a alteração foi divulgada.
 
 3
@@ -192,11 +194,15 @@ Direito Creditório do Agronegócio – CDCA;
 
 Manual de Normas de Letra Imobiliária Garantida – LIG;
 
-• Manual de Normas de Operação com Derivativo;
-
 4
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+• Manual de Normas de Operação com Derivativo;
+
+• Manual de Normas de Registro de Informações e Condições de Instrumento
+
+Financeiro Derivativo Contratado no Exterior.
 
 • Manual de Normas de Registro de Condições de Contrato de Compensação e
 
@@ -274,27 +280,17 @@ poderes para representá-lo perante a B3 e contratou para prestar
 
 serviços de Lançamento e de consulta no Sistema do Balcão B3.
 
+5
+
+INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
 Administrador de
 
 Custódia de Terceiros
 
-o Participante ao qual outro Participante outorgou poderes para
-
-representá-lo perante a B3 e contratou para prestar serviços de
-
-Lançamento e de consulta no Sistema do Balcão B3.
-
 Administrador (ou
 
 Administrador Legal)
-
-a pessoa jurídica legalmente constituída para representar, contratar
-
-e/ou outorgar poderes em nome de Fundo de Investimento.
-
-5
-
-INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
 Agenda de
 
@@ -314,13 +310,15 @@ Pagamento
 
 Agente de Registro
 
-Agente Fiduciário de
+o Participante ao qual outro Participante outorgou poderes para
 
-Valores Mobiliários
+representá-lo perante a B3 e contratou para prestar serviços de
 
-(ou Agente
+Lançamento e de consulta no Sistema do Balcão B3.
 
-Fiduciário)
+a pessoa jurídica legalmente constituída para representar, contratar
+
+e/ou outorgar poderes em nome de Fundo de Investimento.
 
 conjunto de Unidades de Recebíveis caracterizadas pelo(a)
 
@@ -388,15 +386,17 @@ Registrados, com as atribuições específicas estabelecidas no
 
 Regulamento do Balcão B3.
 
-o Agente Fiduciário de CR de Distribuição Pública, CRA de
-
-Distribuição Pública, de CRI de Distribuição Pública, o Agente
-
-Fiduciário de Debênture ou o Agente Fiduciário de Nota Comercial.
-
 6
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Agente Fiduciário de
+
+Valores Mobiliários
+
+(ou Agente
+
+Fiduciário)
 
 Agente Fiduciário de
 
@@ -428,7 +428,11 @@ Interoperabilidade
 
 Aplicação ANPD Antecipação
 
-Aprovação
+o Agente Fiduciário de CR de Distribuição Pública, CRA de
+
+Distribuição Pública, de CRI de Distribuição Pública, o Agente
+
+Fiduciário de Debênture ou o Agente Fiduciário de Nota Comercial.
 
 a instituição financeira ou a companhia autorizada a atuar como
 
@@ -492,17 +496,11 @@ com Derivativo é voluntariamente encerrada pelos Participantes
 
 envolvidos, antes da data de vencimento.
 
-a aprovação dada pelo Subsistema de Registro e pelo Subsistema
-
-de Depósito Centralizado ao final do procedimento de verificação
-
-da adequação de uma operação, de ingresso de ativo ou de
-
-informação aos requisitos estabelecidos em Norma do Balcão B3.
-
 7
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Aprovação
 
 Arranjo de
 
@@ -532,7 +530,15 @@ Registrado sem
 
 Liquidação Financeira
 
-Ativo Garantidor conjunto de regras e procedimentos que disciplina a prestação de
+a aprovação dada pelo Subsistema de Registro e pelo Subsistema
+
+de Depósito Centralizado ao final do procedimento de verificação
+
+da adequação de uma operação, de ingresso de ativo ou de
+
+informação aos requisitos estabelecidos em Norma do Balcão B3.
+
+conjunto de regras e procedimentos que disciplina a prestação de
 
 serviços de pagamento ao público, conforme definido no artigo 6º,
 
@@ -582,15 +588,11 @@ financeiramente por meio do Subsistema de Liquidação e
 
 Compensação.
 
-o Ativo indicado no Instrumento de Prestação de Garantias e que
-
-será objeto da Gestão de Garantias.
-
 8
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-Ativo Gravado
+Ativo Garantidor Ativo Gravado
 
 Ativo Registrado
 
@@ -616,7 +618,11 @@ Banco Liquidante
 
 Secundário
 
-Banco Mandatário o Ativo Registrado, o Ativo Depositado e a Posição em Operação
+o Ativo indicado no Instrumento de Prestação de Garantias e que
+
+será objeto da Gestão de Garantias.
+
+o Ativo Registrado, o Ativo Depositado e a Posição em Operação
 
 com Derivativo contratada sem contraparte central garantidora
 
@@ -680,15 +686,11 @@ de Compensação e Liquidação e no Manual de Normas de Direito
 
 de Acesso do Balcão B3.
 
-o Banco Liquidante ou o Agente de Liquidação indicado para
-
-emissão de Nota Comercial de Distribuição Pública pelo
-
-correspondente Emissor, com as atribuições definidas no
-
 9
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Banco Mandatário
 
 BSM Caderno de Fórmulas
 
@@ -710,7 +712,13 @@ CCB sem Liquidação
 
 Financeira
 
-CCCB CCE Regulamento do Balcão B3 e no Manual de Normas de Certificado
+CCCB o Banco Liquidante ou o Agente de Liquidação indicado para
+
+emissão de Nota Comercial de Distribuição Pública pelo
+
+correspondente Emissor, com as atribuições definidas no
+
+Regulamento do Balcão B3 e no Manual de Normas de Certificado
 
 de Colocação Privada, de CR de Distribuição Pública, de CRA de
 
@@ -774,13 +782,11 @@ o Certificado de Cédula de Crédito Bancário instituído pela Lei nº
 
 10.931/2004.
 
-a Cédula de Crédito à Exportação instituída pela Lei nº 6.313/1975.
-
 10
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-CCI CCI com Liquidação
+CCE CCI CCI com Liquidação
 
 Financeira
 
@@ -808,7 +814,9 @@ Colocação Privada
 
 Cetip Net
 
-CIA a CCI com Liquidação Financeira e a CCI sem Liquidação Financeira.
+CIA a Cédula de Crédito à Exportação instituída pela Lei nº 6.313/1975.
+
+a CCI com Liquidação Financeira e a CCI sem Liquidação Financeira.
 
 a Cédula de Crédito Imobiliário, integral ou fracionária, instituída
 
@@ -1820,23 +1828,7 @@ Departamento de
 
 Autorregulação
 
-Depósito
-
-Centralizado
-
-Desmonte Devedor Diferencial Digitador Direito Creditório
-
-Direito Creditório
-
-Ativo Financeiro Direito Creditório
-
-Não Ativo Financeiro Direito Creditório
-
-para Garantia
-
-Direito Creditório
-
-para Negociação o órgão independente da administração da B3, que, sem prejuízo
+o órgão independente da administração da B3, que, sem prejuízo
 
 das demais atribuições constantes de Norma do Balcão B3, é
 
@@ -1854,23 +1846,39 @@ informar à CVM o resultado dos Processos Sancionadores que
 
 julgar.
 
+Depósito
+
+Centralizado
+
 o registro eletrônico de Ativo Depositado no Subsistema de
 
 Depósito Centralizado.
 
-a operação através da qual é efetuado o cancelamento de CCCB e
+Derivativo
+
+Contratado no
+
+Exterior (“DCE”)
+
+o instrumento registrado por Participante no Balcão B3 que se
+
+refere ao Instrumento Financeiro Derivativo contratado no exterior.
+
+Desmonte a operação através da qual é efetuado o cancelamento de CCCB e
 
 a liberação da(s) CCB nele representada(s).
 
-o Participante devedor de contrato objeto de registro na B3.
+Devedor o Participante devedor de contrato objeto de registro na B3.
 
-a diferença calculada com base nos dois Indicadores Econômicos e
+Diferencial a diferença calculada com base nos dois Indicadores Econômicos e
 
 nas demais condições pactuadas em um Swap.
 
-o Participante que presta serviços de Lançamento e consulta para
+Digitador o Participante que presta serviços de Lançamento e consulta para
 
 outro Participante.
+
+Direito Creditório
 
 (i) o direito creditório do agronegócio a que se refere o parágrafo
 
@@ -1890,9 +1898,17 @@ crédito para fins da Resolução nº 4.795, de 1 de abril de 2020, do
 
 Conselho Monetário Nacional.
 
-o direito creditório admitido no Registro.
+Direito Creditório
 
-o direito creditório admitido no Serviço Informacional.
+Ativo Financeiro o direito creditório admitido no Registro.
+
+Direito Creditório
+
+Não Ativo Financeiro o direito creditório admitido no Serviço Informacional.
+
+Direito Creditório
+
+para Garantia
 
 o Direito Creditório constante do Sistema do Balcão B3
 
@@ -1900,13 +1916,13 @@ exclusivamente para ser objeto de vinculação em garantia de LCA,
 
 de CDCA de Colocação Privada ou de CDCA de Distribuição Pública.
 
-o Direito Creditório objeto de Depósito Centralizado na B3.
-
 21
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-Direito de Acesso
+Direito Creditório
+
+para Negociação Direito de Acesso
 
 Direito de Acesso à
 
@@ -1948,11 +1964,7 @@ Operações Diretoria Colegiada
 
 Duplo Comando
 
-Emissor Entidade
-
-Registradora não
-
-Participante
+Emissor o Direito Creditório objeto de Depósito Centralizado na B3.
 
 a autorização para utilizar o Sistema do Balcão B3 ou Outro Serviço,
 
@@ -2004,13 +2016,15 @@ condições neles constantes.
 
 o Participante emissor de Ativo.
 
-o Sistema Externo signatário da Convenção entre Entidades
-
-Registradoras – Unidades de Recebíveis.
-
 22
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Entidade
+
+Registradora não
+
+Participante
 
 Escriturador
 
@@ -2034,9 +2048,9 @@ Evento Genérico Exposição Família de Back
 
 Família de Front
 
-Fechamentos
+o Sistema Externo signatário da Convenção entre Entidades
 
-Múltiplos
+Registradoras – Unidades de Recebíveis.
 
 o Participante autorizado pela CVM a prestar serviços de
 
@@ -2100,15 +2114,13 @@ alocações dos Títulos Selic, Ativos Depositados e Valores
 
 Mobiliários Registrados.
 
-os fechamentos de diversas Ofertas com uma única outra Oferta,
-
-automaticamente efetuados em Módulo do Trademate com
-
-observância do lote-padrão e da quantidade contida na Oferta.
-
 23
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Fechamentos
+
+Múltiplos
 
 Figura de COE Formulário de
 
@@ -2130,7 +2142,13 @@ Garantias no Selic
 
 Garantido
 
-Garantidor Garantidor de CCR Garantidor de CPR uma estrutura de rentabilidades passível de ser representada em
+Garantidor Garantidor de CCR os fechamentos de diversas Ofertas com uma única outra Oferta,
+
+automaticamente efetuados em Módulo do Trademate com
+
+observância do lote-padrão e da quantidade contida na Oferta.
+
+uma estrutura de rentabilidades passível de ser representada em
 
 um COE.
 
@@ -2194,15 +2212,11 @@ o Participante que preste garantia fidejussória à CCR objeto de
 
 Registro ou de Depósito Centralizado.
 
-o Participante que preste garantia fidejussória à CPR objeto de
-
-Registro ou de Depósito Centralizado.
-
 24
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-Gestão de Garantias Gestor
+Garantidor de CPR Gestão de Garantias Gestor
 
 Gravames
 
@@ -2222,9 +2236,9 @@ Instituição
 
 Participante –
 
-Unidade de
+o Participante que preste garantia fidejussória à CPR objeto de
 
-Recebíveis
+Registro ou de Depósito Centralizado.
 
 o serviço de administração de Garantias prestado pela B3 por meio
 
@@ -2298,13 +2312,13 @@ a instituição, financeira ou não financeira, o fundo de investimento
 
 com estrutura de classe única e/ou a classe de cotas de fundo de
 
-investimento com estrutura de multiclasses com Direito de Acesso
-
-ao Subsistema de Registro para registro de Unidades de Recebíveis.
-
 25
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Unidade de
+
+Recebíveis
 
 Instrumento de
 
@@ -2328,7 +2342,15 @@ Instrumento Elegível
 
 a PR - Exterior
 
+Instrumento
+
+Financeiro Derivativo
+
 Intermediário
+
+investimento com estrutura de multiclasses com Direito de Acesso
+
+ao Subsistema de Registro para registro de Unidades de Recebíveis.
 
 o documento por meio do qual as partes estipulam os termos
 
@@ -2359,6 +2381,12 @@ Brasil ou como Instrumento Elegível a PR – Exterior.
 o instrumento elegível para compor o Patrimônio de Referência do
 
 Devedor, firmado com credor residente no exterior.
+
+o instrumento financeiro derivativo contratado por Participantes,
+
+instituição autorizada a funcionar pelo Banco Central do Brasil ou
+
+Clientes, com contrapartes no exterior.
 
 o Participante:
 
@@ -2394,10 +2422,6 @@ instituição que tenha obtido autorização da CVM para realizar
 
 a atividade de coordenação de ofertas públicas de distribuição
 
-de Valores Mobiliários, nos termos da regulamentação em
-
-vigor.
-
 26
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
@@ -2420,11 +2444,9 @@ Leilão Automático
 
 Leilão Fechado
 
-Letra Financeira
+de Valores Mobiliários, nos termos da regulamentação em
 
-Letra Financeira
-
-Elegível a PR
+vigor.
 
 pessoa física, pessoa jurídica, fundo de investimento com estrutura
 
@@ -2486,19 +2508,15 @@ Ofertas somente podem ser vistas pelos Participantes integrantes
 
 do Grupo de Negociação.
 
-o título de crédito instituído pela Lei nº 12.249/2010, na forma de
-
-Letra Financeira de Colocação Privada ou de Letra Financeira de
-
-Distribuição Pública.
-
-a Letra Financeira elegível para compor o Patrimônio de Referência
-
-de seu Emissor.
-
 27
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Letra Financeira
+
+Letra Financeira
+
+Elegível a PR
 
 Letra Financeira de
 
@@ -2530,11 +2548,15 @@ Liquidação Diferida
 
 pelo Líquido
 
-Liquidação Financeira Liquidação Física Manual de
+Liquidação Financeira o título de crédito instituído pela Lei nº 12.249/2010, na forma de
 
-Procedimentos
+Letra Financeira de Colocação Privada ou de Letra Financeira de
 
-Operacionais
+Distribuição Pública.
+
+a Letra Financeira elegível para compor o Patrimônio de Referência
+
+de seu Emissor.
 
 a Letra Financeira que não foi objeto de distribuição pública.
 
@@ -2588,15 +2610,15 @@ o pagamento de obrigação pecuniária mediante entrega da quantia
 
 acordada, por meio de Contas mantidas no Banco Central do Brasil.
 
-o pagamento de obrigação pecuniária mediante entrega de ativo.
-
-o documento que contém regras e procedimentos específicos
-
-relacionados às atividades de Registro, de Depósito Centralizado,
-
 28
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Liquidação Física Manual de
+
+Procedimentos
+
+Operacionais
 
 Manual de Normas
 
@@ -2640,9 +2662,11 @@ Negociação por
 
 Leilão
 
-Módulo de Ofertas
+o pagamento de obrigação pecuniária mediante entrega de ativo.
 
-Personalizadas
+o documento que contém regras e procedimentos específicos
+
+relacionados às atividades de Registro, de Depósito Centralizado,
 
 de Compensação e Liquidação e do Mercado de Balcão
 
@@ -2686,9 +2710,7 @@ de Registro Simplificado.
 
 subdivisão do Subsistema de Registro destinado ao registro e à
 
-manutenção das condições e informações relativas a instrumentos
-
-financeiros derivativos contratados no exterior.
+manutenção das condições e informações relativas ao DCE.
 
 o módulo destinado ao registro de colocação primária de Valor
 
@@ -2702,15 +2724,13 @@ a subdivisão do CetipNet destinada à realização de leilão de Ativo
 
 e de Demais Bens e Direitos.
 
-a subdivisão do Trademate destinada à negociação de Compra e
-
-Venda de Título Selic por meio do envio de Oferta entre Clientes do
-
-mesmo Participante.
-
 29
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Módulo de Ofertas
+
+Personalizadas
 
 Módulo Oferta em
 
@@ -2742,7 +2762,13 @@ Distribuição Pública
 
 Oferta
 
-Oferta Parcial a subdivisão do Trademate destinada à negociação de Compra e
+a subdivisão do Trademate destinada à negociação de Compra e
+
+Venda de Título Selic por meio do envio de Oferta entre Clientes do
+
+mesmo Participante.
+
+a subdivisão do Trademate destinada à negociação de Compra e
 
 Venda a Termo Coberto por meio de Oferta firme.
 
@@ -2804,15 +2830,11 @@ realizar um determinado negócio, nas condições que especifique,
 
 em subsistema da Plataforma de Negociação do Balcão B3.
 
-o tipo de Oferta que, observados os critérios de taxa ou de preço,
-
-bem como o lote-padrão, permite Fechamentos Múltiplos.
-
 30
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-Oferta Total
+Oferta Parcial Oferta Total
 
 Ofertante
 
@@ -2838,9 +2860,9 @@ Operação de
 
 Desconto de
 
-Recebíveis de Arranjo
+o tipo de Oferta que, observados os critérios de taxa ou de preço,
 
-de Pagamento
+bem como o lote-padrão, permite Fechamentos Múltiplos.
 
 aquela que, observados os critérios de taxa ou preço, é
 
@@ -2915,6 +2937,10 @@ Recebíveis de Arranjo de Pagamento, com ou sem coobrigação.
 31
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Recebíveis de Arranjo
+
+de Pagamento
 
 Operação de Crédito
 
@@ -3016,39 +3042,19 @@ de Balcão B3, ou com Direito de Acesso à Plataforma de Negociação
 
 de Balcão B3 para Gestor, que demanda a Contrapartes
 
-Selecionadas preço de compra, preço de venda ou,
-
 32
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
 
-Participante de
-
-Registro
-
-Participante do
-
-Cliente
-
-Participante
-
-Integrador
-
-Patrimônio de
-
-Afetação
-
-Patrimônio de
-
-Referência
-
-Pessoa Politicamente
-
-Exposta (PPE)
+Selecionadas preço de compra, preço de venda ou,
 
 simultaneamente, preço de compra e de venda, em cotação
 
 efetuada no Módulo RFQ.
+
+Participante de
+
+Registro
 
 o Participante detentor de Direito de Acesso ao Subsistema de
 
@@ -3057,6 +3063,10 @@ Registro para registro de Operações com Derivativo contratadas
 com contraparte central garantidora, com as atribuições previstas
 
 nas Normas do Balcão B3.
+
+Participante do
+
+Cliente
 
 o Participante, com responsabilidades previstas no Regulamento do
 
@@ -3094,6 +3104,10 @@ e/ou parte de Operação com Derivativo contratada sem
 
 contraparte central garantidora.
 
+Participante
+
+Integrador
+
 a Instituição Participante – Unidade de Recebíveis ou o Agente de
 
 Registro que atua na consolidação, validação e envio das
@@ -3108,21 +3122,27 @@ relativas a recebíveis de sua própria titularidade, inclusive no
 
 âmbito de seu grupo econômico.
 
+Patrimônio de
+
+Afetação
+
 o Patrimônio de Afetação de que trata a Resolução CMN nº
 
 4.598/2017.
+
+Patrimônio de
+
+Referência
 
 o Patrimônio de Referência de que trata a Resolução CMN nº
 
 4.192/2013.
 
-o agente público a que se refere o artigo 3º da Deliberação nº 2, de
+Pessoa Politicamente
+
+Exposta (PPE) o agente público a que se refere o artigo 3º da Deliberação nº 2, de
 
 1º de dezembro de 2006, do COREMEC – Comitê de Regulação e
-
-Fiscalização dos Mercados Financeiro, de Capitais, de Seguros, de
-
-Previdência e Capitalização.
 
 33
 
@@ -3178,13 +3198,9 @@ Vinculada - Penhor
 
 no Emissor
 
-Posição Garantia
+Fiscalização dos Mercados Financeiro, de Capitais, de Seguros, de
 
-Vinculada de Clientes
-
-Cessão Fiduciária em
-
-Garantia
+Previdência e Capitalização.
 
 o Participante pessoa jurídica residente no Brasil que não seja
 
@@ -3248,15 +3264,17 @@ empenhado em garantia, respectivamente, de CDCA e de LCA de
 
 sua emissão, também em Depósito Centralizado.
 
-a posição da Conta Garantia de Participante que detenha Conta de
-
-Cliente na qual estão inscritos os Direitos Creditórios, em Depósito
-
-Centralizado, alienados/cedidos fiduciariamente em garantia de
-
 34
 
 INFORMAÇÃO PÚBLICA – PUBLIC INFORMATION
+
+Posição Garantia
+
+Vinculada de Clientes
+
+Cessão Fiduciária em
+
+Garantia
 
 Posição Própria
 
@@ -3279,6 +3297,12 @@ Liquidação
 Processo Sancionador Proponente
 
 Proposta Quantidade Mínima
+
+a posição da Conta Garantia de Participante que detenha Conta de
+
+Cliente na qual estão inscritos os Direitos Creditórios, em Depósito
+
+Centralizado, alienados/cedidos fiduciariamente em garantia de
 
 Ativos, também em Depósito Centralizado, de titularidade desses
 
