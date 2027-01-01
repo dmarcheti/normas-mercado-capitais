@@ -10,6 +10,7 @@
   {"id": "lei-10931", "numero": 10931, "data": "2004-08-02", "ementa_curta": "Patrimônio de afetação, CCI, CCB",
    "planalto": ["ccivil_03/_ato2004-2006/2004/lei/l10.931compilado.htm", "ccivil_03/_ato2004-2006/2004/lei/l10.931.htm"]},
   {"id": "lei-8668", "numero": 8668, "data": "1993-06-25", "ementa_curta": "Fundos de investimento imobiliário",
+   "nota": "Desde 2027-01-01, o art. 36, parágrafo único, da Lei nº 15.588/2026 (lei-15588 neste acervo) tributa em 5% na fonte, de forma definitiva, o rendimento de FII e Fiagro em CRI, CRA, LCI, LCA e LIG e afasta, para esses títulos, o caput e os §§ 2º a 4º do art. 16-A; título emitido e integralizado até 2026-12-31 segue a regra anterior (art. 38). A página do Planalto ainda não traz essa mudança.",
    "planalto": ["ccivil_03/leis/l8668compilado.htm", "ccivil_03/leis/l8668.htm"]},
   {"id": "lei-11076", "numero": 11076, "data": "2004-12-30", "ementa_curta": "CDA, WA, CDCA, LCA, CRA",
    "planalto": ["ccivil_03/_ato2004-2006/2004/lei/l11076compilado.htm", "ccivil_03/_ato2004-2006/2004/lei/l11076.htm"]},
@@ -56,5 +57,9 @@
   {"id": "decreto-11964", "numero": 11964, "tipo": "decreto", "data": "2024-03-26", "ementa_curta": "Enquadramento de projetos prioritários (debêntures incentivadas e de infraestrutura)",
    "planalto": ["ccivil_03/_ato2023-2026/2024/decreto/d11964.htm"]},
   {"id": "lei-11033", "numero": 11033, "data": "2004-12-21", "ementa_curta": "Tributação do mercado financeiro (só art. 3º)", "recorte": ["3º", "3º"],
-   "planalto": ["ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm", "ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]}
+   "nota": "Desde 2027-01-01, os arts. 36 a 38 da Lei nº 15.588/2026 (lei-15588 neste acervo) mudam os incisos II e IV do art. 3º: o rendimento de CRI, CRA, LCI, LCA e LIG recebido por pessoa física paga 5% de imposto de renda na fonte; título emitido e integralizado até 2026-12-31 segue a regra anterior, mesmo se vendido depois. A página do Planalto ainda mostra a redação antiga, só com a nota \"Vide\".",
+   "planalto": ["ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm", "ccivil_03/_ato2004-2006/2004/lei/l11033.htm"]},
+  {"id": "lei-15588", "numero": 15588, "data": "2026-12-15", "ementa_curta": "Tributação de títulos isentos (só arts. 36 a 38)", "recorte": ["36", "38"],
+   "nota": "Os arts. 36 a 38 produzem efeitos desde 2027-01-01 (art. 40, IV, fora do recorte).",
+   "planalto": ["ccivil_03/_ato2023-2026/2026/lei/l15588.htm"]}
 ]
