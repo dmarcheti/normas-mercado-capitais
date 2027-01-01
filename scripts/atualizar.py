@@ -49,6 +49,7 @@ automática (como B1) e entram no PR do dia, em itens-automaticos.json com class
 `parte_de: "C"`; o replay fica em itens-diogo.json (PR de item sem arquivos). Exceção na execução: rc 2.
 """
 import argparse
+import datetime
 import difflib
 import glob
 import hashlib
@@ -925,6 +926,19 @@ def falha_cobertura_j(x):
     return ""
 
 
+def espera_extrato(it, hoje, prazo=90):
+    """PAS que só tem a notícia, há até `prazo` dias: o extrato do SEI sai depois do julgamento, e a
+    sessão pode ter sido suspensa por pedido de vista. Passado o prazo, vai à revisão."""
+    d = it.get("dados") or {}
+    if d.get("tipo") != "pas" or d.get("origem") != "noticia" or d.get("sei_urls"):
+        return False
+    try:
+        idade = datetime.date.fromisoformat(hoje) - datetime.date.fromisoformat(d.get("data") or it.get("data") or "")
+    except ValueError:
+        return False
+    return idade.days <= prazo
+
+
 def caminho_previsto(it):
     """Caminho (relativo à raiz) em que o julgados_converter grava o julgado, ou None."""
     e = entrada_completa(it)
@@ -994,7 +1008,7 @@ def aplicar_julgados(amb, itens, resultados):
     for i in com_erro:
         para_diogo(por_id[i], "download do julgado falhou", O_QUE_SERIA["J"])
     vivos = [i for i in ids if por_id[i]["estado"] == "automatico"]
-    caminhos = {}
+    caminhos, aguardam = {}, []
     for it in itens:  # julgado existente que a conversão sobrescrever volta se o item for ao Diogo
         prev = caminho_previsto(it)
         if prev:
@@ -1016,6 +1030,8 @@ def aplicar_julgados(amb, itens, resultados):
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "falha"
                 para_diogo(por_id[i], "conversão: %s" % falha_cobertura_j(x), O_QUE_SERIA["J"])
+                if not x.get("cobertura") and espera_extrato(next(y for y in itens if y["id"] == i), amb.hoje):
+                    aguardam.append(i)
             else:
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "ok"
@@ -1073,6 +1089,9 @@ def aplicar_julgados(amb, itens, resultados):
             por_id[i]["arquivos"] = []
         lista = ler_json(cam, [])
         det.gravar_json(cam, [x for x in lista if x["id"] not in set(diogo)])
+    for i in aguardam:  # já desfeitos acima; nada a revisar até o extrato sair
+        por_id[i].update(estado="sem-mudanca", conferencia="n/a", o_que_seria_feito="",
+                         motivo="PAS ainda sem extrato do SEI: volta na próxima rodada")
 
 
 # ---------------------------------------------------------------- aplicação

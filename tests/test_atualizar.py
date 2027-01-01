@@ -507,6 +507,25 @@ class TestClasses(Base):
         e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=dict(d, origem="noticia", url="n")))
         self.assertEqual((e["origem"], e["noticia"]), ("noticia", "n"))
 
+    def pas_de_noticia(self, data):
+        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/julgamento"
+        self.sim.cobertura_j["cvm-pas-19957-000001-2026-01"] = []
+        return item("J", "cvm-pas-19957-000001-2026-01", (), url, data,
+                    {"tipo": "pas", "processo": "19957.000001/2026-01", "data": data, "origem": "noticia",
+                     "url": url, "sei_urls": []}, fonte="pas")
+
+    def test_j_pas_sem_extrato_espera_a_proxima_rodada(self):
+        # sessão suspensa por vista ou extrato ainda não publicado: não há o que conferir nem gravar
+        _, r = self.um([self.pas_de_noticia(at.jc.hoje_sp())])
+        self.assertEqual((r["estado"], r["automatico"]), ("sem-mudanca", True), r)
+        self.assertIn("extrato", r["motivo"])
+        self.assertEqual([n for _, _, ns in os.walk(os.path.join(self.raiz, "julgados")) for n in ns if "000001-2026" in n], [])
+        self.assertEqual(ler(self.raiz, "fontes/julgados-inventario.json"), [])
+
+    def test_j_pas_sem_extrato_ha_mais_de_90_dias_vai_ao_diogo(self):
+        _, r = self.um([self.pas_de_noticia("2020-01-01")])
+        self.assertEqual(r["estado"], "diogo")
+
     def test_j_julgado_novo_completo(self):
         crit, r = self.um([j("cvm-col-20261103-d3649")])
         self.assertTrue(r["automatico"], r)
