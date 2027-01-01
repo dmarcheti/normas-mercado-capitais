@@ -2361,7 +2361,7 @@
     "Resolução CMN nº 4.950/2021 - Alteração, a partir de 1º/1/2022 - Revogação: art. 5º, caput, inciso V.",
     "Resolução CMN nº 5.100/2023 - Alteração, a partir de 1º/1/2025 - Revogação: art. 1º, incisos II, IV e V; e arts. 2º, 6º, 7º, 8º, 9º, 10, 11 e 12.",
     "Resolução CMN nº 4.966/2021 - Alteração, a partir de 1º/1/2025 - Revogação: art. 1º, §§ 2º, 3º, 4º e 5º; e art. 3º, § 4º.",
-    "Resolução CMN nº 4.966/2021 - Revogação total, a partir de 1º/1/2027."
+    "Resolução CMN nº 4.966/2021 - Revogação total, a partir de 1º/1/2028."
    ]
   },
   {
@@ -13235,6 +13235,40 @@
    "documentos": ""
   },
   {
+   "tipo": "instrucao-normativa-bcb",
+   "tipo_bcb": "Instrução Normativa BCB",
+   "numero": 789,
+   "data": "2026-11-19",
+   "assunto": "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=789",
+   "dou": "2026-11-24",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 531,
+   "bytes_html": 10437,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "instrucao-normativa-bcb",
+   "tipo_bcb": "Instrução Normativa BCB",
+   "numero": 800,
+   "data": "2026-12-23",
+   "assunto": "Altera as instruções de preenchimento, o leiaute e as instruções de programas públicos do documento de código 3040 – Dados de Risco de Crédito, do Sistema de Informações de Créditos – SCR, de que trata a Carta Circular nº 3.869, de 19 de março de 2018.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=800",
+   "dou": "2026-12-24",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1724,
+   "bytes_html": 28063,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-bcb",
    "tipo_bcb": "Resolução BCB",
    "numero": 1,
@@ -22320,6 +22354,125 @@
    "documentos": ""
   },
   {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 606,
+   "data": "2026-11-19",
+   "assunto": "Altera as Resoluções BCB ns. 75, de 23 de fevereiro de 2021, e 129, de 19 de agosto de 2021, e o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre o procedimento de adesão facultativa para a readequação dos valores financeiros das operações compromissadas com livre movimentação dos títulos efetuadas pelo Banco Central do Brasil, a constituição de depósitos voluntários a prazo de instituições financeiras não liquidantes no Banco Central do Brasil para fins de política monetária e a atualização de práticas operacionais e nomenclaturas no referido Regulamento.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=606",
+   "dou": "2026-11-23",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1650,
+   "bytes_html": 32737,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 609,
+   "data": "2026-11-25",
+   "assunto": "Altera a Resolução BCB nº 229, de 12 de maio de 2022, com vistas a fortalecer a disciplina na originação do crédito e a seletividade na assunção de riscos em processos estruturados.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=609",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1248,
+   "bytes_html": 24191,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 613,
+   "data": "2026-12-03",
+   "assunto": "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=613",
+   "dou": "2026-12-07",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 1697,
+   "bytes_html": 31844,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 618,
+   "data": "2026-12-10",
+   "assunto": "Altera as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=618",
+   "dou": "2026-12-14",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 851,
+   "bytes_html": 14281,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 622,
+   "data": "2026-12-15",
+   "assunto": "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, que dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=622",
+   "dou": "2026-12-17",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 386,
+   "bytes_html": 6823,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 627,
+   "data": "2026-12-15",
+   "assunto": "Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+   "situacao": "cancelada",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=627",
+   "dou": null,
+   "versao": 0.0,
+   "formato": "html",
+   "palavras": 598,
+   "bytes_html": 7942,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-bcb",
+   "tipo_bcb": "Resolução BCB",
+   "numero": 637,
+   "data": "2026-12-17",
+   "assunto": "Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=637",
+   "dou": "2026-12-21",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 663,
+   "bytes_html": 13373,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-cmn",
    "tipo_bcb": "Resolução",
    "numero": 102,
@@ -23432,7 +23585,8 @@
    "atualizacoes": [
     "Resolução CMN nº 2.836/2001 - Alteração: art. 1º, caput; art. 2º, inciso III.",
     "Resolução CMN nº 3.490/2007 - Revogação, a partir de 1º/7/2008: art. 3º.",
-    "Resolução CMN nº 4.693/2018 - Revogação, a partir de 1º/1/2019: art. 4º, inciso II."
+    "Resolução CMN nº 4.693/2018 - Revogação, a partir de 1º/1/2019: art. 4º, inciso II.",
+    "Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."
    ]
   },
   {
@@ -23625,7 +23779,9 @@
    "tachado": 0,
    "tabelas": 0,
    "documentos": "Res_2843_v1_O.pdf;126#;",
-   "atualizacoes": []
+   "atualizacoes": [
+    "Resolução Conjunta nº 22/2026 - Alteração a partir de 1º/11/2027."
+   ]
   },
   {
    "tipo": "resolucao-cmn",
@@ -30610,7 +30766,11 @@
    "bytes_html": 26655,
    "tachado": 0,
    "tabelas": 0,
-   "documentos": ""
+   "documentos": "",
+   "atualizacoes": [
+    "Resolução CMN nº 5.112/2023 - Alteração, a partir de 1º/7/2024 - Inclusão: art. 4º, §§ 3º, 4º e 5º.",
+    "Resolução CMN nº 5.350/2026 - Alteração a partir de 1º/7/2027."
+   ]
   },
   {
    "tipo": "resolucao-cmn",
@@ -36257,6 +36417,40 @@
    "documentos": ""
   },
   {
+   "tipo": "resolucao-cmn",
+   "tipo_bcb": "Resolução CMN",
+   "numero": 5346,
+   "data": "2026-11-19",
+   "assunto": "Altera a Resolução CMN nº 4.966, de 25 de novembro de 2021, que dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, e a Resolução CMN nº 4.842, de 30 de julho de 2020, que consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5346",
+   "dou": null,
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 891,
+   "bytes_html": 14927,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-cmn",
+   "tipo_bcb": "Resolução CMN",
+   "numero": 5350,
+   "data": "2026-11-25",
+   "assunto": "Altera a Resolução CMN nº 5.004, de 24 de março de 2022, que dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5350",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 807,
+   "bytes_html": 10506,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
    "tipo": "resolucao-conjunta",
    "tipo_bcb": "Resolução Conjunta",
    "numero": 1,
@@ -36595,6 +36789,23 @@
    "formato": "html",
    "palavras": 3272,
    "bytes_html": 58246,
+   "tachado": 0,
+   "tabelas": 0,
+   "documentos": ""
+  },
+  {
+   "tipo": "resolucao-conjunta",
+   "tipo_bcb": "Resolução Conjunta",
+   "numero": 22,
+   "data": "2026-11-25",
+   "assunto": "Estabelece condições para a negociação de direitos creditórios por instituições financeiras, sociedades de arrendamento mercantil e instituições autorizadas a funcionar pelo Banco Central do Brasil e dispõe sobre as obrigações relativas à prestação de informações ao Banco Central do Brasil e ao atendimento do devedor.",
+   "situacao": "vigente",
+   "url_pagina": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+Conjunta&numero=22",
+   "dou": "2026-11-27",
+   "versao": 1.0,
+   "formato": "html",
+   "palavras": 3424,
+   "bytes_html": 50307,
    "tachado": 0,
    "tabelas": 0,
    "documentos": ""

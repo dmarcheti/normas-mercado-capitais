@@ -2509,5 +2509,473 @@
   "data": "2026-11-12",
   "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/orgaos-colegiados/crsfn/servicos/busca-de-ata-pautas-distribuicoes-e-decisoes/acordaos-e-decisoes-monocraticas/2026/508a-a-sessao-de-julgamento/processo-18600-141555-2025-73",
   "classe": "J"
+ },
+ {
+  "id": "bcb-in-786",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=786",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-787",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=787",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-788",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=788",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-605",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-415, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=605",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-790",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=790",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-607",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-560, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=607",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-608",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-265, bcb-res-201, bcb-res-198, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=608",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-610",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-96, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=610",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-611",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-146, bcb-res-92, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=611",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5345",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4911, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5345",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5348",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-5296, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5348",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5349",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4557, cmn-res-4606, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5349",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5352",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4995, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5352",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5353",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-5095, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5353",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-792",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-in-81, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=792",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-793",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=793",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-795",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-in-685, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=795",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-796",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=796",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-615",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-69, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=615",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-616",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=616",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-617",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-443, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=617",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-619",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-249, bcb-res-250, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=619",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-623",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-80, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=623",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-624",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-81, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=624",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-625",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-233, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=625",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-626",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-234, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=626",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-628",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-520, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=628",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-629",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=629",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-630",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-150, bcb-res-522, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=630",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5354",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4995, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5354",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-799",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-in-734, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=799",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-in-802",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=802",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-631",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-51, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=631",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-632",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-2, bcb-res-92, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=632",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-633",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-80, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=633",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-634",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-81, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=634",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-635",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-233, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=635",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-636",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-234, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=636",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-638",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-520, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=638",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-639",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-142, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=639",
+  "classe": "H-novo"
+ },
+ {
+  "id": "bcb-res-640",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera bcb-res-15, bcb-res-92, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=640",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5355",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5355",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5356",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4790, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5356",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5357",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5357",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5358",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4818, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5358",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5359",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4970, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5359",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5360",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-5330, cmn-res-5340, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5360",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5361",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4842, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5361",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5362",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-4995, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5362",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5363",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-5209, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5363",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5364",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5364",
+  "classe": "H-novo"
+ },
+ {
+  "id": "cmn-res-5366",
+  "fonte": "bcb",
+  "decisao": "fora-do-perimetro",
+  "motivo": "norma do BCB/CMN fora do perímetro: altera cmn-res-5097, sem arquivo no acervo",
+  "data": "2027-01-01",
+  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+CMN&numero=5366",
+  "classe": "H-novo"
  }
 ]
