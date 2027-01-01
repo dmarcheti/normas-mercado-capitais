@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 936 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 939 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -77,9 +77,12 @@ Este subíndice tem 936 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
+| pas | 19957.010958/2018-75 | 2026-11-10 | parcial | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
 | pas | 19957.003588/2023-87 | 2026-10-22 | — | cvm-pas-19957-003588-2023-87 | fichas/pas/2026-06.md |
 | pas | 19957.003286/2024-90 | 2026-10-22 | — | cvm-pas-19957-003286-2024-90 | fichas/pas/2026-06.md |
 | pas | 19957.000728/2022-84 | 2026-10-21 | — | cvm-pas-19957-000728-2022-84 | fichas/pas/2026-05.md |
+| acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | acordao-crsfn | 19957.001912/2024-11 | 2026-09-15 | condenacao | crsfn-19957-001912-2024-11 | fichas/crsfn/2026-03.md |
 | acordao-crsfn | 19957.001254/2023-79 | 2026-09-15 | outro | crsfn-19957-001254-2023-79-2 | fichas/crsfn/2026-03.md |
 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |

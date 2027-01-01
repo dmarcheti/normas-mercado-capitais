@@ -7,47 +7,53 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 607 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 613 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 48 |
-| 2025 | 65 |
-| 2024 | 95 |
-| 2023 | 143 |
-| 2022 | 180 |
-| 2021 | 210 |
-| 2020 | 227 |
-| 2019 | 260 |
-| 2018 | 294 |
-| 2017 | 322 |
-| 2016 | 340 |
-| 2015 | 353 |
-| 2014 | 359 |
-| 2013 | 379 |
-| 2012 | 390 |
-| 2011 | 399 |
-| 2010 | 412 |
-| 2009 | 440 |
-| 2008 | 451 |
-| 2007 | 465 |
-| 2006 | 478 |
-| 2005 | 503 |
-| 2004 | 519 |
-| 2003 | 542 |
-| 2002 | 555 |
-| 2001 | 566 |
-| 2000 | 578 |
-| 1999 | 592 |
-| 1998 | 595 |
-| 1997 | 598 |
-| 1996 | 600 |
+| 2025 | 71 |
+| 2024 | 101 |
+| 2023 | 149 |
+| 2022 | 186 |
+| 2021 | 216 |
+| 2020 | 233 |
+| 2019 | 266 |
+| 2018 | 300 |
+| 2017 | 328 |
+| 2016 | 346 |
+| 2015 | 359 |
+| 2014 | 365 |
+| 2013 | 385 |
+| 2012 | 396 |
+| 2011 | 405 |
+| 2010 | 418 |
+| 2009 | 446 |
+| 2008 | 457 |
+| 2007 | 471 |
+| 2006 | 484 |
+| 2005 | 509 |
+| 2004 | 525 |
+| 2003 | 548 |
+| 2002 | 561 |
+| 2001 | 572 |
+| 2000 | 584 |
+| 1999 | 598 |
+| 1998 | 601 |
+| 1997 | 604 |
+| 1996 | 606 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| pas | 19957.008474/2025-95 | 2026-12-15 | condenacao | Apurar eventual infração ao disposto no art. 3º da Resolução CVM nº 62/2022, em razão da realização de operações fraudulentas no mercado de… | cvm-pas-19957-008474-2025-95 | fichas/pas/2026-09.md |
+| pas | 19957.010747/2019-13 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-010747-2019-13 | fichas/pas/2026-08.md |
+| pas | 19957.007218/2020-76 | 2026-12-03 | parcial | Suposta operação fraudulenta em captação indireta de recursos do público investidor por emissões privadas de ações posteriormente… | cvm-pas-19957-007218-2020-76 | fichas/pas/2026-08.md |
+| pas | 19957.014207/2022-12 | 2026-11-24 | condenacao | Apurar infração ao item I c/c item II, alínea “d”, da Instrução CVM nº 08/1979, por suposta prática não equitativa no mercado de valores… | cvm-pas-19957-014207-2022-12 | fichas/pas/2026-08.md |
+| pas | 19957.010958/2018-75 | 2026-11-10 | parcial | Apurar eventuais infrações ao item I c/c item II, alínea “c”, da Instrução CVM nº 8/1979, pela prática de operação fraudulenta no mercado… | cvm-pas-19957-010958-2018-75 | fichas/pas/2026-08.md |
 | pas | 19957.011239/2025-09 | 2026-11-03 | condenacao | Apurar eventuais irregularidades relacionadas à prática de operação fraudulenta e ao exercício irregular da atividade de administração de… | cvm-pas-19957-011239-2025-09 | fichas/pas/2026-07.md |
 | pas | 19957.003286/2024-90 | 2026-10-22 | — | PAS sobre suposta operação fraudulenta com recursos da UEG Araucária Ltda. em ativos ligados à GBX Tietê II, entre 2014 e 2017. O diretor… | cvm-pas-19957-003286-2024-90 | fichas/pas/2026-06.md |
 | pas | 19957.000728/2022-84 | 2026-10-21 | — | PAS por operação fraudulenta na aquisição de cédulas de crédito bancário para fundo e por quebra do dever de diligência da gestora. Voto de… | cvm-pas-19957-000728-2022-84 | fichas/pas/2026-05.md |
+| acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. VIOLAÇÃO DOS DEVERES DE PROBIDADE, BOA-FÉ E ÉTICA PROFISSIONAL. PRÁTICA NÃO EQUITATIVA… | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | Apurar irregularidades atreladas à 3ª emissão de cotas do Brazil Realty FII, sob a alegação de operação fraudulenta no mercado de capitais… | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
 | pas | 19957.005363/2021-01 | 2026-09-08 | absolvicao | Apurar suposta criação de condições artificiais de demanda, oferta ou preço de valores mobiliários em transferência de cotas do Brazil… | cvm-pas-19957-005363-2021-01 | fichas/pas/2026-04.md |
 | acordao-crsfn | 19957.013886/2022-02 | 2026-08-11 | parcial | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. VALORES MOBILIÁRIOS. IRREGULARIDADES RELACIONADAS A PRÁTICAS NÃO EQUITATIVAS… | crsfn-19957-013886-2022-02 | fichas/crsfn/2026-03.md |

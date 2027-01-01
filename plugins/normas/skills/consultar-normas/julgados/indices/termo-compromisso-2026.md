@@ -8,6 +8,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|
 | 19957.006870/2026-69 | 2026-11-03 | rejeitado | O Colegiado rejeitou proposta de termo de compromisso de acionista de companhia aberta, por não divulgar tempestivamente alterações de… | cvm-col-20261103-d3651 | fichas/tc/2026-03.md |
+| 19957.001404/2024-25 | 2026-11-03 | aceito | O Colegiado aceitou proposta de termo de compromisso de proponente acusado de usar informação privilegiada (art. 155, §4º, da Lei… | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | 19957.010124/2025-99 | 2026-10-27 | outro | O Colegiado rejeitou, por unanimidade, as propostas da Riza Securitizadora (ex-Virgo) e de dois de seus administradores, acompanhando o… | cvm-col-20261027-d3584 | fichas/tc/2026-03.md |
 | 19957.010124/2025-99 | 2026-08-04 | — | O Colegiado discutiu propostas de termo de compromisso apresentadas pela Virgo Companhia de Securitização (atual Riza Securitizadora) e por… | cvm-col-20260804-d3584 | fichas/tc/2026-03.md |
 | 19957.012115/2025-32 | 2026-08-04 | rejeitado | O Colegiado rejeitou, acompanhando o parecer do Comitê, as propostas de termo de compromisso de quatro proponentes em PAS por manipulação… | cvm-col-20260804-d3497 | fichas/tc/2026-03.md |

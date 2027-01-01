@@ -39,7 +39,7 @@ Este subíndice tem 496 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 19957.015353/2025-08 | 2026-11-03 | outro | O Colegiado aprovou, por unanimidade, a celebração de acordo de cooperação entre a CVM e a FGV, por meio do FGV AGRO e da Escola de Direito… | cvm-col-20261103-d3621 | fichas/colegiado/2026-04.md |
+| decisao-colegiado | 19957.015353/2025-08 | 2026-11-03 | outro | O Colegiado aprovou, por unanimidade, a celebração de acordo de cooperação entre a CVM e a FGV, por meio do FGV AGRO e da Escola de Direito… | cvm-col-20261103-d3621 | fichas/colegiado/2026-05.md |
 | decisao-colegiado | 19957.018303/2025-74 | 2026-08-07 | outro | O Colegiado tomou conhecimento da atualização apresentada pela SEP e pela STI sobre a transferência do Sistema Empresas.Net da B3 para a… | cvm-col-20260807-d3449 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.009933/2021-24 | 2026-08-04 | — | O Colegiado iniciou a discussão de proposta de termo aditivo ao acordo de cooperação entre a CVM e a ANBIMA. Retirado de pauta. | cvm-col-20260804-d2696 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.015319/2025-25 | 2026-07-14 | outro | O Colegiado aprovou, por unanimidade, a celebração de acordo de cooperação técnica entre a CVM e a União, por intermédio da Receita… | cvm-col-20260714-d3560 | fichas/colegiado/2026-03.md |

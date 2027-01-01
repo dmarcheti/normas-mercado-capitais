@@ -7,41 +7,43 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 420 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 422 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 45 |
-| 2025 | 55 |
-| 2024 | 74 |
-| 2023 | 95 |
-| 2022 | 111 |
-| 2021 | 118 |
-| 2020 | 121 |
-| 2019 | 138 |
-| 2018 | 155 |
-| 2017 | 172 |
-| 2016 | 186 |
-| 2015 | 204 |
-| 2014 | 221 |
-| 2013 | 236 |
-| 2012 | 251 |
-| 2011 | 265 |
-| 2010 | 279 |
-| 2009 | 290 |
-| 2008 | 312 |
-| 2007 | 325 |
-| 2006 | 343 |
-| 2005 | 359 |
-| 2004 | 370 |
-| 2003 | 375 |
-| 2002 | 385 |
-| 2001 | 398 |
-| 2000 | 410 |
-| 1998 | 417 |
+| 2025 | 57 |
+| 2024 | 76 |
+| 2023 | 97 |
+| 2022 | 113 |
+| 2021 | 120 |
+| 2020 | 123 |
+| 2019 | 140 |
+| 2018 | 157 |
+| 2017 | 174 |
+| 2016 | 188 |
+| 2015 | 206 |
+| 2014 | 223 |
+| 2013 | 238 |
+| 2012 | 253 |
+| 2011 | 267 |
+| 2010 | 281 |
+| 2009 | 292 |
+| 2008 | 314 |
+| 2007 | 327 |
+| 2006 | 345 |
+| 2005 | 361 |
+| 2004 | 372 |
+| 2003 | 377 |
+| 2002 | 387 |
+| 2001 | 400 |
+| 2000 | 412 |
+| 1998 | 419 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| acordao-crsfn | 19957.007774/2025-57 | 2026-12-02 | condenacao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE ADMINISTRAÇÃO PROFISSIONAL DE CARTEIRA DE VALORES… | crsfn-19957-007774-2025-57 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. EXERCÍCIO IRREGULAR DA ATIVIDADE DE AGENTE AUTÔNOMO DE INVESTIMENTO (AAI). Caracterização… | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
 | pas | 19957.021543/2024-75 | 2026-11-03 | condenacao | Apurar suposto exercício da atividade de administração profissional de carteira de valores mobiliários sem prévia autorização da CVM, em… | cvm-pas-19957-021543-2024-75 | fichas/pas/2026-07.md |
 | pas | 19957.012863/2025-15 | 2026-11-03 | condenacao | Apurar infrações aos arts. 16 e 19 da Lei nº 6.385/1976, em razão do exercício de atividade de intermediação no mercado de valores… | cvm-pas-19957-012863-2025-15 | fichas/pas/2026-07.md |
 | pas | 19957.004453/2025-09 | 2026-10-21 | — | PAS de rito simplificado por administração profissional de carteira sem autorização (art. 23 da Lei 6.385/1976; art. 2º da Resolução CVM… | cvm-pas-19957-004453-2025-09 | fichas/pas/2026-05.md |

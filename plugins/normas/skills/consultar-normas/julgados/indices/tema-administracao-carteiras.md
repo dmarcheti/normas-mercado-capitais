@@ -7,44 +7,45 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 482 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 483 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 60 |
-| 2024 | 80 |
-| 2023 | 100 |
-| 2022 | 106 |
-| 2021 | 126 |
-| 2020 | 139 |
-| 2019 | 153 |
-| 2018 | 171 |
-| 2017 | 194 |
-| 2016 | 215 |
-| 2015 | 251 |
-| 2014 | 268 |
-| 2013 | 281 |
-| 2012 | 298 |
-| 2011 | 319 |
-| 2010 | 337 |
-| 2009 | 360 |
-| 2008 | 372 |
-| 2007 | 397 |
-| 2006 | 420 |
-| 2005 | 437 |
-| 2004 | 455 |
-| 2003 | 462 |
-| 2002 | 465 |
-| 2001 | 469 |
-| 2000 | 470 |
-| 1999 | 471 |
-| 1998 | 474 |
-| 1997 | 479 |
+| 2025 | 61 |
+| 2024 | 81 |
+| 2023 | 101 |
+| 2022 | 107 |
+| 2021 | 127 |
+| 2020 | 140 |
+| 2019 | 154 |
+| 2018 | 172 |
+| 2017 | 195 |
+| 2016 | 216 |
+| 2015 | 252 |
+| 2014 | 269 |
+| 2013 | 282 |
+| 2012 | 299 |
+| 2011 | 320 |
+| 2010 | 338 |
+| 2009 | 361 |
+| 2008 | 373 |
+| 2007 | 398 |
+| 2006 | 421 |
+| 2005 | 438 |
+| 2004 | 456 |
+| 2003 | 463 |
+| 2002 | 466 |
+| 2001 | 470 |
+| 2000 | 471 |
+| 1999 | 472 |
+| 1998 | 475 |
+| 1997 | 480 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | O Colegiado negou provimento a recurso contra indeferimento de credenciamento de administrador de carteiras por notório saber, acompanhando… | cvm-col-20261103-d3650 | fichas/colegiado/2026-04.md |
+| pas | 19957.017563/2025-22 | 2026-11-03 | condenacao | Apurar as responsabilidades da REAG TRUST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.atualmente denominada CBSF Distribuidora de… | cvm-pas-19957-017563-2025-22 | fichas/pas/2026-07.md |
+| decisao-colegiado | 19957.014802/2026-73 | 2026-11-03 | indeferido | O Colegiado negou provimento a recurso contra indeferimento de credenciamento de administrador de carteiras por notório saber, acompanhando… | cvm-col-20261103-d3650 | fichas/colegiado/2026-05.md |
 | pas | 19957.005017/2025-49 | 2026-08-26 | — | PAS sobre desenquadramento da carteira do OABPrev-RJ Multimercado Previdência FI (arts. 92, I, e 104, §2º, da Instrução CVM 555/2014). A… | cvm-pas-19957-005017-2025-49 | fichas/pas/2026-04.md |
 | decisao-colegiado | 19957.016734/2025-04 | 2026-08-04 | indeferido | O Colegiado negou provimento a recurso contra o indeferimento, pela SIN, de pedido de credenciamento como administrador de carteiras, por… | cvm-col-20260804-d3485 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.011257/2025-82 | 2026-07-21 | nao-provido | O Colegiado negou provimento a recurso de administradora de carteiras contra cancelamento do credenciamento, acompanhando a SIN. Registro… | cvm-col-20260721-d3548 | fichas/colegiado/2026-03.md |

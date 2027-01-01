@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 2889 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 2892 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 6º (50); art. 8º (57); art. 9º (64); art. 10 (71); art. 11 (78); art. 12 (84); art. 13 (91); art. 14 (99)
 art. 15 (110); art. 17 (133); art. 20 (140); art. 25 (146); art. 41 (152); art. 42 (158); art. 45 (167)
@@ -35,17 +35,17 @@ art. 379 (1518); art. 387 (1524); art. 389 (1530); art. 396 (1536); art. 397 (15
 art. 401 (1555); art. 408 (1563); art. 417 (1569); art. 418 (1575); art. 430 (1581); art. 431 (1587)
 art. 432 (1593); art. 447 (1599); art. 451 (1607); art. 458 (1613); art. 460 (1619); art. 461 (1627)
 art. 463 (1637); art. 472 (1644); art. 473 (1660); art. 475 (1666); art. 485 (1674); art. 487 (1688)
-art. 489 (1697); art. 492 (1722); art. 493 (1729); art. 495 (1735); art. 496 (1741); art. 497 (1747)
-art. 502 (1753); art. 503 (1759); art. 507 (1766); art. 509 (1774); art. 514 (1780); art. 515 (1786)
-art. 527 (1794); art. 535 (1800); art. 538 (1847); art. 542 (1854); art. 543-C (1860); art. 545 (1871)
-art. 552 (1878); art. 557 (1884); art. 563 (1893); art. 585 (1901); art. 591 (1915); art. 692 (1922)
-art. 712 (1930); art. 716 (1936); art. 748 (1942); art. 750 (1949); art. 758 (1956); art. 783 (1963)
-art. 784 (1971); art. 786 (1979); art. 808 (1986); art. 867 (1992); art. 876 (1999); art. 879 (2005)
-art. 890 (2013); art. 926 (2020); art. 927 (2026); art. 932 (2035); art. 941 (2042); art. 942 (2048)
-art. 961 (2055); art. 966 (2061); art. 995 (2068); art. 998 (2076); art. 1.003 (2082); art. 1.005 (2088)
-art. 1.008 (2095); art. 1.012 (2101); art. 1.013 (2108); art. 1.022 (2115); art. 1.024 (2131)
-art. 1.026 (2139); art. 1.039 (2145); art. 1.046 (2151); art. 1.052 (2157); art. 1.067 (2163)
-Citada sem dispositivo identificado (2169)
+art. 489 (1697); art. 492 (1723); art. 493 (1730); art. 495 (1736); art. 496 (1742); art. 497 (1748)
+art. 502 (1754); art. 503 (1760); art. 507 (1767); art. 509 (1775); art. 514 (1781); art. 515 (1787)
+art. 527 (1795); art. 535 (1801); art. 538 (1848); art. 542 (1855); art. 543-C (1861); art. 545 (1872)
+art. 552 (1879); art. 557 (1885); art. 563 (1894); art. 585 (1902); art. 591 (1916); art. 692 (1923)
+art. 712 (1931); art. 716 (1937); art. 748 (1943); art. 750 (1950); art. 758 (1957); art. 783 (1964)
+art. 784 (1972); art. 786 (1980); art. 808 (1987); art. 867 (1993); art. 876 (2000); art. 879 (2006)
+art. 890 (2014); art. 926 (2021); art. 927 (2027); art. 932 (2036); art. 941 (2043); art. 942 (2049)
+art. 961 (2056); art. 966 (2062); art. 995 (2069); art. 998 (2077); art. 1.003 (2083); art. 1.005 (2089)
+art. 1.008 (2096); art. 1.012 (2102); art. 1.013 (2109); art. 1.022 (2116); art. 1.024 (2132)
+art. 1.026 (2140); art. 1.039 (2146); art. 1.046 (2152); art. 1.052 (2158); art. 1.067 (2164)
+Citada sem dispositivo identificado (2170)
 
 ## art. 6º
 
@@ -1711,6 +1711,7 @@ Citada sem dispositivo identificado (2169)
 | art. 489, § 1º, inciso IV | acordao-crsfn | RJ2018/7396 | 2022-02-08 | parcial | crsfn-10372-100090-2021-04 | fichas/crsfn/2022-01.md |
 | art. 489, § 1º, inciso IV | acordao-crsfn | 19957.009739/2021-49 | 2023-12-04 | condenacao | crsfn-10372-100117-2023-12 | fichas/crsfn/2023-10.md |
 | art. 489, § 1º, inciso IV | acordao-crsfn | 19957.008185/2021-62 | 2023-11-07 | outro | crsfn-10372-100157-2022-83-2 | fichas/crsfn/2023-09.md |
+| art. 489, § 1º, inciso IV | acordao-crsfn | 19957.004415/2016-57 | 2026-11-17 | outro | crsfn-10372-100149-2023-18-2 | fichas/crsfn/2026-04.md |
 | art. 489, § 1º, inciso IV | decisao-colegiado | 19957.001770/2022-12 | 2022-09-13 | conhecimento | cvm-col-20220913-d2683 | fichas/colegiado/2022-13.md |
 | art. 489, § 1º, inciso IV | pas | 19957.011654/2019-14; 06/2016 | 2020-11-03 | — | cvm-pas-19957-011654-2019-14 | fichas/pas/2020-09.md |
 | art. 489, § 1º, inciso IV | pas | 19957.010613/2019-01 | 2024-10-29 | parcial | cvm-pas-19957-010613-2019-01 | fichas/pas/2024-18.md |
@@ -2170,11 +2171,13 @@ Citada sem dispositivo identificado (2169)
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.004416/2016-00 | 2026-11-17 | outro | crsfn-10372-100118-2023-67-2 | fichas/crsfn/2026-04.md |
 | decisao-colegiado | 19957.016195/2026-86 | 2026-10-27 | deferido | cvm-col-20261027-d3644 | fichas/colegiado/2026-04.md |
 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
 | pas | 19957.004207/2021-15 | 2026-08-26 | — | cvm-pas-19957-004207-2021-15 | fichas/pas/2026-03.md |
 | decisao-colegiado | 19957.003474/2025-07 | 2026-08-25 | parcial | cvm-col-20260825-d3540 | fichas/colegiado/2026-04.md |
-| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
+| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | termo-compromisso | 19957.008954/2025-56 | 2026-06-30 | aceito | cvm-col-20260630-d3546 | fichas/tc/2026-02.md |
 | acordao-crsfn | 19957.003685/2023-70 | 2026-06-10 | condenacao | crsfn-19957-003685-2023-70 | fichas/crsfn/2026-02.md |
 | acordao-crsfn | 19957.004416/2016-00 | 2026-02-11 | parcial | crsfn-10372-100118-2023-67 | fichas/crsfn/2026-01.md |

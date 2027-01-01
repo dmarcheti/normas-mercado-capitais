@@ -682,6 +682,7 @@ Por pasta da CVM (superintendência), do mais recente ao mais antigo. A CVM não
 
 | Ofício | Data | Assunto | Situação | Texto |
 |---|---|---|---|---|
+| Ofício Circular CVM/SSE 04/26 | 2026-11-16 | Divulgação de informações ao mercado pelas companhias securitizadoras | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0426.md |
 | Ofício Circular CVM/SSE 03/26 | 2026-09-11 | Impossibilidade de vinculação da taxa de performance de FIDC à remuneração da consultoria. | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0326.md |
 | Ofício Circular CVM/SSE 02/26 | 2026-04-30 | Esclarecimento sobre o preenchimento de CRIs no informe trimestral de FII | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0226.md |
 | Ofício Circular CVM/SSE 01/26 | 2026-02-06 | Envio das informações periódicas e as multas cominatórias ordinárias pelos atrasos. | não informada pela CVM | cvm/oficios-circulares/sse1/oc-sse-0126.md |

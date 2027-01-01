@@ -9,32 +9,32 @@ Norma: [cvm/resolucoes/0044.md](../../normas/cvm/resolucoes/0044.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 542 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 2º | 39 |
-| art. 3º | 90 |
-| art. 4º | 149 |
-| art. 5º | 165 |
-| art. 6º | 174 |
-| art. 8º | 232 |
-| art. 11 | 249 |
-| art. 12 | 270 |
-| art. 13 | 295 |
-| art. 14 | 362 |
-| art. 15 | 408 |
-| art. 16 | 414 |
-| art. 18 | 425 |
-| art. 19 | 431 |
-| art. 27 | 452 |
-| art. 28 | 458 |
-| art. 44 | 465 |
-| art. 45 | 471 |
-| art. 49 | 477 |
-| art. 66 | 483 |
-| art. 83 | 489 |
-| Citada sem dispositivo identificado | 502 |
+| art. 3º | 91 |
+| art. 4º | 150 |
+| art. 5º | 166 |
+| art. 6º | 175 |
+| art. 8º | 233 |
+| art. 11 | 250 |
+| art. 12 | 272 |
+| art. 13 | 297 |
+| art. 14 | 366 |
+| art. 15 | 412 |
+| art. 16 | 418 |
+| art. 18 | 429 |
+| art. 19 | 435 |
+| art. 27 | 456 |
+| art. 28 | 462 |
+| art. 44 | 469 |
+| art. 45 | 475 |
+| art. 49 | 481 |
+| art. 66 | 487 |
+| art. 83 | 493 |
+| Citada sem dispositivo identificado | 506 |
 
 ## art. 2º
 
@@ -60,6 +60,7 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 | art. 2º | termo-compromisso | 19957.000663/2025-10 | 2025-10-07 | aceito | cvm-col-20251007-d3381 | fichas/tc/2025-04.md |
 | art. 2º | termo-compromisso | 19957.006380/2023-10 | 2025-10-14 | aceito | cvm-col-20251014-d3401 | fichas/tc/2025-05.md |
 | art. 2º | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
+| art. 2º | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 2º | pas | 19957.005390/2017-90 | 2023-10-31 | parcial | cvm-pas-19957-005390-2017-90 | fichas/pas/2023-13.md |
 | art. 2º | pas | 19957.001695/2023-71 | 2024-12-17 | condenacao | cvm-pas-19957-001695-2023-71 | fichas/pas/2024-22.md |
 | art. 2º | pas | 19957.001830/2021-16 | 2024-07-02 | condenacao | cvm-pas-19957-001830-2021-16 | fichas/pas/2024-09.md |
@@ -220,7 +221,7 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 | art. 6º, parágrafo único | termo-compromisso | 19957.001815/2025-00 | 2025-11-11 | aceito | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |
 | art. 6º, parágrafo único | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
 | art. 6º, parágrafo único | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
-| art. 6º, parágrafo único | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| art. 6º, parágrafo único | termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | art. 6º, parágrafo único | termo-compromisso | 19957.009588/2025-52 | 2026-04-07 | aceito | cvm-col-20260407-d3509 | fichas/tc/2026-01.md |
 | art. 6º, parágrafo único | termo-compromisso | 19957.009587/2025-16 | 2026-06-23 | aceito | cvm-col-20260623-d3553 | fichas/tc/2026-02.md |
 | art. 6º, parágrafo único | pas | 19957.007550/2019-05 | 2023-12-21 | condenacao | cvm-pas-19957-007550-2019-05 | fichas/pas/2023-19.md |
@@ -259,6 +260,7 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 | art. 11 | termo-compromisso | 19957.004081/2024-21 | 2025-02-04 | aceito | cvm-col-20250204-d3222 | fichas/tc/2025-01.md |
 | art. 11 | termo-compromisso | 19957.014756/2023-60 | 2025-02-18 | aceito | cvm-col-20250218-d3226 | fichas/tc/2025-01.md |
 | art. 11 | decisao-colegiado | 19957.002328/2025-56 | 2025-08-12 | nao-provido | cvm-col-20250812-d3324 | fichas/colegiado/2025-08.md |
+| art. 11 | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | art. 11 | pas | 19957.016206/2023-85 | 2024-11-26 | parcial | cvm-pas-19957-016206-2023-85 | fichas/pas/2024-20.md |
 | art. 11, § 4º, inciso I | termo-compromisso | 19957.011788/2022-22 | 2023-03-28 | aceito | cvm-col-20230328-d2817 | fichas/tc/2023-02.md |
 | art. 11, § 5º | termo-compromisso | 19957.012140/2023-54 | 2024-03-12 | aceito | cvm-col-20240312-d3028 | fichas/tc/2024-01.md |
@@ -334,6 +336,7 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 | art. 13 | termo-compromisso | 19957.003236/2023-21 | 2025-12-02 | aceito | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | art. 13 | termo-compromisso | 19957.000374/2024-30 | 2026-04-07 | aceito | cvm-col-20260407-d3467 | fichas/tc/2026-01.md |
 | art. 13 | termo-compromisso | 19957.000946/2023-08 | 2026-06-23 | rejeitado | cvm-col-20260623-d3392 | fichas/tc/2026-02.md |
+| art. 13 | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 13 | pas | 19957.005390/2017-90 | 2023-10-31 | parcial | cvm-pas-19957-005390-2017-90 | fichas/pas/2023-13.md |
 | art. 13 | pas | 19957.001830/2021-16 | 2024-07-02 | condenacao | cvm-pas-19957-001830-2021-16 | fichas/pas/2024-09.md |
 | art. 13 | pas | 19957.009219/2019-11 | 2024-07-02 | absolvicao | cvm-pas-19957-009219-2019-11 | fichas/pas/2024-09.md |
@@ -354,6 +357,7 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 | art. 13, § 1º, inciso I | termo-compromisso | 19957.008298/2023-20 | 2024-04-16 | aceito | cvm-col-20240416-d2997 | fichas/tc/2024-02.md |
 | art. 13, § 1º, inciso I | termo-compromisso | 19957.001404/2024-25 | 2024-12-17 | rejeitado | cvm-col-20241217-d3193 | fichas/tc/2024-07.md |
 | art. 13, § 1º, inciso I | termo-compromisso | 19957.000663/2025-10 | 2025-10-07 | aceito | cvm-col-20251007-d3381 | fichas/tc/2025-04.md |
+| art. 13, § 1º, inciso I | termo-compromisso | 19957.001404/2024-25 | 2026-11-03 | aceito | cvm-col-20261103-d3193 | fichas/tc/2026-03.md |
 | art. 13, § 1º, inciso I | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
 | art. 13, § 1º, inciso II | pas | 19957.010788/2019-18 | 2026-07-28 | absolvicao | cvm-pas-19957-010788-2019-18 | fichas/pas/2026-02.md |
 | art. 13, § 1º, inciso V | termo-compromisso | 19957.013397/2022-42 | 2023-04-11 | aceito | cvm-col-20230411-d2834 | fichas/tc/2023-03.md |
@@ -503,7 +507,8 @@ Este subíndice tem 537 linhas e uma leitura única é cortada em silêncio pert
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
+| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.009862/2026-74 | 2026-07-14 | provido | cvm-col-20260714-d3573 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 19957.006217/2026-08 | 2026-04-28 | indeferido | cvm-col-20260428-d3526 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.003343/2025-11 | 2026-03-24 | parcial | cvm-col-20260324-d3438 | fichas/colegiado/2026-01.md |

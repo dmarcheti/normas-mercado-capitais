@@ -9,19 +9,20 @@ Norma: [cvm/resolucoes/0080.md](../../normas/cvm/resolucoes/0080.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 728 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 740 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
-art. 1º (26); art. 2º (32); art. 3º (38); art. 5º (48); art. 6º (60); art. 7º (72); art. 7º-B (78)
-art. 11 (84); art. 13 (90); art. 14 (96); art. 15 (107); art. 16 (133); art. 17 (142); art. 18 (152)
-art. 19 (159); art. 20 (166); art. 21 (173); art. 22 (180); art. 24 (206); art. 25 (223); art. 26 (246)
-art. 27 (253); art. 28 (272); art. 29 (280); art. 30 (287); art. 31 (299); art. 33 (326); art. 36 (361)
-art. 40 (367); art. 41 (373); art. 42 (379); art. 43 (390); art. 44 (396); art. 46 (403); art. 48 (410)
-art. 49 (420); art. 50 (440); art. 51 (448); art. 52 (458); art. 53 (465); art. 55 (473); art. 57 (481)
-art. 58 (495); art. 59 (506); art. 60 (519); art. 61 (531); art. 62 (540); art. 63 (546); art. 65 (552)
-art. 67 (570); art. 485 (578); Anexo A, art. 1º (585); Anexo A, art. 2º (594); Anexo F, art. 1º (602)
-Anexo F, art. 2º-A (609); Anexo J, art. 1º (615); Anexo J, art. 2º (623); Anexo J, art. 3º (629)
-Anexo J, art. 5º (643); Anexo K, art. 2º (649); Anexo K, art. 3º (657); Anexo K, art. 6º (663)
-Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identificado (686)
+art. 1º (27); art. 2º (33); art. 3º (39); art. 5º (49); art. 6º (61); art. 7º (73); art. 7º-B (79)
+art. 11 (85); art. 13 (91); art. 14 (97); art. 15 (108); art. 16 (134); art. 17 (143); art. 18 (153)
+art. 19 (160); art. 20 (167); art. 21 (174); art. 22 (181); art. 24 (209); art. 25 (226); art. 26 (249)
+art. 27 (256); art. 28 (276); art. 29 (284); art. 30 (291); art. 31 (303); art. 33 (331); art. 36 (366)
+art. 40 (372); art. 41 (378); art. 42 (384); art. 43 (395); art. 44 (401); art. 46 (408); art. 48 (415)
+art. 49 (425); art. 50 (445); art. 51 (453); art. 52 (463); art. 53 (470); art. 55 (478); art. 57 (486)
+art. 58 (500); art. 59 (511); art. 60 (524); art. 61 (536); art. 62 (545); art. 63 (551); art. 65 (557)
+art. 67 (575); art. 485 (583); Anexo A, art. 1º (590); Anexo A, art. 2º (599); Anexo F, art. 1º (607)
+Anexo F, art. 2º-A (614); Anexo J, art. 1º (620); Anexo J, art. 2º (628); Anexo J, art. 3º (634)
+Anexo J, art. 5º (648); Anexo K, art. 2º (654); Anexo K, art. 3º (663); Anexo K, art. 6º (669)
+Anexo I, art. 1º (677); Anexo I, art. 2º (683); Anexo I, art. 3º (692)
+Citada sem dispositivo identificado (698)
 
 ## art. 1º
 
@@ -197,10 +198,12 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 | art. 22, inciso III | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 22, inciso III | pas | 19957.001045/2025-97 | 2026-05-12 | parcial | cvm-pas-19957-001045-2025-97 | fichas/pas/2026-01.md |
 | art. 22, inciso III | pas | 19957.011231/2025-34 | 2026-10-02 | — | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
+| art. 22, inciso III | pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 | art. 22, inciso IX | termo-compromisso | 19957.019653/2024-77 | 2025-10-07 | rejeitado | cvm-col-20251007-d3383 | fichas/tc/2025-04.md |
 | art. 22, inciso IX | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 22, inciso V | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 22, inciso V | pas | 19957.001045/2025-97 | 2026-05-12 | parcial | cvm-pas-19957-001045-2025-97 | fichas/pas/2026-01.md |
+| art. 22, inciso V | pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 | art. 22, inciso XXXI | decisao-colegiado | 19957.001127/2025-31 | 2025-12-09 | nao-provido | cvm-col-20251209-d3360 | fichas/colegiado/2025-12.md |
 
 ## art. 24
@@ -268,6 +271,7 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 | art. 27, § 2º | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 27, § 2º | pas | 19957.001045/2025-97 | 2026-05-12 | parcial | cvm-pas-19957-001045-2025-97 | fichas/pas/2026-01.md |
 | art. 27, § 2º | pas | 19957.011231/2025-34 | 2026-10-02 | — | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
+| art. 27, § 2º | pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 
 ## art. 28
 
@@ -316,12 +320,13 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 | art. 31, inciso II | termo-compromisso | 19957.000073/2024-14 | 2024-10-22 | aceito | cvm-col-20241022-d3160 | fichas/tc/2024-06.md |
 | art. 31, inciso II | termo-compromisso | 19957.003639/2024-51 | 2025-02-25 | rejeitado | cvm-col-20250225-d3229 | fichas/tc/2025-01.md |
 | art. 31, inciso II | termo-compromisso | 19957.002327/2025-10 | 2026-03-31 | outro | cvm-col-20260331-d3406 | fichas/tc/2026-01.md |
-| art. 31, inciso II | decisao-colegiado | 19957.018203/2026-29 | 2026-11-16 | deferido | cvm-col-20261116-d3662 | fichas/colegiado/2026-04.md |
+| art. 31, inciso II | decisao-colegiado | 19957.018203/2026-29 | 2026-11-16 | deferido | cvm-col-20261116-d3662 | fichas/colegiado/2026-05.md |
 | art. 31, inciso II | pas | 19957.002348/2023-65 | 2024-01-30 | parcial | cvm-pas-19957-002348-2023-65 | fichas/pas/2024-01.md |
 | art. 31, inciso II | pas | 19957.014716/2023-18 | 2024-12-17 | condenacao | cvm-pas-19957-014716-2023-18 | fichas/pas/2024-22.md |
 | art. 31, inciso II | pas | 19957.001044/2025-42 | 2026-07-14 | parcial | cvm-pas-19957-001044-2025-42 | fichas/pas/2026-02.md |
 | art. 31, inciso II | pas | 19957.001045/2025-97 | 2026-05-12 | parcial | cvm-pas-19957-001045-2025-97 | fichas/pas/2026-01.md |
 | art. 31, inciso II | pas | 19957.011231/2025-34 | 2026-10-02 | — | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
+| art. 31, inciso II | pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 
 ## art. 33
 
@@ -650,6 +655,7 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| Anexo K art. 2º | acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | Anexo K art. 2º | pas | 19957.001918/2024-81 | 2025-12-18 | parcial | cvm-pas-19957-001918-2024-81 | fichas/pas/2025-12.md |
 | Anexo K art. 2º, inciso IV | pas | 19957.001918/2024-81 | 2025-12-18 | parcial | cvm-pas-19957-001918-2024-81 | fichas/pas/2025-12.md |
 | Anexo K art. 2º, § 1º | decisao-colegiado | 19957.009400/2025-76 | 2025-08-20 | indeferido | cvm-col-20250820-d3344 | fichas/colegiado/2025-08.md |
@@ -664,7 +670,7 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
-| Anexo K art. 6º | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| Anexo K art. 6º | decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | Anexo K art. 6º | pas | 19957.009206/2018-61 | 2023-04-11 | parcial | cvm-pas-19957-009206-2018-61 | fichas/pas/2023-03.md |
 | Anexo K art. 6º, § 2º, inciso III | decisao-colegiado | 19957.006603/2025-19; 19957.006664/2025-78 | 2025-06-16 | deferido | cvm-col-20250616-d3297 | fichas/colegiado/2025-05.md |
 
@@ -682,6 +688,12 @@ Anexo I, art. 1º (671); Anexo I, art. 2º (677); Citada sem dispositivo identif
 | Anexo I art. 2º, inciso I | decisao-colegiado | 19957.006217/2026-08 | 2026-04-28 | indeferido | cvm-col-20260428-d3526 | fichas/colegiado/2026-02.md |
 | Anexo I art. 2º, inciso II | decisao-colegiado | 19957.006217/2026-08 | 2026-04-28 | indeferido | cvm-col-20260428-d3526 | fichas/colegiado/2026-02.md |
 | Anexo I art. 2º, inciso III | decisao-colegiado | 19957.006217/2026-08 | 2026-04-28 | indeferido | cvm-col-20260428-d3526 | fichas/colegiado/2026-02.md |
+
+## Anexo I, art. 3º
+
+| Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
+|---|---|---|---|---|---|---|
+| Anexo I art. 3º | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 
 ## Citada sem dispositivo identificado
 

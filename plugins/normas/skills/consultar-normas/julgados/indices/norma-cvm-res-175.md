@@ -9,24 +9,24 @@ Norma: [cvm/resolucoes/0175/index.md](../../normas/cvm/resolucoes/0175/index.md)
 
 ## Sumário
 
-Este subíndice tem 569 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 575 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 art. 3º (31); art. 5º (43); art. 7º (52); art. 29 (58); art. 42 (64); art. 43 (70); art. 45 (76); art. 48 (83)
 art. 69 (90); art. 70 (96); art. 80 (106); art. 82 (112); art. 83 (118); art. 92 (125); art. 96 (132)
-art. 106 (139); art. 108 (149); art. 110 (157); art. 113 (164); art. 117 (170); art. 119 (176); art. 120 (186)
-art. 121 (192); art. 126 (198); art. 128 (205); art. 134 (212); art. 140 (218); Anexo I, art. 17 (225)
-Anexo I, art. 24 (231); Anexo I, art. 25 (237); Anexo I, art. 26 (243); Anexo I, art. 43 (249)
-Anexo I, art. 46 (260); Anexo I, art. 56 (266); Anexo I, art. 75 (275); Anexo II, art. 2º (281)
-Anexo II, art. 3º (288); Anexo II, art. 15 (294); Anexo II, art. 27 (302); Anexo II, art. 30 (308)
-Anexo II, art. 31 (320); Anexo II, art. 32 (326); Anexo II, art. 33 (332); Anexo II, art. 34 (338)
-Anexo II, art. 35 (344); Anexo II, art. 36 (350); Anexo II, art. 37 (358); Anexo II, art. 41 (364)
-Anexo II, art. 42 (370); Anexo II, art. 44 (381); Anexo II, art. 45 (388); Anexo II, art. 51 (396)
-Anexo III, art. 2º (402); Anexo III, art. 11 (408); Anexo III, art. 16 (414); Anexo III, art. 29 (421)
-Anexo III, art. 30 (427); Anexo III, art. 31 (433); Anexo III, art. 32 (440); Anexo III, art. 33 (447)
-Anexo III, art. 36 (454); Anexo III, art. 40 (460); Anexo III, art. 42 (466); Anexo IV, art. 4º (473)
-Anexo IV, art. 20 (479); Anexo IV, art. 21 (485); Anexo V, art. 50 (492); Anexo V, art. 52 (498)
-Anexo VI, art. 2º (504); Anexo VI, art. 13 (510); Anexo C, art. 4º (516)
-Citada sem dispositivo identificado (522)
+art. 106 (139); art. 108 (149); art. 110 (157); art. 113 (164); art. 117 (170); art. 119 (176); art. 120 (189)
+art. 121 (195); art. 126 (201); art. 128 (208); art. 134 (215); art. 140 (221); Anexo I, art. 17 (228)
+Anexo I, art. 24 (234); Anexo I, art. 25 (240); Anexo I, art. 26 (246); Anexo I, art. 43 (252)
+Anexo I, art. 46 (263); Anexo I, art. 56 (269); Anexo I, art. 75 (278); Anexo II, art. 2º (284)
+Anexo II, art. 3º (291); Anexo II, art. 15 (297); Anexo II, art. 27 (305); Anexo II, art. 30 (311)
+Anexo II, art. 31 (323); Anexo II, art. 32 (329); Anexo II, art. 33 (335); Anexo II, art. 34 (341)
+Anexo II, art. 35 (347); Anexo II, art. 36 (353); Anexo II, art. 37 (361); Anexo II, art. 41 (367)
+Anexo II, art. 42 (373); Anexo II, art. 44 (384); Anexo II, art. 45 (391); Anexo II, art. 51 (399)
+Anexo III, art. 2º (405); Anexo III, art. 11 (411); Anexo III, art. 16 (418); Anexo III, art. 29 (425)
+Anexo III, art. 30 (431); Anexo III, art. 31 (437); Anexo III, art. 32 (444); Anexo III, art. 33 (451)
+Anexo III, art. 36 (458); Anexo III, art. 40 (465); Anexo III, art. 42 (471); Anexo IV, art. 4º (478)
+Anexo IV, art. 20 (484); Anexo IV, art. 21 (490); Anexo V, art. 50 (497); Anexo V, art. 52 (503)
+Anexo VI, art. 2º (509); Anexo VI, art. 13 (515); Anexo C, art. 4º (521)
+Citada sem dispositivo identificado (527)
 
 ## art. 3º
 
@@ -178,9 +178,12 @@ Citada sem dispositivo identificado (522)
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 119 | decisao-colegiado | 19957.001217/2025-22 | 2025-07-08 | outro | cvm-col-20250708-d3284 | fichas/colegiado/2025-06.md |
-| art. 119 | decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | cvm-col-20261103-d3632 | fichas/colegiado/2026-04.md |
+| art. 119 | decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
+| art. 119 | decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | cvm-col-20261103-d3632 | fichas/colegiado/2026-05.md |
 | art. 119, § 1º | decisao-colegiado | 19957.001217/2025-22 | 2025-07-08 | outro | cvm-col-20250708-d3284 | fichas/colegiado/2025-06.md |
-| art. 119, § 1º, inciso II | decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | cvm-col-20261103-d3632 | fichas/colegiado/2026-04.md |
+| art. 119, § 1º | decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
+| art. 119, § 1º, inciso II | decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
+| art. 119, § 1º, inciso II | decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | cvm-col-20261103-d3632 | fichas/colegiado/2026-05.md |
 | art. 119, § 2º | decisao-colegiado | 19957.001217/2025-22 | 2025-07-08 | outro | cvm-col-20250708-d3284 | fichas/colegiado/2025-06.md |
 
 ## art. 120
@@ -409,6 +412,7 @@ Citada sem dispositivo identificado (522)
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| Anexo III art. 11 | decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
 | Anexo III art. 11, § 2º | decisao-colegiado | 19957.001758/2024-70 | 2025-04-01 | parcial | cvm-col-20250401-d3129 | fichas/colegiado/2025-03.md |
 
 ## Anexo III, art. 16
@@ -455,6 +459,7 @@ Citada sem dispositivo identificado (522)
 
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
+| Anexo III art. 36, inciso I | decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
 | Anexo III art. 36, inciso III, alínea a | decisao-colegiado | 19957.008240/2024-67 | 2025-06-17 | nao-provido | cvm-col-20250617-d3251 | fichas/colegiado/2025-05.md |
 
 ## Anexo III, art. 40
@@ -525,6 +530,7 @@ Citada sem dispositivo identificado (522)
 |---|---|---|---|---|---|
 | pas | 19957.005017/2025-49 | 2026-08-26 | — | cvm-pas-19957-005017-2025-49 | fichas/pas/2026-04.md |
 | decisao-colegiado | — | 2025-12-03 | outro | cvm-col-20251203-d3468 | fichas/colegiado/2025-12.md |
+| termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | decisao-colegiado | 19957.007979/2016-41 | 2025-10-15 | outro | cvm-col-20251015-d2097 | fichas/colegiado/2025-10.md |
 | decisao-colegiado | 19957.002090/2023-05 | 2025-05-06 | nao-provido | cvm-col-20250506-d3242 | fichas/colegiado/2025-04.md |
 | pas | 19957.003953/2021-91 | 2025-04-01 | extincao | cvm-pas-19957-003953-2021-91 | fichas/pas/2025-03.md |

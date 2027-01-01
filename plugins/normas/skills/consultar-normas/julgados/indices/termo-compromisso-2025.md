@@ -7,11 +7,12 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|
-| 19957.007640/2025-36 | 2025-12-16 | aceito | O Colegiado, por unanimidade, aceitou proposta de termo de compromisso de R$ 400.000,00 do diretor de relações com investidores da… | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| 19957.007640/2025-36 | 2025-12-16 | aceito | O Colegiado, por unanimidade, aceitou proposta de termo de compromisso de R$ 400.000,00 do diretor de relações com investidores da… | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | 19957.020738/2024-06 | 2025-12-16 | aceito | O Colegiado aceitou, acompanhando o Comitê, proposta de termo de compromisso de R$ 705.000,00 à CVM, ajustada pelo Comitê a partir de R$… | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
 | 19957.003236/2023-21 | 2025-12-02 | aceito | O Colegiado aceitou, por unanimidade, a proposta de termo de compromisso de um membro do conselho de administração da 3R Petroleum Óleo e… | cvm-col-20251202-d3425 | fichas/tc/2025-05.md |
 | 19957.003588/2023-87 | 2025-12-02 | aceito | O Colegiado, por maioria, aceitou proposta conjunta de termo de compromisso de sete conselheiros do IRB - Brasil Resseguros S.A., de R$… | cvm-col-20251202-d3228 | fichas/tc/2025-05.md |
 | 19957.007976/2020-94 | 2025-12-02 | rejeitado | O Colegiado rejeitou, por unanimidade, novas propostas de termo de compromisso de cinco proponentes, em PAS com outros 14 acusados, por… | cvm-col-20251202-d2655 | fichas/tc/2025-05.md |
+| 19957.003286/2024-90 | 2025-11-25 | aceito | O Colegiado aceitou, por maioria, proposta conjunta de termo de compromisso de distribuidora e de seu diretor responsável, acusados de… | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | 19957.003043/2025-32 | 2025-11-18 | aceito | O Colegiado aceitou, por unanimidade, a proposta de termo de compromisso do diretor de relações com investidores da Zamp S.A., por suposta… | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
 | 19957.018693/2024-00 | 2025-11-11 | aceito | O Colegiado aceitou, por unanimidade, a proposta conjunta de termo de compromisso de dois gestores de FIA acusados de manipulação de preços… | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |
 | 19957.001815/2025-00 | 2025-11-11 | aceito | O Colegiado aceitou, acompanhando o Comitê, proposta de termo de compromisso de R$ 330.000,00 à CVM, ajustada pelo Comitê a partir de R$… | cvm-col-20251111-d3415 | fichas/tc/2025-05.md |

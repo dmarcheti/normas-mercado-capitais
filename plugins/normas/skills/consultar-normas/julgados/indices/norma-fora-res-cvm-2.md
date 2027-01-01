@@ -31,7 +31,7 @@ Norma: fora do acervo.
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
 | pas | 19957.008202/2025-95 | 2026-10-21 | — | cvm-pas-19957-008202-2025-95 | fichas/pas/2026-06.md |
-| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | pas | 19957.016074/2024-72 | 2025-10-21 | condenacao | cvm-pas-19957-016074-2024-72 | fichas/pas/2025-08.md |
 | pas | 19957.001865/2024-06 | 2024-11-05 | condenacao | cvm-pas-19957-001865-2024-06 | fichas/pas/2024-18.md |
 | pas | 19957.001888/2024-11 | 2024-10-08 | condenacao | cvm-pas-19957-001888-2024-11 | fichas/pas/2024-15.md |

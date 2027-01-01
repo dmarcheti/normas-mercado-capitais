@@ -138,7 +138,7 @@ Norma: fora do acervo.
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | termo-compromisso | 19957.001225/2018-40 | 2023-08-15 | aceito | cvm-col-20230815-d1168 | fichas/tc/2023-05.md |
 | pas | 19957.008642/2019-02 | 2023-07-25 | condenacao | cvm-pas-19957-008642-2019-02 | fichas/pas/2023-08.md |
 | pas | 19957.004415/2016-57 | 2023-05-31 | parcial | cvm-pas-19957-004415-2016-57 | fichas/pas/2023-05.md |

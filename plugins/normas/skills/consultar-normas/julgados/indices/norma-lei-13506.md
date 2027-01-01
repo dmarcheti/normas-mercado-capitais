@@ -9,7 +9,7 @@ Norma: [leis/lei-13506.md](../../normas/leis/lei-13506.md) (texto vigente hoje; 
 
 ## Sumário
 
-Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 1090 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -37,11 +37,11 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 | art. 29 | 231 |
 | art. 30 | 278 |
 | art. 34 | 286 |
-| art. 35 | 350 |
-| art. 36 | 357 |
-| art. 245 | 363 |
-| art. 293 | 369 |
-| Citada sem dispositivo identificado | 375 |
+| art. 35 | 351 |
+| art. 36 | 359 |
+| art. 245 | 365 |
+| art. 293 | 371 |
+| Citada sem dispositivo identificado | 377 |
 
 ## art. 2º
 
@@ -304,6 +304,7 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 | art. 34 | decisao-colegiado | 19957.000592/2019-15 | 2020-10-06 | deferido | cvm-col-20201006-d1671 | fichas/colegiado/2020-16.md |
 | art. 34 | decisao-colegiado | 19957.007543/2019-03 | 2020-10-06 | deferido | cvm-col-20201006-d1688 | fichas/colegiado/2020-16.md |
 | art. 34 | decisao-colegiado | 19957.002296/2020-84; 19957.001134/2025-33 | 2025-04-15 | nao-provido | cvm-col-20250415-d2014 | fichas/colegiado/2025-03.md |
+| art. 34 | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | art. 34 | pas | RJ2015/12087 | 2018-07-24 | parcial | cvm-pas-rj2015-12087 | fichas/pas/2018-11.md |
 | art. 34 | pas | RJ2015/5813 | 2018-07-13 | condenacao | cvm-pas-rj2015-5813 | fichas/pas/2018-10.md |
 | art. 34 | pas | RJ2016/7089 | 2018-07-13 | condenacao | cvm-pas-rj2016-7089 | fichas/pas/2018-10.md |
@@ -352,6 +353,7 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 35 | acordao-crsfn | 19957.010438/2017-81; RJ2018/00370 | 2023-11-07 | parcial | crsfn-10372-100235-2021-69 | fichas/crsfn/2023-09.md |
+| art. 35 | decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | art. 35, § 2º | decisao-colegiado | RJ2014/14763 | 2018-07-24 | indeferido | cvm-col-20180724-d9997 | fichas/colegiado/2018-13.md |
 
 ## art. 36
@@ -376,8 +378,12 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.001300/2023-30 | 2026-12-02 | parcial | crsfn-19957-001300-2023-30 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | pas | 19957.008202/2025-95 | 2026-10-21 | — | cvm-pas-19957-008202-2025-95 | fichas/pas/2026-06.md |
 | pas | 19957.000728/2022-84 | 2026-10-21 | — | cvm-pas-19957-000728-2022-84 | fichas/pas/2026-05.md |
+| acordao-crsfn | 19957.002595/2017-13 | 2026-10-13 | parcial | crsfn-10372-000081-2025-30 | fichas/crsfn/2026-04.md |
 | pas | 19957.011231/2025-34 | 2026-10-02 | — | cvm-pas-19957-011231-2025-34 | fichas/pas/2026-05.md |
 | pas | 19957.007976/2020-94 | 2026-09-08 | parcial | cvm-pas-19957-007976-2020-94 | fichas/pas/2026-04.md |
 | pas | 19957.001811/2025-13 | 2026-09-08 | condenacao | cvm-pas-19957-001811-2025-13 | fichas/pas/2026-04.md |
@@ -414,7 +420,7 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 | pas | 19957.007759/2020-02 | 2025-12-18 | condenacao | cvm-pas-19957-007759-2020-02 | fichas/pas/2025-12.md |
 | pas | 19957.015425/2024-28 | 2025-12-16 | condenacao | cvm-pas-19957-015425-2024-28 | fichas/pas/2025-11.md |
 | pas | 19957.008718/2020-25 | 2025-12-16 | absolvicao | cvm-pas-19957-008718-2020-25 | fichas/pas/2025-11.md |
-| termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-05.md |
+| termo-compromisso | 19957.007640/2025-36 | 2025-12-16 | aceito | cvm-col-20251216-d3433 | fichas/tc/2025-06.md |
 | termo-compromisso | 19957.020738/2024-06 | 2025-12-16 | aceito | cvm-col-20251216-d3432 | fichas/tc/2025-05.md |
 | pas | 19957.005597/2021-41 | 2025-12-09 | condenacao | cvm-pas-19957-005597-2021-41 | fichas/pas/2025-10.md |
 | pas | 19957.005572/2019-22 | 2025-12-09 | absolvicao | cvm-pas-19957-005572-2019-22 | fichas/pas/2025-10.md |
@@ -423,6 +429,7 @@ Este subíndice tem 1083 linhas e uma leitura única é cortada em silêncio per
 | acordao-crsfn | 19957.013476/2024-15 | 2025-12-02 | condenacao | crsfn-19957-013476-2024-15 | fichas/crsfn/2025-07.md |
 | acordao-crsfn | 19957.006440/2021-32 | 2025-12-02 | outro | crsfn-10372-000165-2024-92-4 | fichas/crsfn/2025-07.md |
 | pas | 19957.013886/2022-02 | 2025-11-25 | parcial | cvm-pas-19957-013886-2022-02 | fichas/pas/2025-09.md |
+| termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | termo-compromisso | 19957.003043/2025-32 | 2025-11-18 | aceito | cvm-col-20251118-d3420 | fichas/tc/2025-05.md |
 | pas | 19957.015871/2024-32 | 2025-11-11 | condenacao | cvm-pas-19957-015871-2024-32 | fichas/pas/2025-09.md |
 | termo-compromisso | 19957.018693/2024-00 | 2025-11-11 | aceito | cvm-col-20251111-d3417 | fichas/tc/2025-05.md |

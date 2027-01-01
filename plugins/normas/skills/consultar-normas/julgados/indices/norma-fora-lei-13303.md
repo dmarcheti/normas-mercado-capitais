@@ -9,7 +9,7 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 284 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 285 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -22,19 +22,19 @@ Este subíndice tem 284 linhas e uma leitura única é cortada em silêncio pert
 | art. 15 | 95 |
 | art. 16 | 102 |
 | art. 17 | 109 |
-| art. 19 | 182 |
-| art. 20 | 190 |
-| art. 22 | 198 |
-| art. 25 | 204 |
-| art. 26 | 211 |
-| art. 27 | 221 |
-| art. 85 | 229 |
-| art. 86 | 235 |
-| art. 91 | 241 |
-| art. 147 | 250 |
-| art. 195 | 256 |
-| art. 265 | 262 |
-| Citada sem dispositivo identificado | 268 |
+| art. 19 | 183 |
+| art. 20 | 191 |
+| art. 22 | 199 |
+| art. 25 | 205 |
+| art. 26 | 212 |
+| art. 27 | 222 |
+| art. 85 | 230 |
+| art. 86 | 236 |
+| art. 91 | 242 |
+| art. 147 | 251 |
+| art. 195 | 257 |
+| art. 265 | 263 |
+| Citada sem dispositivo identificado | 269 |
 
 ## art. 1º
 
@@ -170,6 +170,7 @@ Este subíndice tem 284 linhas e uma leitura única é cortada em silêncio pert
 | art. 17, § 2º, inciso III | decisao-colegiado | 19957.003858/2017-10 | 2018-10-09 | nao-provido | cvm-col-20181009-d0820 | fichas/colegiado/2018-18.md |
 | art. 17, § 2º, inciso III | pas | 19957.007469/2023-01 | 2024-12-18 | absolvicao | cvm-pas-19957-007469-2023-01 | fichas/pas/2024-23.md |
 | art. 17, § 2º, inciso IV | pas | 19957.007469/2023-01 | 2024-12-18 | absolvicao | cvm-pas-19957-007469-2023-01 | fichas/pas/2024-23.md |
+| art. 17, § 2º, inciso V | acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
 | art. 17, § 2º, inciso V | decisao-colegiado | 19957.010666/2022-19 | 2022-08-16 | conhecimento | cvm-col-20220816-d2671 | fichas/colegiado/2022-12.md |
 | art. 17, § 2º, inciso V | decisao-colegiado | 19957.003455/2023-19 | 2023-08-15 | conhecimento | cvm-col-20230815-d2906 | fichas/colegiado/2023-09.md |
 | art. 17, § 2º, inciso V | termo-compromisso | 19957.002393/2023-10 | 2024-03-12 | rejeitado | cvm-col-20240312-d2928 | fichas/tc/2024-01.md |

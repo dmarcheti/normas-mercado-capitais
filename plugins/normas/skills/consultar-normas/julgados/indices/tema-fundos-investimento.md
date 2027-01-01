@@ -7,48 +7,51 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 856 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 859 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 46 |
-| 2025 | 51 |
-| 2024 | 72 |
-| 2023 | 92 |
-| 2022 | 126 |
-| 2021 | 158 |
-| 2020 | 187 |
-| 2019 | 210 |
-| 2018 | 226 |
-| 2017 | 234 |
-| 2016 | 254 |
-| 2015 | 281 |
-| 2014 | 313 |
-| 2013 | 345 |
-| 2012 | 390 |
-| 2011 | 438 |
-| 2010 | 476 |
-| 2009 | 510 |
-| 2008 | 553 |
-| 2007 | 598 |
-| 2006 | 653 |
-| 2005 | 708 |
-| 2004 | 767 |
-| 2003 | 787 |
-| 2002 | 801 |
-| 2001 | 821 |
-| 2000 | 827 |
-| 1999 | 841 |
-| 1998 | 849 |
+| 2025 | 53 |
+| 2024 | 75 |
+| 2023 | 95 |
+| 2022 | 129 |
+| 2021 | 161 |
+| 2020 | 190 |
+| 2019 | 213 |
+| 2018 | 229 |
+| 2017 | 237 |
+| 2016 | 257 |
+| 2015 | 284 |
+| 2014 | 316 |
+| 2013 | 348 |
+| 2012 | 393 |
+| 2011 | 441 |
+| 2010 | 479 |
+| 2009 | 513 |
+| 2008 | 556 |
+| 2007 | 601 |
+| 2006 | 656 |
+| 2005 | 711 |
+| 2004 | 770 |
+| 2003 | 790 |
+| 2002 | 804 |
+| 2001 | 824 |
+| 2000 | 830 |
+| 1999 | 844 |
+| 1998 | 852 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
-| decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | O Colegiado discutiu pedido de dispensa do reembolso a cotistas dissidentes na incorporação de FII, sob o art. 119, §1º, II, da RCVM 175. A… | cvm-col-20261103-d3632 | fichas/colegiado/2026-04.md |
+| pas | 19957.007581/2020-91 | 2026-12-15 | parcial | Apurar eventuais infrações relacionadas à adoção de políticas, procedimentos e controles internos inadequados para o gerenciamento do risco… | cvm-pas-19957-007581-2020-91 | fichas/pas/2026-09.md |
+| decisao-colegiado | 175/2022; 19957.001563/2026-91 | 2026-11-03 | — | O Colegiado discutiu pedido de dispensa do reembolso a cotistas dissidentes na incorporação de FII, sob o art. 119, §1º, II, da RCVM 175. A… | cvm-col-20261103-d3632 | fichas/colegiado/2026-05.md |
+| decisao-colegiado | 175/2022; 19957.015127/2025-19 | 2026-11-03 | parcial | O Colegiado deferiu dispensa do direito de reembolso (art. 119, §1º, II, da Resolução CVM 175) em incorporações de fundos imobiliários… | cvm-col-20261103-d3568 | fichas/colegiado/2026-05.md |
 | acordao-crsfn | 19957.001254/2023-79 | 2026-09-15 | outro | EMBARGOS DE DECLARAÇÃO. CVM. ALEGAÇÃO DE ERRO MATERIAL, CONTRADIÇÃO E OMISSÃO NO ACÓRDÃO CRSFN Nº 79/2026. Inexatidão material no item 3 do… | crsfn-19957-001254-2023-79-2 | fichas/crsfn/2026-03.md |
 | acordao-crsfn | 19957.001254/2023-79 | 2026-07-14 | condenacao | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. FUNDOS DE INVESTIMENTO. FALHA NO DEVER DE DILIGÊNCIA NA GESTÃO DO BRA1 FUNDO DE… | crsfn-19957-001254-2023-79 | fichas/crsfn/2026-02.md |
 | decisao-colegiado | 19957.011018/2025-22 | 2026-06-30 | indeferido | O Colegiado indeferiu pedido de dispensa do art. 30, I, do Anexo Normativo II da RCVM 175, que exige registro de direitos creditórios em… | cvm-col-20260630-d3503 | fichas/colegiado/2026-03.md |
 | decisao-colegiado | 175/2022; 19957.006935/2025-95 | 2026-05-19 | deferido | O Colegiado, acompanhando a SIN, concedeu dispensa do art. 52 do Anexo V da RCVM 175 a nove BDR-ETF lastreados em ETFs ativos da J.P… | cvm-col-20260519-d3539 | fichas/colegiado/2026-03.md |
 | pas | 19957.008718/2020-25 | 2025-12-16 | absolvicao | Apurar suposta operação fraudulenta na administração e na destinação dos recursos do Fundo de Investimento em Participações Cais Mauá do… | cvm-pas-19957-008718-2020-25 | fichas/pas/2025-11.md |
+| termo-compromisso | 19957.003286/2024-90 | 2025-11-25 | aceito | O Colegiado aceitou, por maioria, proposta conjunta de termo de compromisso de distribuidora e de seu diretor responsável, acusados de… | cvm-col-20251125-d3301 | fichas/tc/2025-05.md |
 | decisao-colegiado | 19957.007979/2016-41 | 2025-10-15 | outro | O Colegiado aprovou o edital e a minuta de reforma do Anexo III da RCVM 175 (FII) para a Consulta Pública SDM 06/2025. Temas: subordinação… | cvm-col-20251015-d2097 | fichas/colegiado/2025-10.md |
 | decisao-colegiado | 19957.018284/2024-03 | 2025-09-16 | indeferido | O Colegiado, acompanhando a SSE, indeferiu à Artesanal dispensa dos arts. 2º, II, e 44, §1º, do Anexo II da RCVM 175 para aplicar liquidez… | cvm-col-20250916-d3350 | fichas/colegiado/2025-09.md |
 | decisao-colegiado | 19957.008208/2024-81 | 2025-09-09 | outro | O Colegiado, por unanimidade, acompanhando a SIN, homologou a desistência de consulta e de pedidos de dispensa de cinco fundos XP Crédito… | cvm-col-20250909-d3286 | fichas/colegiado/2025-09.md |

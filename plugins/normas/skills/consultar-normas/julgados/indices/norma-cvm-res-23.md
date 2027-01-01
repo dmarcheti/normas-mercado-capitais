@@ -9,7 +9,7 @@ Norma: [cvm/resolucoes/0023.md](../../normas/cvm/resolucoes/0023.md) (texto vige
 
 ## Sumário
 
-Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 424 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
@@ -17,34 +17,34 @@ Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio pert
 | art. 2º | 56 |
 | art. 3º | 66 |
 | art. 4º | 74 |
-| art. 5º | 83 |
-| art. 6º | 91 |
-| art. 6º-A | 97 |
-| art. 7º | 113 |
-| art. 11 | 130 |
-| art. 15 | 140 |
-| art. 16 | 148 |
-| art. 17 | 160 |
-| art. 18 | 168 |
-| art. 19 | 187 |
-| art. 20 | 195 |
-| art. 22 | 216 |
-| art. 23 | 222 |
-| art. 25 | 232 |
-| art. 30 | 246 |
-| art. 31 | 254 |
-| art. 31-A | 267 |
-| art. 31-B | 284 |
-| art. 31-C | 294 |
-| art. 31-D | 300 |
-| art. 32 | 309 |
-| art. 33 | 317 |
-| art. 34 | 324 |
-| art. 37 | 344 |
-| art. 38 | 361 |
-| art. 415 | 371 |
-| art. 736 | 377 |
-| Citada sem dispositivo identificado | 383 |
+| art. 5º | 84 |
+| art. 6º | 92 |
+| art. 6º-A | 99 |
+| art. 7º | 115 |
+| art. 11 | 132 |
+| art. 15 | 143 |
+| art. 16 | 151 |
+| art. 17 | 163 |
+| art. 18 | 171 |
+| art. 19 | 190 |
+| art. 20 | 198 |
+| art. 22 | 219 |
+| art. 23 | 225 |
+| art. 25 | 235 |
+| art. 30 | 249 |
+| art. 31 | 257 |
+| art. 31-A | 270 |
+| art. 31-B | 287 |
+| art. 31-C | 297 |
+| art. 31-D | 303 |
+| art. 32 | 312 |
+| art. 33 | 320 |
+| art. 34 | 327 |
+| art. 37 | 347 |
+| art. 38 | 364 |
+| art. 415 | 374 |
+| art. 736 | 380 |
+| Citada sem dispositivo identificado | 386 |
 
 ## art. 1º
 
@@ -76,6 +76,7 @@ Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio pert
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 4º | decisao-colegiado | 19957.005047/2021-21 | 2021-09-14 | conhecimento | cvm-col-20210914-d2250 | fichas/colegiado/2021-15.md |
+| art. 4º, inciso I | decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 | art. 4º, inciso II | decisao-colegiado | 19957.005047/2021-21 | 2021-07-27 | nao-provido | cvm-col-20210727-d2250 | fichas/colegiado/2021-12.md |
 | art. 4º, inciso II | decisao-colegiado | 19957.005047/2021-21 | 2021-09-14 | conhecimento | cvm-col-20210914-d2250 | fichas/colegiado/2021-15.md |
 | art. 4º, inciso VI | decisao-colegiado | 19957.002055/2022-05 | 2023-05-23 | nao-provido | cvm-col-20230523-d2804 | fichas/colegiado/2023-06.md |
@@ -93,6 +94,7 @@ Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio pert
 | Dispositivo | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|---|
 | art. 6º | decisao-colegiado | 19957.000742/2022-88 | 2022-04-05 | nao-provido | cvm-col-20220405-d2552 | fichas/colegiado/2022-05.md |
+| art. 6º, inciso IV | decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 
 ## art. 6º-A
 
@@ -136,6 +138,7 @@ Este subíndice tem 421 linhas e uma leitura única é cortada em silêncio pert
 | art. 11 | decisao-colegiado | 19957.014220/2023-44 | 2024-04-02 | nao-provido | cvm-col-20240402-d3046 | fichas/colegiado/2024-04.md |
 | art. 11, parágrafo único | decisao-colegiado | 19957.000355/2022-41 | 2022-03-08 | nao-provido | cvm-col-20220308-d2490 | fichas/colegiado/2022-03.md |
 | art. 11, parágrafo único | decisao-colegiado | 19957.014220/2023-44 | 2024-04-02 | nao-provido | cvm-col-20240402-d3046 | fichas/colegiado/2024-04.md |
+| art. 11, parágrafo único | decisao-colegiado | 19957.011561/2025-20 | 2026-07-21 | conhecimento | cvm-col-20260721-d3525 | fichas/colegiado/2026-03.md |
 
 ## art. 15
 

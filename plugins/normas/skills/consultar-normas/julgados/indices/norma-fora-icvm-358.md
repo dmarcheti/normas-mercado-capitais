@@ -9,60 +9,60 @@ Norma: fora do acervo.
 
 ## Sumário
 
-Este subíndice tem 3047 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 3050 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | art. 1º | 67 |
 | art. 2º | 78 |
 | art. 3º | 361 |
-| art. 4º | 768 |
-| art. 5º | 826 |
-| art. 6º | 869 |
-| art. 7º | 1238 |
-| art. 8º | 1289 |
-| art. 9º | 1367 |
-| art. 10 | 1386 |
-| art. 11 | 1409 |
-| art. 12 | 1511 |
-| art. 13 | 1811 |
-| art. 14 | 2305 |
-| art. 15 | 2315 |
-| art. 15-A | 2348 |
-| art. 15-C | 2369 |
-| art. 16 | 2375 |
-| art. 17 | 2419 |
-| art. 18 | 2454 |
-| art. 19 | 2555 |
-| art. 20 | 2564 |
-| art. 21 | 2578 |
-| art. 23 | 2588 |
-| art. 24 | 2634 |
-| art. 25 | 2642 |
-| art. 26 | 2648 |
-| art. 27 | 2656 |
-| art. 30 | 2662 |
-| art. 32 | 2671 |
-| art. 35-A | 2677 |
-| art. 37 | 2683 |
-| art. 39 | 2689 |
-| art. 58 | 2696 |
-| art. 62 | 2703 |
-| art. 113 | 2709 |
-| art. 121 | 2715 |
-| art. 122 | 2723 |
-| art. 124 | 2731 |
-| art. 127 | 2737 |
-| art. 132 | 2744 |
-| art. 153 | 2756 |
-| art. 157 | 2762 |
-| art. 182 | 2772 |
-| art. 183 | 2779 |
-| art. 184 | 2785 |
-| art. 212 | 2793 |
-| art. 231 | 2799 |
-| art. 316 | 2805 |
-| Citada sem dispositivo identificado | 2812 |
+| art. 4º | 771 |
+| art. 5º | 829 |
+| art. 6º | 872 |
+| art. 7º | 1241 |
+| art. 8º | 1292 |
+| art. 9º | 1370 |
+| art. 10 | 1389 |
+| art. 11 | 1412 |
+| art. 12 | 1514 |
+| art. 13 | 1814 |
+| art. 14 | 2308 |
+| art. 15 | 2318 |
+| art. 15-A | 2351 |
+| art. 15-C | 2372 |
+| art. 16 | 2378 |
+| art. 17 | 2422 |
+| art. 18 | 2457 |
+| art. 19 | 2558 |
+| art. 20 | 2567 |
+| art. 21 | 2581 |
+| art. 23 | 2591 |
+| art. 24 | 2637 |
+| art. 25 | 2645 |
+| art. 26 | 2651 |
+| art. 27 | 2659 |
+| art. 30 | 2665 |
+| art. 32 | 2674 |
+| art. 35-A | 2680 |
+| art. 37 | 2686 |
+| art. 39 | 2692 |
+| art. 58 | 2699 |
+| art. 62 | 2706 |
+| art. 113 | 2712 |
+| art. 121 | 2718 |
+| art. 122 | 2726 |
+| art. 124 | 2734 |
+| art. 127 | 2740 |
+| art. 132 | 2747 |
+| art. 153 | 2759 |
+| art. 157 | 2765 |
+| art. 182 | 2775 |
+| art. 183 | 2782 |
+| art. 184 | 2788 |
+| art. 212 | 2796 |
+| art. 231 | 2802 |
+| art. 316 | 2808 |
+| Citada sem dispositivo identificado | 2815 |
 
 ## art. 1º
 
@@ -645,6 +645,7 @@ Este subíndice tem 3047 linhas e uma leitura única é cortada em silêncio per
 | art. 3º, § 1º | acordao-crsfn | RJ2013/2400 | 2017-06-28 | condenacao | crsfn-14262 | fichas/crsfn/2017-10.md |
 | art. 3º, § 1º | acordao-crsfn | 08/2009 | 2018-08-21 | parcial | crsfn-14324 | fichas/crsfn/2018-06.md |
 | art. 3º, § 1º | acordao-crsfn | 19957.009206/2018-61 | 2024-05-07 | parcial | crsfn-10372-100112-2023-90 | fichas/crsfn/2024-03.md |
+| art. 3º, § 1º | acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
 | art. 3º, § 1º | decisao-colegiado | RJ2002/5560 | 2004-05-18 | conhecimento | cvm-col-20040518-d01 | fichas/colegiado/2004-06.md |
 | art. 3º, § 1º | decisao-colegiado | RJ2004/5601 | 2005-03-22 | deferido | cvm-col-20050322-d10 | fichas/colegiado/2005-05.md |
 | art. 3º, § 1º | termo-compromisso | RJ2007/11305 | 2008-06-05 | aceito | cvm-col-20080605-d02 | fichas/tc/2008-04.md |
@@ -662,6 +663,7 @@ Este subíndice tem 3047 linhas e uma leitura única é cortada em silêncio per
 | art. 3º, § 2º | acordao-crsfn | RJ2013/7916 | 2017-06-27 | parcial | crsfn-14270 | fichas/crsfn/2017-09.md |
 | art. 3º, § 2º | acordao-crsfn | RJ2010/8784 | 2018-02-21 | absolvicao | crsfn-13904 | fichas/crsfn/2018-01.md |
 | art. 3º, § 2º | acordao-crsfn | 09/2009 | 2019-04-23 | parcial | crsfn-14390 | fichas/crsfn/2019-01.md |
+| art. 3º, § 2º | acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
 | art. 3º, § 2º | decisao-colegiado | RJ2002/5560 | 2004-05-18 | conhecimento | cvm-col-20040518-d01 | fichas/colegiado/2004-06.md |
 | art. 3º, § 2º | termo-compromisso | 25/2005 | 2007-12-18 | rejeitado | cvm-col-20071218-d04 | fichas/tc/2007-06.md |
 | art. 3º, § 2º | termo-compromisso | 25/2005 | 2008-07-03 | aceito | cvm-col-20080703-d01 | fichas/tc/2008-05.md |
@@ -738,6 +740,7 @@ Este subíndice tem 3047 linhas e uma leitura única é cortada em silêncio per
 | art. 3º, § 5º | acordao-crsfn | RJ2016/5733 | 2022-03-09 | parcial | crsfn-10372-100096-2020-92 | fichas/crsfn/2022-02.md |
 | art. 3º, § 5º | acordao-crsfn | 19957.004392/2020-67 | 2024-09-10 | condenacao | crsfn-10372-100045-2023-11 | fichas/crsfn/2024-05.md |
 | art. 3º, § 5º | acordao-crsfn | 19957.007552/2016-43 | 2024-10-08 | condenacao | crsfn-10372-100066-2021-67 | fichas/crsfn/2024-06.md |
+| art. 3º, § 5º | acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
 | art. 3º, § 5º | decisao-colegiado | RJ2004/5494 | 2004-12-16 | parcial | cvm-col-20041216-d04 | fichas/colegiado/2004-16.md |
 | art. 3º, § 5º | decisao-colegiado | RJ2006/3388 | 2006-08-22 | nao-provido | cvm-col-20060822-d04 | fichas/colegiado/2006-13.md |
 | art. 3º, § 5º | decisao-colegiado | RJ2007/0947 | 2007-05-22 | outro | cvm-col-20070522-d06 | fichas/colegiado/2007-08.md |

@@ -7,43 +7,49 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 679 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 685 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 47 |
-| 2025 | 53 |
-| 2024 | 67 |
-| 2023 | 84 |
-| 2022 | 117 |
-| 2021 | 144 |
-| 2020 | 163 |
-| 2019 | 198 |
-| 2018 | 229 |
-| 2017 | 279 |
-| 2016 | 320 |
-| 2015 | 351 |
-| 2014 | 380 |
-| 2013 | 405 |
-| 2012 | 434 |
-| 2011 | 449 |
-| 2010 | 464 |
-| 2009 | 488 |
-| 2008 | 518 |
-| 2007 | 540 |
-| 2006 | 558 |
-| 2005 | 581 |
-| 2004 | 602 |
-| 2003 | 622 |
-| 2002 | 650 |
-| 2001 | 661 |
-| 2000 | 669 |
-| 1998 | 675 |
-| 1997 | 676 |
-| 1996 | 677 |
+| 2025 | 59 |
+| 2024 | 73 |
+| 2023 | 90 |
+| 2022 | 123 |
+| 2021 | 150 |
+| 2020 | 169 |
+| 2019 | 204 |
+| 2018 | 235 |
+| 2017 | 285 |
+| 2016 | 326 |
+| 2015 | 357 |
+| 2014 | 386 |
+| 2013 | 411 |
+| 2012 | 440 |
+| 2011 | 455 |
+| 2010 | 470 |
+| 2009 | 494 |
+| 2008 | 524 |
+| 2007 | 546 |
+| 2006 | 564 |
+| 2005 | 587 |
+| 2004 | 608 |
+| 2003 | 628 |
+| 2002 | 656 |
+| 2001 | 667 |
+| 2000 | 675 |
+| 1998 | 681 |
+| 1997 | 682 |
+| 1996 | 683 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| acordao-crsfn | 19957.005597/2021-41 | 2026-12-02 | parcial | RECURSOS ADMINISTRATIVOS. CVM. MERCADO DE CAPITAIS. AUSÊNCIA DE DIVULGAÇÃO DE FATO RELEVANTE. DESCUMPRIMENTO DO DEVER DE DILIGÊNCIA… | crsfn-19957-005597-2021-41 | fichas/crsfn/2026-04.md |
+| pas | 19957.002545/2023-84 | 2026-11-17 | condenacao | Apurar possíveis irregularidades relacionadas aos registros contábeis da Blue Tech Solutions EQI S.A., à atuação de seus administradores e… | cvm-pas-19957-002545-2023-84 | fichas/pas/2026-08.md |
+| acordao-crsfn | 19957.001918/2024-81 | 2026-11-17 | absolvicao | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. SOCIEDADE DE CAPITAL ABERTO. DEVER DE DILIGÊNCIA. Apuração da responsabilidade de membro… | crsfn-19957-001918-2024-81 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.004415/2016-57 | 2026-11-17 | outro | EMBARGOS DE DECLARAÇÃO. ALEGAÇÃO DE OMISSÃO, CONTRADIÇÃO, OBSCURIDADE OU ERRO MATERIAL NO ACÓRDÃO CRSFN 34/2026. Inexistência dos vícios… | crsfn-10372-100149-2023-18-2 | fichas/crsfn/2026-04.md |
+| acordao-crsfn | 19957.004416/2016-00 | 2026-11-17 | outro | EMBARGOS DE DECLARAÇÃO. ALEGAÇÃO DE OMISSÕES, CONTRADIÇÕES OU ERRO MATERIAL NO ACÓRDÃO CRSFN Nº 10/2026. Ausência dos vícios apontados… | crsfn-10372-100118-2023-67-2 | fichas/crsfn/2026-04.md |
+| pas | 19957.006202/2025-51 | 2026-11-10 | absolvicao | Apurar a responsabilidade de membros do Conselho de Administração da Renova Energia S.A. por supostas infrações aos arts. 153, 154 e 156 da… | cvm-pas-19957-006202-2025-51 | fichas/pas/2026-07.md |
 | pas | 19957.011024/2019-31 | 2026-10-27 | parcial | Apurar o possível descumprimento de deveres fiduciários por administradores da Petrobras S.A., quando da aquisição da Refinaria de… | cvm-pas-19957-011024-2019-31 | fichas/pas/2026-07.md |
 | termo-compromisso | 19957.003748/2021-26 | 2026-07-21 | aceito | O Colegiado aceitou proposta de termo de compromisso de membro do conselho de administração e presidente do comitê de auditoria de… | cvm-col-20260721-d3051 | fichas/tc/2026-02.md |
 | termo-compromisso | 19957.002545/2023-84 | 2026-05-12 | rejeitado | O Colegiado, acompanhando o Comitê, rejeitou proposta de termo de compromisso apresentada por um administrador: R$ 15.000,00 e cinco anos… | cvm-col-20260512-d3391 | fichas/tc/2026-01.md |

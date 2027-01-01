@@ -16,13 +16,13 @@ Agrupadas pelo grupo temático do Estoque Regulatório da CVM; as normas contáb
 
 | Norma | Ementa | Situação | Vigente até o ato | Arquivo |
 |---|---|---|---|---|
-| Resolução CVM nº 17/2021 | Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016. | vigente | 226 | cvm/resolucoes/0017.md |
+| Resolução CVM nº 17/2021 | Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016. | vigente | 252 | cvm/resolucoes/0017.md |
 
 ## Agências de classificação de risco de crédito
 
 | Norma | Ementa | Situação | Vigente até o ato | Arquivo |
 |---|---|---|---|---|
-| Resolução CVM nº 9/2020 | Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários. | vigente | 185 | cvm/resolucoes/0009.md |
+| Resolução CVM nº 9/2020 | Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários. | vigente | 251 | cvm/resolucoes/0009.md |
 
 ## Analistas de valores mobiliários
 
@@ -82,7 +82,7 @@ Agrupadas pelo grupo temático do Estoque Regulatório da CVM; as normas contáb
 | Resolução CVM nº 70/2022 | Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao exercício de direitos previstos na Lei 6.404, de 15 de dezembro de 1976, e revoga as Instruções CVM nº 165, de 11 de dezembro de 1991, nº 282, de 26 de junho de 1998, nº 324, de 19 de janeiro de 2000, e nº 627, de 22 de junho de 2020. | vigente | redação original | cvm/resolucoes/0070.md |
 | Resolução CVM nº 77/2022 | Dispõe sobre a negociação de ações e a aquisição de debêntures de própria emissão, e revoga as Instruções CVM nº 567, de 17 de setembro de 2015, e 620, de 17 de março de 2020. | vigente | 216 | cvm/resolucoes/0077.md |
 | Resolução CVM nº 78/2022 | Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações, e revoga as Instruções CVM nº 319, de 3 de dezembro de 1999, nº 349, de 6 de março de 2001, e nº 565, de 15 de junho de 2015. | vigente | redação original | cvm/resolucoes/0078.md |
-| Resolução CVM nº 80/2022 | Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários. | vigente | 231 | cvm/resolucoes/0080.md |
+| Resolução CVM nº 80/2022 | Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários. | vigente | 252 | cvm/resolucoes/0080.md |
 | Resolução CVM nº 81/2022 | Dispõe sobre assembleias de acionistas, debenturistas e de titulares de notas promissórias e notas comerciais. | vigente | 204 | cvm/resolucoes/0081.md |
 | Resolução CVM nº 166/2022 | Dispõe sobre a forma de realização das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, por parte das companhias abertas de menor porte. | vigente | 231 | cvm/resolucoes/0166.md |
 | Resolução CVM nº 232/2025 | Dispõe sobre as regras aplicáveis ao regime de Facilitação do Acesso a Capital e de Incentivos a Listagens – FÁCIL no âmbito do mercado de capitais. | vigente | 236 | cvm/resolucoes/0232.md |
@@ -91,14 +91,14 @@ Agrupadas pelo grupo temático do Estoque Regulatório da CVM; as normas contáb
 
 | Norma | Ementa | Situação | Vigente até o ato | Arquivo |
 |---|---|---|---|---|
-| Resolução CVM nº 60/2021 | Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018. | vigente | 226 | cvm/resolucoes/0060.md |
+| Resolução CVM nº 60/2021 | Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018. | vigente | 247 | cvm/resolucoes/0060.md |
 | Resolução CVM nº 165/2022 | Equipara os Certificados de Recebíveis a que se refere a Lei nº 14.430, de 3 de agosto de 2022, aos certificados de recebíveis imobiliários e do agronegócio para fins de aplicação da Instrução CVM nº 476, de 16 de janeiro de 2009. | vigente | redação original | cvm/resolucoes/0165.md |
 
 ## Consultores de valores mobiliários
 
 | Norma | Ementa | Situação | Vigente até o ato | Arquivo |
 |---|---|---|---|---|
-| Resolução CVM nº 19/2021 | Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017. | vigente | 179 | cvm/resolucoes/0019.md |
+| Resolução CVM nº 19/2021 | Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017. | vigente | 254 | cvm/resolucoes/0019.md |
 
 ## Fundos de investimento
 
@@ -106,7 +106,7 @@ Agrupadas pelo grupo temático do Estoque Regulatório da CVM; as normas contáb
 |---|---|---|---|---|
 | Resolução CVM nº 82/2022 | Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007. | vigente | redação original | cvm/resolucoes/0082.md |
 | Resolução CVM nº 172/2022 | Promove alterações temporárias, em caráter experimental, em requisitos regulatórios relacionados ao envio e à publicidade de demonstrativos de composição e diversificação de carteira dos fundos de investimento que especifica. | vigente | redação original | cvm/resolucoes/0172.md |
-| Resolução CVM nº 175/2022 | Dispõe sobre a constituição, o funcionamento e a divulgação de informações dos fundos de investimento, bem como sobre a prestação de serviços para os fundos, e revoga as normas que especifica. | vigente | 240 | cvm/resolucoes/0175/index.md |
+| Resolução CVM nº 175/2022 | Dispõe sobre a constituição, o funcionamento e a divulgação de informações dos fundos de investimento, bem como sobre a prestação de serviços para os fundos, e revoga as normas que especifica. | vigente | 247 | cvm/resolucoes/0175/index.md |
 
 ## Identidade visual institucional
 
@@ -153,9 +153,9 @@ Agrupadas pelo grupo temático do Estoque Regulatório da CVM; as normas contáb
 | Resolução CVM nº 8/2020 | Dispõe sobre as ofertas públicas de distribuição de Certificado de Operações Estruturadas - COE e dos títulos de crédito Letra Financeira - LF e Letra Imobiliária Garantida - LIG, altera dispositivos da Instrução CVM nº 400, de 29 dezembro de 2003, da Instrução CVM nº 476, de 16 de janeiro de 2009, da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 541, de 20 de dezembro de 2013, e revoga a Instrução CVM nº 569, de 14 de outubro de 2015. | vigente | 162 | cvm/resolucoes/0008.md |
 | Resolução CVM nº 27/2021 | Dispensa a apresentação do boletim de subscrição em ofertas públicas de distribuição de valores mobiliários liquidadas por meio de sistema administrado por entidade administradora de mercados organizados de valores mobiliários, dispõe sobre a apresentação de documento de aceitação no âmbito de ofertas públicas e revoga a Deliberação CVM nº 860, de 22 de julho de 2020. | vigente | redação original | cvm/resolucoes/0027.md |
 | Resolução CVM nº 84/2022 | Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção – CEPAC e revoga as Instruções CVM nº 401, de 29 de dezembro de 2003 e nº 550, de 17 de julho de 2014. | vigente | redação original | cvm/resolucoes/0084.md |
-| Resolução CVM nº 86/2022 | Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602, de 27 de agosto de 2018. | vigente | 221 | cvm/resolucoes/0086.md |
+| Resolução CVM nº 86/2022 | Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602, de 27 de agosto de 2018. | vigente | 252 | cvm/resolucoes/0086.md |
 | Resolução CVM nº 88/2022 | Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo e revoga a Instrução CVM nº 588, de 13 de julho de 2017. | vigente | 226 | cvm/resolucoes/0088.md |
-| Resolução CVM nº 160/2022 | Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as Instruções CVM nº 400, de 29 de dezembro de 2003, CVM nº 471, de 8 de agosto de 2008, CVM nº 476, de 16 de janeiro de 2009, CVM nº 530, de 22 de novembro de 2012, e as Deliberações CVM nº 476, de 25 de janeiro de 2005, CVM nº 533, de 29 de janeiro de 2008, CVM nº 809, de 19 de fevereiro de 2019, CVM nº 818, de 30 de abril de 2019 e CVM nº 850, de 7 de abril de 2020. | vigente | 226 | cvm/resolucoes/0160.md |
+| Resolução CVM nº 160/2022 | Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as Instruções CVM nº 400, de 29 de dezembro de 2003, CVM nº 471, de 8 de agosto de 2008, CVM nº 476, de 16 de janeiro de 2009, CVM nº 530, de 22 de novembro de 2012, e as Deliberações CVM nº 476, de 25 de janeiro de 2005, CVM nº 533, de 29 de janeiro de 2008, CVM nº 809, de 19 de fevereiro de 2019, CVM nº 818, de 30 de abril de 2019 e CVM nº 850, de 7 de abril de 2020. | vigente | 252 | cvm/resolucoes/0160.md |
 | Resolução CVM nº 161/2022 | Dispõe sobre o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários e sobre as regras, procedimentos e controles internos a serem observados na intermediação de tais ofertas. | vigente | 222 | cvm/resolucoes/0161.md |
 | Resolução CVM nº 163/2022 | Dispõe sobre a oferta pública de distribuição de nota promissória e revoga a Instrução CVM nº 566, de 31 de julho de 2015. | vigente | redação original | cvm/resolucoes/0163.md |
 | Resolução CVM nº 215/2024 | Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga a Resolução nº 85, de 31 de março de 2022, e as Deliberações CVM nº 751, de 28 de março de 2016, nº 756, de 4 de novembro de 2016. | vigente | 230 | cvm/resolucoes/0215.md |

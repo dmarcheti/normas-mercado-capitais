@@ -35,6 +35,12 @@ Pareceres, ofícios-circulares e documentos de autorregulação do acervo que ci
 |---|---|---|---|---|---|
 | art. 43-A | Ofício Circular Anual 2026 CVM/SRE | oficio-circular | 2026-09-14 | cvm/oficios-circulares/sre/oc-anual-2026-sre.md | síntese, no sentido de que: (i) os artigos 43-A e 51 da Resolução CVM nº 60/2021, além do disposto no item 12.3 do Anexo E à Resolução CVM nº 160/2022 |
 
+## art. 45
+
+| Dispositivo | Documento | Tipo | Data | Arquivo | Trecho |
+|---|---|---|---|---|---|
+| art. 45 | Ofício Circular CVM/SSE 04/26 | oficio-circular | 2026-11-16 | cvm/oficios-circulares/sse1/oc-sse-0426.md | dispostas no art. 52 da RCVM 60, c/c ao art. 45 da mesma Resolução. 2. Cumpre relembrar que as companhias securitizadoras autorizadas nos termos da RCVM 60 |
+
 ## art. 47
 
 | Dispositivo | Documento | Tipo | Data | Arquivo | Trecho |
@@ -47,6 +53,12 @@ Pareceres, ofícios-circulares e documentos de autorregulação do acervo que ci
 | Dispositivo | Documento | Tipo | Data | Arquivo | Trecho |
 |---|---|---|---|---|---|
 | art. 51 | Ofício Circular Anual 2026 CVM/SRE | oficio-circular | 2026-09-14 | cvm/oficios-circulares/sre/oc-anual-2026-sre.md | síntese, no sentido de que: (i) os artigos 43-A e 51 da Resolução CVM nº 60/2021, além do disposto no item 12.3 do Anexo E à Resolução CVM nº 160/2022 |
+
+## art. 52
+
+| Dispositivo | Documento | Tipo | Data | Arquivo | Trecho |
+|---|---|---|---|---|---|
+| art. 52 | Ofício Circular CVM/SSE 04/26 | oficio-circular | 2026-11-16 | cvm/oficios-circulares/sse1/oc-sse-0426.md | informações, notadamente aquelas dispostas no art. 52 da RCVM 60, c/c ao art. 45 da mesma Resolução. 2. Cumpre relembrar que as companhias securitizadoras |
 
 ## art. 61
 

@@ -112,7 +112,7 @@ Norma: [cvm/resolucoes/0215.md](../../normas/cvm/resolucoes/0215.md) (texto vige
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
-| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-03.md |
+| decisao-colegiado | 19957.012301/2026-52 | 2026-07-24 | indeferido | cvm-col-20260724-d3583 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 19957.002560/2026-75 | 2026-05-06 | parcial | cvm-col-20260506-d3508 | fichas/colegiado/2026-02.md |
 | decisao-colegiado | 19957.008951/2024-31 | 2025-07-29 | provido | cvm-col-20250729-d3287 | fichas/colegiado/2025-07.md |
 | decisao-colegiado | 05/2023; 85/2022; 19957.007933/2018-94 | 2024-10-09 | outro | cvm-col-20241009-d2878 | fichas/colegiado/2024-11.md |

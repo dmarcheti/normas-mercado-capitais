@@ -35,7 +35,7 @@
     "titulo": "Resolução CVM nº 9/2020",
     "ementa": "Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários.",
     "situacao": "vigente",
-    "vigente_ate_ato": "185",
+    "vigente_ate_ato": "251",
     "caminho": "cvm/resolucoes/0009.md",
     "grupo": "Agências de classificação de risco de crédito"
   },
@@ -95,7 +95,7 @@
     "titulo": "Resolução CVM nº 17/2021",
     "ementa": "Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016.",
     "situacao": "vigente",
-    "vigente_ate_ato": "226",
+    "vigente_ate_ato": "252",
     "caminho": "cvm/resolucoes/0017.md",
     "grupo": "Agentes fiduciários"
   },
@@ -105,7 +105,7 @@
     "titulo": "Resolução CVM nº 19/2021",
     "ementa": "Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017.",
     "situacao": "vigente",
-    "vigente_ate_ato": "179",
+    "vigente_ate_ato": "254",
     "caminho": "cvm/resolucoes/0019.md",
     "grupo": "Consultores de valores mobiliários"
   },
@@ -435,7 +435,7 @@
     "titulo": "Resolução CVM nº 60/2021",
     "ementa": "Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018.",
     "situacao": "vigente",
-    "vigente_ate_ato": "226",
+    "vigente_ate_ato": "247",
     "caminho": "cvm/resolucoes/0060.md",
     "grupo": "Companhias securitizadoras"
   },
@@ -565,7 +565,7 @@
     "titulo": "Resolução CVM nº 80/2022",
     "ementa": "Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários.",
     "situacao": "vigente",
-    "vigente_ate_ato": "231",
+    "vigente_ate_ato": "252",
     "caminho": "cvm/resolucoes/0080.md",
     "grupo": "Companhias abertas"
   },
@@ -605,7 +605,7 @@
     "titulo": "Resolução CVM nº 86/2022",
     "ementa": "Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602, de 27 de agosto de 2018.",
     "situacao": "vigente",
-    "vigente_ate_ato": "221",
+    "vigente_ate_ato": "252",
     "caminho": "cvm/resolucoes/0086.md",
     "grupo": "Ofertas públicas"
   },
@@ -1225,7 +1225,7 @@
     "titulo": "Resolução CVM nº 160/2022",
     "ementa": "Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as Instruções CVM nº 400, de 29 de dezembro de 2003, CVM nº 471, de 8 de agosto de 2008, CVM nº 476, de 16 de janeiro de 2009, CVM nº 530, de 22 de novembro de 2012, e as Deliberações CVM nº 476, de 25 de janeiro de 2005, CVM nº 533, de 29 de janeiro de 2008, CVM nº 809, de 19 de fevereiro de 2019, CVM nº 818, de 30 de abril de 2019 e CVM nº 850, de 7 de abril de 2020.",
     "situacao": "vigente",
-    "vigente_ate_ato": "226",
+    "vigente_ate_ato": "252",
     "caminho": "cvm/resolucoes/0160.md",
     "grupo": "Ofertas públicas"
   },
@@ -1285,7 +1285,7 @@
     "titulo": "Resolução CVM nº 175/2022",
     "ementa": "Dispõe sobre a constituição, o funcionamento e a divulgação de informações dos fundos de investimento, bem como sobre a prestação de serviços para os fundos, e revoga as normas que especifica.",
     "situacao": "vigente",
-    "vigente_ate_ato": "240",
+    "vigente_ate_ato": "247",
     "caminho": "cvm/resolucoes/0175/index.md",
     "grupo": "Fundos de investimento"
   },
@@ -3493,6 +3493,15 @@
     "caminho": "cvm/oficios-circulares/sse1/oc-sse-0425.md"
   },
   {
+    "id": "cvm-oc-sse-0426",
+    "tipo": "oficio-circular",
+    "titulo": "Ofício Circular CVM/SSE 04/26",
+    "ementa": "Divulgação de informações ao mercado pelas companhias securitizadoras",
+    "situacao": "nao-informada",
+    "vigente_ate_ato": "",
+    "caminho": "cvm/oficios-circulares/sse1/oc-sse-0426.md"
+  },
+  {
     "id": "cvm-oc-sse-0523",
     "tipo": "oficio-circular",
     "titulo": "Ofício Circular CVM/SSE 05/23",
@@ -3667,7 +3676,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "leis/lei-08668.md",
-    "baixado_em": "2026-10-28"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "lei-8929",
@@ -3747,7 +3756,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "leis/lei-11033.md",
-    "baixado_em": "2026-10-28"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "lei-11076",
@@ -3888,6 +3897,16 @@
     "vigente_ate_ato": "",
     "caminho": "leis/lei-14801.md",
     "baixado_em": "2026-10-28"
+  },
+  {
+    "id": "lei-15588",
+    "tipo": "lei",
+    "titulo": "Lei nº 15.588/2026",
+    "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "leis/lei-15588.md",
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "decreto-11964",
@@ -4320,6 +4339,16 @@
     "baixado_em": "2026-10-29"
   },
   {
+    "id": "cmn-res-5004",
+    "tipo": "resolucao-cmn",
+    "titulo": "Resolução CMN nº 5.004/2022",
+    "ementa": "Dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "cmn/resolucoes/5004.md",
+    "baixado_em": "2027-01-01"
+  },
+  {
     "id": "cmn-res-5006",
     "tipo": "resolucao-cmn",
     "titulo": "Resolução CMN nº 5.006/2022",
@@ -4468,6 +4497,16 @@
     "vigente_ate_ato": "",
     "caminho": "cmn/resolucoes/5298.md",
     "baixado_em": "2026-10-29"
+  },
+  {
+    "id": "cmn-res-5350",
+    "tipo": "resolucao-cmn",
+    "titulo": "Resolução CMN nº 5.350/2026",
+    "ementa": "Altera a Resolução CMN nº 5.004, de 24 de março de 2022, que dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "cmn/resolucoes/5350.md",
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "bcb-res-38",
@@ -4730,6 +4769,16 @@
     "baixado_em": "2026-10-29"
   },
   {
+    "id": "bcb-res-609",
+    "tipo": "resolucao-bcb",
+    "titulo": "Resolução BCB nº 609/2026",
+    "ementa": "Altera a Resolução BCB nº 229, de 12 de maio de 2022, com vistas a fortalecer a disciplina na originação do crédito e a seletividade na assunção de riscos em processos estruturados.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "bcb/resolucoes/0609.md",
+    "baixado_em": "2027-01-01"
+  },
+  {
     "id": "bcb-resc-9",
     "tipo": "resolucao-conjunta",
     "titulo": "Resolução Conjunta nº 9/2024",
@@ -4758,6 +4807,16 @@
     "vigente_ate_ato": "",
     "caminho": "bcb/resolucoes-conjuntas/0013.md",
     "baixado_em": "2026-10-29"
+  },
+  {
+    "id": "bcb-resc-22",
+    "tipo": "resolucao-conjunta",
+    "titulo": "Resolução Conjunta nº 22/2026",
+    "ementa": "Estabelece condições para a negociação de direitos creditórios por instituições financeiras, sociedades de arrendamento mercantil e instituições autorizadas a funcionar pelo Banco Central do Brasil e dispõe sobre as obrigações relativas à prestação de informações ao Banco Central do Brasil e ao atendimento do devedor.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "bcb/resolucoes-conjuntas/0022.md",
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "bcb-circ-1452",
@@ -5180,6 +5239,16 @@
     "baixado_em": "2026-10-29"
   },
   {
+    "id": "bcb-in-800",
+    "tipo": "instrucao-normativa-bcb",
+    "titulo": "Instrução Normativa BCB nº 800/2026",
+    "ementa": "Altera as instruções de preenchimento, o leiaute e as instruções de programas públicos do documento de código 3040 – Dados de Risco de Crédito, do Sistema de Informações de Créditos – SCR, de que trata a Carta Circular nº 3.869, de 19 de março de 2018.",
+    "situacao": "vigente",
+    "vigente_ate_ato": "",
+    "caminho": "bcb/instrucoes-normativas/0800.md",
+    "baixado_em": "2027-01-01"
+  },
+  {
     "id": "anbima-codigo-de-administracao-de-recursos-de-terceiros",
     "tipo": "codigo-autorregulacao",
     "titulo": "Código de Administração de Recursos de Terceiros",
@@ -5507,7 +5576,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/criterios-para-criacao-e-exclusao-de-vencimentos-futuros-e-series-de-opcoes.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-administracao-de-risco-da-camara-b3",
@@ -5517,7 +5586,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/manual-de-administracao-de-risco-da-camara-b3.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-gerenciamento-de-risco-da-camara-de-cambio-b3",
@@ -5637,7 +5706,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/manual-de-normas-de-direito-de-acesso-do-balcao-b3.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-normas-de-duplicata-escritural",
@@ -5777,7 +5846,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/manual-de-normas-de-registro-de-informacoes-e-condicoes-de-instrumento-financeir.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-normas-de-registro-de-informacoes-e-condicoes-de-operacao-de-protecao",
@@ -5847,7 +5916,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/manual-de-operacoes-da-camara-de-cambio-b3.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-procedimentos-operacionais-da-camara-b3",
@@ -5857,7 +5926,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/manual-de-procedimentos-operacionais-da-camara-b3.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "b3-manual-de-procedimentos-operacionais-da-central-depositaria-de-renda-variavel-b3",
@@ -5937,7 +6006,7 @@
     "situacao": "vigente",
     "vigente_ate_ato": "",
     "caminho": "autorregulacao/b3/glossario-das-normas-do-balcao-b3.md",
-    "baixado_em": "2026-10-29"
+    "baixado_em": "2027-01-01"
   },
   {
     "id": "anbima-alinhamento-act-cvm-anbima-001-2025-enquadramento-fidc",

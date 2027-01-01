@@ -61,6 +61,11 @@ Caminhos relativos a `normas/` (a pasta do `indice.md`).
 | Resolução CVM nº 240/2026 | Altera o Anexo Normativo II da Resolução CVM nº 175, de 23 de dezembro de 2022. | cvm/alteradoras/0240.md |
 | Resolução CVM nº 244/2026 | Altera a Resolução CVM nº 193, de 20 de outubro de 2023. | cvm/alteradoras/0244.md |
 | Resolução CVM nº 245/2026 | Altera a Resolução CVM nº 50, de 31 de agosto de 2021. | cvm/alteradoras/0245.md |
+| Resolução CVM nº 247/2026 | Altera a Resolução CVM nº 60, de 23 de dezembro de 2021 e a Resolução 175, de 23 de dezembro de 2023. | cvm/alteradoras/0247.md |
 | Resolução CVM nº 248/2026 | Altera a Resolução CVM nº 67, de 10 de março de 2022. | cvm/alteradoras/0248.md |
+| Resolução CVM nº 250/2026 | Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021. | cvm/alteradoras/0250.md |
+| Resolução CVM nº 251/2026 | Altera a Resolução CVM nº 9, de 27 de outubro de 2020. | cvm/alteradoras/0251.md |
+| Resolução CVM nº 252/2026 | Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022. | cvm/alteradoras/0252.md |
+| Resolução CVM nº 254/2026 | Altera o Anexo A à Resolução CVM nº 19, de 25 de fevereiro de 2021, para incluir exame de certificação no rol de exames reconhecidos para o exercício da atividade de consultoria de valores mobiliários. | cvm/alteradoras/0254.md |
 | Instrução CVM nº 502/2011 | Altera os anexos A, B, C e D da Instrução CVM nº 489, de 14 de janeiro de 2011. | cvm/alteradoras/instrucao-0502.md |
 | Instrução CVM nº 576/2016 | Altera o Informe Mensal de FIDC, Anexo A da Instrução CVM nº 489, de 14 de janeiro de 2011. | cvm/alteradoras/instrucao-0576.md |

@@ -15,7 +15,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 | Tipo | Ano (subíndice) | Julgados |
 |---|---|---|
-| Processos Administrativos Sancionadores (PAS) | [2026](indices/pas-2026.md) | 32 |
+| Processos Administrativos Sancionadores (PAS) | [2026](indices/pas-2026.md) | 42 |
 | Processos Administrativos Sancionadores (PAS) | [2025](indices/pas-2025.md) | 49 |
 | Processos Administrativos Sancionadores (PAS) | [2024](indices/pas-2024.md) | 94 |
 | Processos Administrativos Sancionadores (PAS) | [2023](indices/pas-2023.md) | 72 |
@@ -43,8 +43,8 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Processos Administrativos Sancionadores (PAS) | [2001](indices/pas-2001.md) | 37 |
 | Processos Administrativos Sancionadores (PAS) | [2000](indices/pas-2000.md) | 19 |
 | Processos Administrativos Sancionadores (PAS) | [1999](indices/pas-1999.md) | 1 |
-| Termos de compromisso | [2026](indices/termo-compromisso-2026.md) | 27 |
-| Termos de compromisso | [2025](indices/termo-compromisso-2025.md) | 57 |
+| Termos de compromisso | [2026](indices/termo-compromisso-2026.md) | 28 |
+| Termos de compromisso | [2025](indices/termo-compromisso-2025.md) | 58 |
 | Termos de compromisso | [2024](indices/termo-compromisso-2024.md) | 72 |
 | Termos de compromisso | [2023](indices/termo-compromisso-2023.md) | 82 |
 | Termos de compromisso | [2022](indices/termo-compromisso-2022.md) | 67 |
@@ -71,7 +71,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Termos de compromisso | [2000](indices/termo-compromisso-2000.md) | 1 |
 | Termos de compromisso | [1999](indices/termo-compromisso-1999.md) | 1 |
 | Termos de compromisso | [1998](indices/termo-compromisso-1998.md) | 3 |
-| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 66 |
+| Decisões do Colegiado | [2026](indices/decisao-colegiado-2026.md) | 70 |
 | Decisões do Colegiado | [2025](indices/decisao-colegiado-2025.md) | 168 |
 | Decisões do Colegiado | [2024](indices/decisao-colegiado-2024.md) | 198 |
 | Decisões do Colegiado | [2023](indices/decisao-colegiado-2023.md) | 206 |
@@ -136,7 +136,7 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1980](indices/decisao-antiga-1980.md) | 123 |
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1979](indices/decisao-antiga-1979.md) | 79 |
 | Decisões antigas (1978 a 2001) (uma linha por decisão) | [1978](indices/decisao-antiga-1978.md) | 48 |
-| Acórdãos do CRSFN (recursos contra decisões da CVM) | [2026](indices/acordao-crsfn-2026.md) | 21 |
+| Acórdãos do CRSFN (recursos contra decisões da CVM) | [2026](indices/acordao-crsfn-2026.md) | 29 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2025](indices/acordao-crsfn-2025.md) | 48 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2024](indices/acordao-crsfn-2024.md) | 59 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [2023](indices/acordao-crsfn-2023.md) | 71 |
@@ -168,35 +168,35 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1997](indices/acordao-crsfn-1997.md) | 16 |
 | Acórdãos do CRSFN (recursos contra decisões da CVM) | [1996](indices/acordao-crsfn-1996.md) | 22 |
 
-Total: Processos Administrativos Sancionadores (PAS), 1426; Termos de compromisso, 1724; Decisões do Colegiado, 10520; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1332.
+Total: Processos Administrativos Sancionadores (PAS), 1436; Termos de compromisso, 1726; Decisões do Colegiado, 10524; Decisões antigas (1978 a 2001), 24; Acórdãos do CRSFN (recursos contra decisões da CVM), 1340.
 
 ## Por tema
 
 | Tema (subíndice) | Julgados |
 |---|---|
-| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 434 |
+| [administracao-carteiras](indices/tema-administracao-carteiras.md) | 435 |
 | [analistas-rating](indices/tema-analistas-rating.md) | 61 |
-| [assembleia-acionistas](indices/tema-assembleia-acionistas.md) | 551 |
-| [auditoria-independente](indices/tema-auditoria-independente.md) | 489 |
-| [contabil-demonstracoes](indices/tema-contabil-demonstracoes.md) | 397 |
+| [assembleia-acionistas](indices/tema-assembleia-acionistas.md) | 552 |
+| [auditoria-independente](indices/tema-auditoria-independente.md) | 490 |
+| [contabil-demonstracoes](indices/tema-contabil-demonstracoes.md) | 398 |
 | [criptoativos](indices/tema-criptoativos.md) | 20 |
 | [crowdfunding](indices/tema-crowdfunding.md) | 26 |
-| [deveres-administradores](indices/tema-deveres-administradores.md) | 631 |
+| [deveres-administradores](indices/tema-deveres-administradores.md) | 637 |
 | [divulgacao-informacoes](indices/tema-divulgacao-informacoes.md) | 1189 |
-| [exercicio-irregular](indices/tema-exercicio-irregular.md) | 374 |
-| [fundos-investimento](indices/tema-fundos-investimento.md) | 809 |
-| [informacao-privilegiada](indices/tema-informacao-privilegiada.md) | 371 |
+| [exercicio-irregular](indices/tema-exercicio-irregular.md) | 376 |
+| [fundos-investimento](indices/tema-fundos-investimento.md) | 812 |
+| [informacao-privilegiada](indices/tema-informacao-privilegiada.md) | 372 |
 | [infraestrutura-mercado](indices/tema-infraestrutura-mercado.md) | 344 |
 | [institucional](indices/tema-institucional.md) | 453 |
 | [intermediacao](indices/tema-intermediacao.md) | 926 |
-| [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 558 |
+| [manipulacao-fraude](indices/tema-manipulacao-fraude.md) | 564 |
 | [multa-cominatoria-taxa](indices/tema-multa-cominatoria-taxa.md) | 3477 |
 | [normativo](indices/tema-normativo.md) | 1027 |
 | [ofertas-publicas](indices/tema-ofertas-publicas.md) | 690 |
 | [opa](indices/tema-opa.md) | 357 |
 | [outros](indices/tema-outros.md) | 629 |
 | [pld](indices/tema-pld.md) | 97 |
-| [processual](indices/tema-processual.md) | 799 |
+| [processual](indices/tema-processual.md) | 801 |
 | [registro-emissor](indices/tema-registro-emissor.md) | 213 |
 | [securitizacao](indices/tema-securitizacao.md) | 80 |
 
@@ -210,4 +210,4 @@ Processo sem número reconhecível: [processo-outros](indices/processo-outros.md
 
 ## Por norma citada
 
-Dispositivo citado -> julgados (índice reverso), uma linha por norma, no subíndice [indices/normas-citadas.md](indices/normas-citadas.md) (2941 normas citadas).
+Dispositivo citado -> julgados (índice reverso), uma linha por norma, no subíndice [indices/normas-citadas.md](indices/normas-citadas.md) (2946 normas citadas).

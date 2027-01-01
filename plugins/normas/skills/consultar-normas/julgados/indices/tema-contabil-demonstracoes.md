@@ -7,41 +7,42 @@ Cada linha leva a uma ficha do julgado: o arquivo da coluna `Ficha` (caminho rel
 
 ## Sumário
 
-Este subíndice tem 443 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
+Este subíndice tem 444 linhas e uma leitura única é cortada em silêncio perto de 40 KB. Leia por partes: `offset` = a linha da seção abaixo, `limit` = 60. A última linha é "Fim do subíndice."; se a leitura não terminar nela, continue do ponto onde parou.
 
 | Seção | Linha |
 |---|---|
 | 2026 | 45 |
-| 2025 | 48 |
-| 2024 | 53 |
-| 2023 | 63 |
-| 2022 | 81 |
-| 2021 | 92 |
-| 2020 | 109 |
-| 2019 | 118 |
-| 2018 | 127 |
-| 2017 | 143 |
-| 2016 | 163 |
-| 2015 | 188 |
-| 2014 | 193 |
-| 2013 | 208 |
-| 2012 | 221 |
-| 2011 | 239 |
-| 2010 | 255 |
-| 2009 | 275 |
-| 2008 | 301 |
-| 2007 | 326 |
-| 2006 | 345 |
-| 2005 | 365 |
-| 2004 | 380 |
-| 2003 | 395 |
-| 2002 | 414 |
-| 2001 | 437 |
-| 2000 | 439 |
-| 1998 | 441 |
+| 2025 | 49 |
+| 2024 | 54 |
+| 2023 | 64 |
+| 2022 | 82 |
+| 2021 | 93 |
+| 2020 | 110 |
+| 2019 | 119 |
+| 2018 | 128 |
+| 2017 | 144 |
+| 2016 | 164 |
+| 2015 | 189 |
+| 2014 | 194 |
+| 2013 | 209 |
+| 2012 | 222 |
+| 2011 | 240 |
+| 2010 | 256 |
+| 2009 | 276 |
+| 2008 | 302 |
+| 2007 | 327 |
+| 2006 | 346 |
+| 2005 | 366 |
+| 2004 | 381 |
+| 2003 | 396 |
+| 2002 | 415 |
+| 2001 | 438 |
+| 2000 | 440 |
+| 1998 | 442 |
 
 | Tipo | Processo | Data | Resultado | Ementa | Id | Ficha |
 |---|---|---|---|---|---|---|
+| pas | 19957.011252/2025-50 | 2026-11-17 | condenacao | Apurar eventual responsabilidade da Diretora Financeira da REAG Investimentos S.A. por deixar de elaborar tempestivamente as demonstrações… | cvm-pas-19957-011252-2025-50 | fichas/pas/2026-08.md |
 | pas | 19957.003588/2023-87 | 2026-10-22 | — | PAS contra três diretores e o presidente do conselho de administração do IRB – Brasil Resseguros S.A., por suposta elaboração de… | cvm-pas-19957-003588-2023-87 | fichas/pas/2026-06.md |
 | pas | 19957.004207/2021-15 | 2026-08-26 | — | Processo sancionador contra cinco ex-diretores da Oi S.A. por irregularidades nas demonstrações financeiras de 2015 e 2016. Voto da… | cvm-pas-19957-004207-2021-15 | fichas/pas/2026-03.md |
 | acordao-crsfn | 19957.001933/2021-86 | 2026-07-14 | parcial | RECURSO ADMINISTRATIVO. CVM. MERCADO DE CAPITAIS. NÃO ENVIO OU ENVIO DE DEMONSTRAÇÕES FINANCEIRAS DE FORMA INCOMPLETA, INCORRETA OU FORA DO… | crsfn-19957-001933-2021-86 | fichas/crsfn/2026-03.md |

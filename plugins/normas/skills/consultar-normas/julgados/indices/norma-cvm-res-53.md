@@ -11,6 +11,7 @@ Norma: [cvm/resolucoes/0053.md](../../normas/cvm/resolucoes/0053.md) (texto vige
 
 | Tipo | Processo | Data | Resultado | Id | Ficha |
 |---|---|---|---|---|---|
+| decisao-colegiado | 19957.012291/2022-21 | 2026-08-04 | conhecimento | cvm-col-20260804-d3554 | fichas/colegiado/2026-04.md |
 | decisao-colegiado | 24/2021; 19957.009163/2025-43 | 2026-01-08 | outro | cvm-col-20260108-d3458 | fichas/colegiado/2026-01.md |
 | decisao-colegiado | 19957.007728/2021-24 | 2021-09-16 | outro | cvm-col-20210916-d0303 | fichas/colegiado/2021-15.md |
 
