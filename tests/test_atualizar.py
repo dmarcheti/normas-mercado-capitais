@@ -498,6 +498,15 @@ class TestClasses(Base):
         self.assertFalse(r["automatico"])
         self.assertIn("acervo-b3.json", r["motivo"])
 
+    def test_j_pas_so_com_extrato_usa_o_texto_do_extrato(self):
+        # o conversor só lê o extrato do SEI na origem `noticia` (como em julgados_inventario.montar)
+        sei = "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?id_documento=1"
+        d = {"tipo": "pas", "processo": "19957.000001/2026-01", "data": "2026-12-30", "url": sei, "sei_urls": [sei]}
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", url=sei, dados=dict(d, origem="extrato")))
+        self.assertEqual((e["origem"], e["noticia"], e["sei_urls"]), ("noticia", "", [sei]))
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=dict(d, origem="noticia", url="n")))
+        self.assertEqual((e["origem"], e["noticia"]), ("noticia", "n"))
+
     def test_j_julgado_novo_completo(self):
         crit, r = self.um([j("cvm-col-20261103-d3649")])
         self.assertTrue(r["automatico"], r)

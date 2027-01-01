@@ -853,8 +853,9 @@ def entrada_completa(it):
     e.setdefault("termo_urls", [])
     e.setdefault("classe", "")
     if d.get("tipo") == "pas":
-        if d.get("origem") == "noticia":
-            e.update(origem="noticia", noticia=d.get("url", ""), outras_noticias=[], pecas=[])
+        if d.get("origem") in ("noticia", "extrato"):  # só o extrato do SEI: notícia vazia
+            e.update(origem="noticia", noticia=d.get("url", "") if d["origem"] == "noticia" else "",
+                     outras_noticias=[], pecas=[])
         else:
             e.update(origem="pas", noticia="", pecas=[])
     elif "/decisoes/" in (d.get("url") or ""):
