@@ -517,24 +517,58 @@ class TestClasses(Base):
         e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=dict(d, origem="noticia", url="n")))
         self.assertEqual((e["origem"], e["noticia"]), ("noticia", "n"))
 
-    def pas_de_noticia(self, data):
-        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/julgamento"
-        self.sim.cobertura_j["cvm-pas-19957-000001-2026-01"] = []
-        return item("J", "cvm-pas-19957-000001-2026-01", (), url, data,
-                    {"tipo": "pas", "processo": "19957.000001/2026-01", "data": data, "origem": "noticia",
-                     "url": url, "sei_urls": []}, fonte="pas")
+    def test_j_pas_da_noticia_leva_as_pecas_ao_conversor(self):
+        pecas = [{"url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2026/voto.pdf", "rotulo": "voto"}]
+        d = {"tipo": "pas", "processo": "19957.000001/2026-01", "data": "2026-12-30", "url": "n", "origem": "noticia",
+             "sei_urls": ["s"], "pecas": pecas, "pendente": False}
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=d))
+        self.assertEqual((e["pecas"], e["incerteza"]), (pecas, []))
+        e = at.entrada_completa(item("J", "cvm-pas-19957-000001-2026-01", dados=dict(d, pendente=True)))
+        self.assertEqual(len(e["incerteza"]), 1)
+        self.assertIn("pendente", e["incerteza"][0])
 
-    def test_j_pas_sem_extrato_espera_a_proxima_rodada(self):
-        # sessão suspensa por vista ou extrato ainda não publicado: não há o que conferir nem gravar
-        _, r = self.um([self.pas_de_noticia(at.jc.hoje_sp())])
+    def pas_de_noticia(self, data, **dados):
+        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/julgamento"
+        return item("J", "cvm-pas-19957-000001-2026-01", (), url, data,
+                    dict({"tipo": "pas", "processo": "19957.000001/2026-01", "data": data, "origem": "noticia", "url": url,
+                          "sei_urls": [], "pendente": False, "ultima_noticia": data,
+                          "pecas": [{"url": url + "/relatorio.pdf", "rotulo": "relatório"}]}, **dados), fonte="pas")
+
+    def espera(self, it, trecho):
+        """O item volta na próxima rodada, sem baixar nem converter nada."""
+        _, r = self.um([it])
         self.assertEqual((r["estado"], r["automatico"]), ("sem-mudanca", True), r)
-        self.assertIn("extrato", r["motivo"])
+        self.assertIn(trecho, r["motivo"])
+        self.assertNotIn("julgados_baixar.py", [c[0] for c in self.sim.chamadas])
         self.assertEqual([n for _, _, ns in os.walk(os.path.join(self.raiz, "julgados")) for n in ns if "000001-2026" in n], [])
         self.assertEqual(ler(self.raiz, "fontes/julgados-inventario.json"), [])
+
+    def test_j_pas_sem_extrato_espera_a_proxima_rodada(self):
+        # a sessão pode ter sido suspensa por vista: a notícia já traz o relatório, e não há decisão
+        self.espera(self.pas_de_noticia(at.jc.hoje_sp()), "extrato")
+
+    def test_j_pas_com_voto_pendente_espera_a_proxima_rodada(self):
+        self.espera(self.pas_de_noticia(at.jc.hoje_sp(), sei_urls=["s"], pendente=True), "voto")
+
+    def test_j_pas_retomado_conta_o_prazo_da_noticia_mais_recente(self):
+        self.espera(self.pas_de_noticia("2020-01-01", ultima_noticia=at.jc.hoje_sp()), "extrato")
 
     def test_j_pas_sem_extrato_ha_mais_de_90_dias_vai_ao_diogo(self):
         _, r = self.um([self.pas_de_noticia("2020-01-01")])
         self.assertEqual(r["estado"], "diogo")
+        self.assertIn("extrato", r["motivo"])
+        self.assertEqual(ler(self.raiz, "fontes/julgados-inventario.json"), [])
+
+    def test_j_pas_com_voto_pendente_ha_mais_de_90_dias_entra_com_aviso(self):
+        crit, r = self.um([self.pas_de_noticia("2020-01-01", sei_urls=["s"], pendente=True)])
+        self.assertTrue(r["automatico"], r)
+        self.assertEqual(crit["conjunto"]["julgados_novos"], 1)
+
+    def test_j_pas_em_espera_nao_segura_os_outros(self):
+        outro = j("cvm-col-20261103-d3649")
+        crit, _ = self.rodar([self.pas_de_noticia("2020-01-01", ultima_noticia=at.jc.hoje_sp()), outro], max_julgados=1)
+        self.assertEqual(crit["conjunto"]["julgados_novos"], 1)
+        self.assertEqual([x["id"] for x in ler(self.raiz, "fontes/julgados-inventario.json")], ["cvm-col-20261103-d3649"])
 
     def test_j_julgado_novo_completo(self):
         crit, r = self.um([j("cvm-col-20261103-d3649")])

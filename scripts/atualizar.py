@@ -866,7 +866,9 @@ def entrada_completa(it):
     if d.get("tipo") == "pas":
         if d.get("origem") in ("noticia", "extrato"):  # só o extrato do SEI: notícia vazia
             e.update(origem="noticia", noticia=d.get("url", "") if d["origem"] == "noticia" else "",
-                     outras_noticias=[], pecas=[])
+                     outras_noticias=[], pecas=d.get("pecas") or [])
+            if d.get("pendente"):
+                e["incerteza"] = ["voto ou manifestação de voto pendente de publicação pela CVM na data da conversão"]
         else:
             e.update(origem="pas", noticia="", pecas=[])
     elif "/decisoes/" in (d.get("url") or ""):
@@ -975,17 +977,26 @@ def falha_cobertura_j(x):
     return ""
 
 
-def espera_extrato(it, hoje, prazo=90):
-    """PAS que só tem a notícia, há até `prazo` dias: o extrato do SEI sai depois do julgamento, e a
-    sessão pode ter sido suspensa por pedido de vista. Passado o prazo, vai à revisão."""
+def espera_pas(it, hoje, prazo=90):
+    """("espera" ou "revisao", motivo) do PAS de notícia que ainda não pode ser convertido, ou None.
+
+    Sem o extrato do SEI não se sabe se houve decisão: a sessão pode ter sido suspensa por pedido de
+    vista, e a notícia já traz o relatório. Com o extrato, mas com voto que a CVM avisou que ainda vai
+    publicar, a conversão sairia incompleta. Os dois esperam até `prazo` dias da notícia mais recente;
+    depois, o sem extrato vai à revisão e o outro entra com o aviso em `incerteza`."""
     d = it.get("dados") or {}
-    if d.get("tipo") != "pas" or d.get("origem") != "noticia" or d.get("sei_urls"):
-        return False
+    if d.get("tipo") != "pas" or d.get("origem") != "noticia" or (d.get("sei_urls") and not d.get("pendente")):
+        return None
     try:
-        idade = datetime.date.fromisoformat(hoje) - datetime.date.fromisoformat(d.get("data") or it.get("data") or "")
+        data = datetime.date.fromisoformat(d.get("ultima_noticia") or d.get("data") or it.get("data") or "")
+        no_prazo = (datetime.date.fromisoformat(hoje) - data).days <= prazo
     except ValueError:
-        return False
-    return idade.days <= prazo
+        no_prazo = False
+    if d.get("sei_urls"):
+        return ("espera", "PAS com voto que a CVM ainda vai publicar: volta na próxima rodada") if no_prazo else None
+    if no_prazo:
+        return "espera", "PAS ainda sem extrato do SEI: volta na próxima rodada"
+    return "revisao", "PAS sem extrato do SEI há mais de %d dias da notícia" % prazo
 
 
 def caminho_previsto(it):
@@ -1057,7 +1068,7 @@ def aplicar_julgados(amb, itens, resultados):
     for i in com_erro:
         para_diogo(por_id[i], "download do julgado falhou", O_QUE_SERIA["J"])
     vivos = [i for i in ids if por_id[i]["estado"] == "automatico"]
-    caminhos, aguardam = {}, []
+    caminhos = {}
     for it in itens:  # julgado existente que a conversão sobrescrever volta se o item for ao Diogo
         prev = caminho_previsto(it)
         if prev:
@@ -1079,8 +1090,6 @@ def aplicar_julgados(amb, itens, resultados):
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "falha"
                 para_diogo(por_id[i], "conversão: %s" % falha_cobertura_j(x), O_QUE_SERIA["J"])
-                if not x.get("cobertura") and espera_extrato(next(y for y in itens if y["id"] == i), amb.hoje):
-                    aguardam.append(i)
             else:
                 caminhos[i] = x["caminho"]
                 por_id[i]["conferencia"] = "ok"
@@ -1138,9 +1147,6 @@ def aplicar_julgados(amb, itens, resultados):
             por_id[i]["arquivos"] = []
         lista = ler_json(cam, [])
         det.gravar_json(cam, [x for x in lista if x["id"] not in set(diogo)])
-    for i in aguardam:  # já desfeitos acima; nada a revisar até o extrato sair
-        por_id[i].update(estado="sem-mudanca", conferencia="n/a", o_que_seria_feito="",
-                         motivo="PAS ainda sem extrato do SEI: volta na próxima rodada")
 
 
 # ---------------------------------------------------------------- aplicação
@@ -1174,8 +1180,14 @@ def aplicar(amb, itens):
         elif c == "J":
             if d.get("tipo") == "acordao-crsfn":
                 triar_crsfn(amb, it, r)
-            else:
+                continue
+            espera = espera_pas(it, amb.hoje)  # antes do teto: quem só espera não toma o lugar de outro
+            if not espera:
                 julgados.append(it)
+            elif espera[0] == "espera":
+                r["estado"], r["motivo"] = "sem-mudanca", espera[1]
+            else:
+                para_diogo(r, espera[1], O_QUE_SERIA["J"])
             continue
         elif c in APLICAR:
             guarda = Guarda(amb)

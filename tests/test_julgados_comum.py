@@ -219,6 +219,15 @@ class SelecaoTest(unittest.TestCase):
 
 
 
+class UrlArquivoTest(unittest.TestCase):
+    def test_so_o_pdf_da_cvm_no_govbr_muda(self):
+        g = "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2026/voto.pdf"
+        self.assertEqual(jc.url_arquivo(g), g + "/@@display-file/file")
+        for u in (g + "/@@display-file/file", jc.BASE + "/x/voto.pdf", "https://www.gov.br/fazenda/x.pdf",
+                  "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/multa", ""):
+            self.assertEqual(jc.url_arquivo(u), u)
+
+
 class SemControleTest(unittest.TestCase):
     def test_nul_vira_marca_visivel_e_stx_vira_hifen(self):
         self.assertEqual(jc.sem_controle("O\x00cios na sexta\x02feira\x0b."), "O\ufffdcios na sexta-feira.")
