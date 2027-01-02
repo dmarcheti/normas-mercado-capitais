@@ -271,7 +271,7 @@ Se uma verificação falha, a mudança não entra sozinha e fica à espera de um
 - texto lido por OCR;
 - revogação de norma;
 - vigência diferida (dispositivo com data própria para entrar em vigor);
-- norma ou documento novo fora do perímetro do acervo (a decisão de incluir é de uma pessoa);
+- norma ou documento novo fora do perímetro do acervo (a decisão de incluir é de uma pessoa). As normas novas do BCB e do CMN vêm agrupadas: numa lista, as que não dão sinal de interessar; em outra, as que alteram norma do acervo, tratam de tema do foco ou falam de crédito;
 - ato que altera uma norma com histórico por ato (o histórico é reconstruído por IA e conferido contra o consolidado oficial);
 - qualquer item que o revisor por IA marque.
 

@@ -255,6 +255,20 @@ class TestBCB(Cenarios, unittest.TestCase):
         self.assertIn(i["dados"]["perimetro"], ("dentro", "fora", "duvidosa", "alteradora"))
         self.assertTrue(i["id"].startswith("cmn-res-"))
 
+    def test_h_novo_acha_a_norma_da_base_citada_no_plural(self):
+        """A Res. BCB 618 altera "as Resoluções BCB ns. 352, ..., e 15, ...": as duas têm de aparecer."""
+        busca = json.loads(fx("bcb-busca.json"))
+        busca["Rows"][2]["AssuntoNormativoOWSMTXT"] = (
+            "Altera as Resoluções BCB ns. 15, de 17 de setembro de 2020, e 102, de 7 de junho de 2021.")
+
+        def rota(url):
+            return ok(json.dumps(busca if "Resolu%C3%A7%C3%A3o+CMN" in url else
+                                 {"TotalRows": 0, "RowCount": 0, "Rows": []}))
+        s, _ = self.rodar(self.c(2, rotas=[(ibcb.BUSCA, rota), (ibcb.NORMA, ok(json.dumps(self.norma)))]))
+        i = [x for x in s["itens"] if x["classe"] == "H-novo"][0]
+        self.assertEqual(i["norma_alvo"], ["bcb-res-102"])  # só a que está na base
+        self.assertEqual(i["dados"]["alvos"], ["bcb-res-15", "bcb-res-102"])
+
     def test_versao_nova_e_h(self):
         s, _ = self.rodar(self.c(3, versao=5.0))
         self.assertEqual([(i["classe"], i["id"]) for i in s["itens"]], [("H", "bcb-res-102")])

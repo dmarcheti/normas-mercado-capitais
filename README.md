@@ -80,6 +80,7 @@ Se uma execução não acontece no dia (máquina desligada, feriado), ela roda n
 
 - **Entra sem revisão humana** só o que tem conferência independente: texto convertido por script de fonte oficial, com cobertura de pelo menos 99% e testes verdes.
 - **Passa por revisão humana:** texto lido por OCR, revogação, vigência diferida, norma ou documento novo fora do perímetro, ato que altera uma norma com histórico por ato e qualquer item que o revisor por IA marque.
+- **Norma nova do BCB e do CMN:** a que não dá sinal de interessar ao acervo entra numa lista única, no pedido da rodada; a que altera norma do acervo, trata de tema do foco ou fala de crédito vai num segundo pedido, também único, para uma pessoa decidir.
 - **Hoje, tudo está em período de observação:** o processo propõe e uma pessoa aprova cada mudança.
 - **Ato publicado, consolidado ainda não:** entre a publicação de um ato que altera uma norma e a chegada do texto consolidado oficial, a norma traz um aviso no campo `incerteza` e aparece na lista "Atos publicados ainda não aplicados" do índice (`plugins/normas/skills/consultar-normas/normas/indice.md`). Nesse intervalo, leia o ato alterador junto com a norma.
 - **Versões:** a versão do plugin `normas` sobe quando o conteúdo dele muda. O claude.ai só baixa o conteúdo novo quando a versão sobe.

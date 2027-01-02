@@ -607,6 +607,61 @@ class TestJob(Base):
         vazios = [c for c in sim.cmds("git", "commit") if "--allow-empty" in c]
         self.assertEqual(len(vazios), 2)
 
+    def normas_bcb(self, *numeros):
+        """(itens para decidir, detecção) de normas novas do BCB."""
+        diogo = [{"id": "bcb-res-%d" % n, "chave": "bcb-res-%d|H-novo|" % n, "classe": "H-novo",
+                  "motivo": "fala de crédito", "linha": "- [Resolução BCB %d](https://www.bcb.gov.br/x?numero=%d): "
+                  "Dispõe sobre o crédito %d." % (n, n, n)} for n in numeros]
+        det = {"fontes": {}, "itens": [
+            {"id": "bcb-res-%d" % n, "classe": "H-novo", "dados": {"perimetro": "duvidosa"}} for n in numeros]}
+        return diogo, det
+
+    def test_normas_do_bcb_para_decidir_vao_num_pr_so(self):
+        diogo, det = self.normas_bcb(609, 618)
+        diogo.append({"id": "pas-9", "chave": "pas-9|J|", "classe": "J", "motivo": "OCR"})
+        _, sim, _ = self.rodar(diogo=diogo, det=det)
+        cria = sim.gh_cmds("pr", "create")
+        self.assertEqual([c[c.index("--head") + 1] for c in cria], ["auto/normas-bcb-2026-11-04", "auto/item-pas-9"])
+        pr = cria[0]
+        self.assertEqual(pr[pr.index("--title") + 1], "auto: 2 normas do BCB e do CMN para decidir (2026-11-04)")
+        self.assertIn("precisa-diogo", pr)
+        corpo = pr[pr.index("--body") + 1]
+        self.assertIn("- [Resolução BCB 609](https://www.bcb.gov.br/x?numero=609): Dispõe sobre o crédito 609. "
+                      "(fala de crédito)", corpo)
+        self.assertIn("não registra nada", corpo)
+        # a próxima rodada não repete as que estão no PR aberto
+        aberto = {"headRefName": "auto/normas-bcb-2026-11-04", "body": corpo, "isCrossRepository": False}
+        self.assertEqual(job.ids_de_prs([aberto]), ["bcb-res-609", "bcb-res-618"])
+
+    def test_norma_fora_do_foco_nao_ganha_outro_pr_quando_a_conferencia_falha(self):
+        """Com o gate vermelho nada é automático, mas a decisão já está no PR do dia, que tira o id da detecção."""
+        diogo, det = self.normas_bcb(609, 631)
+        diogo[1].update(estado="fora", motivo="norma do BCB/CMN fora do perímetro")
+        _, sim, _ = self.rodar(auto=[AUTO_H], diogo=diogo, det=det, publicar=False)
+        cria = sim.gh_cmds("pr", "create")
+        corpos = {c[c.index("--head") + 1]: c[c.index("--body") + 1] for c in cria}
+        self.assertEqual(sorted(corpos), ["auto/2026-11-04", "auto/normas-bcb-2026-11-04"])
+        self.assertEqual(job.marcador_de({"body": corpos["auto/2026-11-04"]})["ids"], ["bcb-res-102", "bcb-res-631"])
+        self.assertNotIn("631", corpos["auto/normas-bcb-2026-11-04"])
+
+    def test_uma_norma_do_bcb_para_decidir_titulo_no_singular(self):
+        diogo, det = self.normas_bcb(609)
+        _, sim, _ = self.rodar(diogo=diogo, det=det)
+        pr = sim.gh_cmds("pr", "create")[0]
+        self.assertEqual(pr[pr.index("--title") + 1], "auto: 1 norma do BCB e do CMN para decidir (2026-11-04)")
+
+    def test_branch_das_normas_do_bcb_nao_reescreve_o_remoto(self):
+        diogo, det = self.normas_bcb(609)
+        _, sim, _ = self.rodar(diogo=diogo, det=det, remotos=["auto/normas-bcb-2026-11-04"])
+        pr = sim.gh_cmds("pr", "create")[0]
+        self.assertEqual(pr[pr.index("--head") + 1], "auto/normas-bcb-2026-11-04-2")
+
+    def test_norma_do_bcb_de_foco_duvidoso_nao_abre_issue(self):
+        """O PR das normas para decidir já a traz; a issue repetiria o aviso."""
+        diogo, det = self.normas_bcb(616)
+        _, sim, _ = self.rodar(diogo=diogo, det=det)
+        self.assertEqual(sim.gh_cmds("issue", "create"), [])
+
     def test_classe_c_com_parte_automatica_pede_replay_manual(self):
         diogo = [{"id": "cvm-res-251", "chave": "cvm-res-251|C|cvm-res-175", "classe": "C",
                   "parte_automatica": True, "motivo": "replay manual", "o_que_seria_feito": "replay", "diff": ""}]
