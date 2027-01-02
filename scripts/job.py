@@ -19,7 +19,7 @@ Uma execução:
   a. worktree já preparado pelo wrapper (fetch, origin/main, `dados` como link simbólico para o
      dados/ do clone); aqui: branch `auto/AAAA-MM-DD` a partir de `origin/main`, `git clean -fd -e
      dados` e conferência do link (`dados/` real no worktree: falha);
-  b. ids em PR aberto (`gh pr list`: branch `auto/item-<id>` e o marcador do corpo) vão ao
+  b. ids em PR aberto (`gh pr list`: branch `auto/item-<id>` ou o marcador do corpo) vão ao
      `--excluir-ids` do detector; só contam PRs do próprio repo (`isCrossRepository` false) e de
      branch `auto/*`: PR de fork não bloqueia item;
   c. detectar.py (sempre `--frequencia todas`: toda execução é completa), com `--execucao-id`
@@ -34,7 +34,9 @@ Uma execução:
      com o resumo.md; item `precisa-diogo` ou `aguarda-consolidado` (classe C, replay manual) em PR
      próprio `auto/item-<id>` (commit vazio: o atualizar já reverteu o item; o corpo leva só id,
      classe, tipo do alerta e caminhos, nunca texto de julgado); branch já no remoto sem PR
-     aberto: `auto/item-<id>-<AAAAMMDD>`, nada é apagado. O job nunca faz merge de PR de item;
+     aberto: `auto/item-<id>-<AAAAMMDD>`, nada é apagado. As normas novas do BCB/CMN (H-novo) que
+     pedem decisão vão juntas num PR só, `auto/normas-bcb-AAAA-MM-DD`, também de commit vazio; as
+     fora do foco estão numa seção do PR do dia. O job nunca faz merge de PR de item;
   f. merge do PR do dia só com `pr_automatico_antes_do_ci`, sombra desligada, todas as classes em
      `classes_automaticas` e o CI do evento `pull_request` concluído para o sha empurrado: run do
      ci.yml com os jobs `testes` e `gitleaks` presentes e todos os jobs com `success` (até 30 min;
@@ -45,8 +47,8 @@ Uma execução:
      falha; execução que chegou ao fim (qualquer status menos "falha": fonte quebrada, LLM
      indisponível, push bloqueado e sem token já abrem issue) grava `ultima_execucao_ok`, a
      execução feita para a agenda; só a falha faz o wrapper tentar de novo;
-  i. fonte com falha: issue `fonte-mudou` (uma por fonte, sem duplicar); perímetro duvidoso:
-     issue `perimetro`; execução com falha: issue `job-falhou` (uma aberta por vez).
+  i. fonte com falha: issue `fonte-mudou` (uma por fonte, sem duplicar); julgado de
+     perímetro duvidoso: issue `perimetro`; execução com falha: issue `job-falhou` (uma aberta por vez).
 Toda execução, depois do dia, roda scripts/publicar.py num branch `auto/publicar-AAAA-MM-DD`, com o
 mesmo critério (classe `publicar` em `classes_automaticas`).
 Saída 0 = execução concluída (mesmo com item para o Diogo); 1 = falha; 3 = outra execução ativa;
@@ -440,15 +442,18 @@ class Job:
         self.git_ok("clean", "-fd", "-e", "dados")
         self.conferir_dados()
 
-    def branch_do_dia(self):
-        """auto/AAAA-MM-DD, ou -2, -3... se o do dia já está no remoto (nunca reescreve)."""
-        _, out, _ = self.git("ls-remote", "--heads", "origin", "auto/%s*" % self.hoje, cwd=self.clone)
+    def branch_livre(self, base):
+        """`base`, ou `base`-2, -3... se já está no remoto (nunca reescreve)."""
+        _, out, _ = self.git("ls-remote", "--heads", "origin", base + "*", cwd=self.clone)
         existentes = {l.split("refs/heads/")[-1].strip() for l in out.splitlines() if "refs/heads/" in l}
-        nome, n = "auto/%s" % self.hoje, 1
+        nome, n = base, 1
         while nome in existentes:
             n += 1
-            nome = "auto/%s-%d" % (self.hoje, n)
+            nome = "%s-%d" % (base, n)
         return nome
+
+    def branch_do_dia(self):
+        return self.branch_livre("auto/%s" % self.hoje)
 
     def branch_do_item(self, id_):
         """auto/item-<id>; já no remoto (sem PR aberto, senão o id estaria excluído):
@@ -627,6 +632,25 @@ class Job:
              "da detecção."), "", MARCADOR % json.dumps(marca, ensure_ascii=False)])
         return self.criar_pr(branch, "auto: %s (%s)" % (it["id"], rot), corpo, [rot])
 
+    def pr_das_normas_bcb(self, itens):
+        """Um PR só por rodada para as normas novas do BCB/CMN que pedem decisão. O commit é vazio: o PR
+        guarda a espera (o marcador tira os ids da detecção) e não registra decisão nenhuma; norma sem
+        destino volta na rodada seguinte ao fechamento."""
+        branch = self.branch_livre("auto/normas-bcb-%s" % self.hoje)
+        n = "%d norma%s do BCB e do CMN" % (len(itens), "" if len(itens) == 1 else "s")
+        self.git_ok("checkout", "--force", "-B", branch, "origin/main")
+        self.commit("auto: %s para decidir (%s)" % (n, self.hoje), self.env_auto(), vazio=True)
+        self.push(branch)
+        marca = {"ids": sorted(it["id"] for it in itens), "classe": "H-novo"}
+        corpo = "\n".join(
+            ["# %s para decidir (%s)" % (n, self.hoje), "",
+             "Cada uma dá algum sinal de que pode interessar ao acervo (o motivo está entre parênteses). As sem "
+             "sinal nenhum estão no PR do dia, na seção das normas fora do foco.", "",
+             "Aceitar ou fechar este PR não registra nada: a norma que ficar sem destino volta na rodada seguinte.", ""]
+            + ["%s (%s)" % (it.get("linha") or "- %s" % it["id"], (it.get("motivo") or "")[:200]) for it in itens]
+            + ["", MARCADOR % json.dumps(marca, ensure_ascii=False)])
+        return self.criar_pr(branch, "auto: %s para decidir (%s)" % (n, self.hoje), corpo, ["precisa-diogo"])
+
     # -- f. CI e merge
     def gh_api(self, caminho):
         rc, out, _ = self.rodar(["gh", "api", caminho], env=self.env_gh())
@@ -714,6 +738,8 @@ class Job:
                                fonte, self.hoje, ent.get("motivo") or "falha",
                                json.dumps({k: v for k, v in ent.items() if k != "etapas"}, ensure_ascii=False)[:3000]))
         for it in [] if so_fontes else det.get("itens", []):
+            if it.get("classe") == "H-novo":
+                continue  # o PR das normas do BCB para decidir já a traz
             if (it.get("dados") or {}).get("perimetro") == "duvidosa":
                 self.issue("perimetro: %s" % it["id"], "perimetro",
                            "Item %s (%s) com perímetro duvidoso: %s\n\n%s" % (
@@ -803,6 +829,9 @@ class Job:
             if bloqueio:
                 self.bloquear_push(bloqueio)
                 return 0
+            # fora do foco num dia de gate vermelho: a decisão já está no PR do dia, e não pede outro PR
+            no_dia = [it for it in diogo if it.get("estado") == "fora"]
+            diogo = [it for it in diogo if it.get("estado") != "fora"]
             n = self.commits_do_dia(auto, det)
             if not self.token:
                 self.relatorio["avisos"].append("sem token: %d commit(s) locais em %s, sem push" % (n, branch))
@@ -810,7 +839,7 @@ class Job:
             if n:
                 sha = self.head()
                 self.push(branch)
-                marca = {"ids": sorted({x["id"] for x in auto}), "execucao_id": crit["execucao_id"]}
+                marca = {"ids": sorted({x["id"] for x in auto + no_dia}), "execucao_id": crit["execucao_id"]}
                 classes = sorted({x["classe"] for x in auto})
                 rot = ["sombra"] if cfg.get("sombra", True) else []
                 if not crit["conjunto"].get("pr_automatico_antes_do_ci"):
@@ -824,8 +853,12 @@ class Job:
                 if ok:
                     self.merge(url, sha)
             por_id = {i["id"]: i for i in det.get("itens", [])}
+            normas_bcb = [it for it in diogo if it.get("classe") == "H-novo"]
+            if normas_bcb:
+                self.pr_das_normas_bcb(normas_bcb)
             for it in diogo:
-                self.pr_do_item(it, por_id.get(it["id"]))
+                if it.get("classe") != "H-novo":
+                    self.pr_do_item(it, por_id.get(it["id"]))
             if self.publicar:
                 self.git_ok("fetch", "origin")
                 self.rodar_publicar(cfg)

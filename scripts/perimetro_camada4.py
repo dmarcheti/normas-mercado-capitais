@@ -113,6 +113,46 @@ def classificar(n):
     return "fora", temas, fora, []
 
 
+# Norma do BCB/CMN citada na ementa. "Resolução" sem sigla é do CMN; "Instrução Normativa" sem sigla é do
+# BCB (a ementa é dele). No plural, a lista de números segue depois da data de cada um: "Resoluções BCB
+# ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020".
+CITACAO = re.compile(r"\b(cartas?[- ]circular(?:es)?|circular(?:es)?|resoluc(?:ao|oes)|instruc(?:ao|oes) normativas?)"
+                     r"(?: (conjuntas?|bcb|cmn))?,? n[ºo°]?s?[ºo°]?\.? ?(?=\d)")
+NUMERO_CITADO = re.compile(r"(\d{1,2}\.\d{3}|\d+)"
+                           r"(?:,? (?:(?:todas|ambas) )?de (?:\d{1,2}[ºo°]?(?: de)? [a-z]+(?: de)? \d{4}|"
+                           r"\d{1,2}/\d{1,2}/\d{2,4}|\d{4}))?")
+SEPARADOR_CITADO = re.compile(r"(?:,? e |, )(?=\d)")
+
+
+def normas_citadas(assunto):
+    """[(tipo, número)] das normas do BCB/CMN citadas na ementa, na ordem e sem repetir."""
+    a, out = sem_acento(assunto), []
+    for m in CITACAO.finditer(a):
+        nome, sigla = m.group(1), m.group(2) or ""
+        if nome.startswith("carta"):
+            tipo = "carta-circular"
+        elif nome.startswith("circular"):
+            tipo = "circular"
+        elif nome.startswith("instruc"):
+            tipo = "instrucao-normativa-bcb"
+        else:
+            tipo = ("resolucao-conjunta" if sigla.startswith("conjunta") else
+                    "resolucao-bcb" if sigla == "bcb" else "resolucao-cmn")
+        pos = m.end()
+        while True:
+            n = NUMERO_CITADO.match(a, pos)
+            if not n:
+                break
+            par = (tipo, int(n.group(1).replace(".", "")))
+            if par not in out:
+                out.append(par)
+            sep = SEPARADOR_CITADO.match(a, n.end())
+            if not nome.endswith("s") or not sep:
+                break
+            pos = sep.end()
+    return out
+
+
 def main(argv):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--acervo", default="fontes/acervo-bcb.json")

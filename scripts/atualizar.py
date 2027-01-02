@@ -29,9 +29,12 @@ Classes (seção 2 do plano):
   I   ANBIMA, PDF novo: só troca de URL (tamanho igual) atualiza o registro; senão a entrada
       antiga vira "anterior" e texto_vigente --camada 5.
   J   julgado novo: julgados_baixar, julgados_converter (citações), extração Haiku, revisor;
-      entrada enxuta em fontes/julgados-inventario.json. CRSFN "fora" e H-novo "fora" vão para
+      entrada enxuta em fontes/julgados-inventario.json. CRSFN "fora" vai para
       fontes/decisoes.json com `classe`; "-2" com sha256 igual ao do existente é "excecao".
-  D, E, F-OCR, H-novo, I-novo, G-novo e `leitura_falhou`: não aplica; precisa-diogo com o que
+  H-novo  norma nova do BCB/CMN (`triar_h_novo`): sem sinal de interessar, vai para
+      fontes/decisoes.json e para a lista do resumo.md; com sinal (altera ou cita norma da base,
+      tema do foco, foco duvidoso, fala de crédito), fica para decidir.
+  D, E, F-OCR, I-novo, G-novo e `leitura_falhou`: não aplica; precisa-diogo com o que
       seria feito.
 Item automático que falha numa conferência volta ao estado anterior (arquivos restaurados) e vai
 para o Diogo com o diff curto. `--sem-llm`: etapa de LLM não roda; o item vai para o Diogo com
@@ -73,11 +76,13 @@ import inventario_bcb as ibcb  # noqa: E402
 import julgados_comum as jc  # noqa: E402
 import julgados_extracao as je  # noqa: E402
 import leis as mleis  # noqa: E402
+import perimetro_camada4 as pc  # noqa: E402
 import pii  # noqa: E402
 import texto_vigente as tv  # noqa: E402
 from controle import contar_controle, sem_controle  # noqa: E402
 from teste_ato import linhas_novas_fora_do_ato  # noqa: E402
 
+CREDITO = re.compile(r"\bcreditos?\b")
 AUTOMATICAS = ("A", "B1", "B2", "F", "G", "H", "I", "J")
 # nunca são arquivo esperado de item (condição 6): mudança neles trava o PR do dia
 PROTEGIDOS = ("fontes/automacao.json", "fontes/versoes-plugins.json")
@@ -887,6 +892,45 @@ def gravar_decisao(amb, it, decisao, motivo, classe):
         det.gravar_json(cam, dec)
 
 
+def triar_h_novo(it):
+    """(fora do foco?, motivo) da norma nova do BCB/CMN. Só vai para a lista do PR do dia a que não dá
+    sinal nenhum de interessar; na dúvida, fica para decidir. Medido nas rodadas de 2026-11-05 a
+    2026-12-31: das que só alteram normas de fora da base, 4 acabaram entrando (BCB 609 e 618, CMN 5.350 e
+    IN 800), e as quatro caem aqui num dos sinais."""
+    d = it.get("dados") or {}
+    per, temas, exclusao = d.get("perimetro"), d.get("temas") or [], d.get("exclusao") or []
+    if it.get("norma_alvo"):
+        return False, "%s norma da base: %s" % ("altera" if per == "alteradora" else "cita", ", ".join(it["norma_alvo"]))
+    if per == "duvidosa":
+        return False, "foco duvidoso: %s, mas também %s" % (", ".join(temas), ", ".join(exclusao))
+    if per not in ("fora", "alteradora") or temas:
+        return False, "tema do foco: %s" % (", ".join(temas) or "a conferir")
+    if CREDITO.search(pc.sem_acento(d.get("assunto") or "")) and "rural e programas" not in exclusao:
+        return False, "fala de crédito"
+    if per == "fora":
+        return True, "norma do BCB/CMN fora do perímetro"
+    if d.get("alvos"):
+        return True, "norma do BCB/CMN fora do perímetro: altera %s, sem arquivo na base" % ", ".join(d["alvos"])
+    if exclusao:
+        return True, "norma do BCB/CMN fora do perímetro: %s" % ", ".join(exclusao)
+    return False, "só altera outra norma, e a ementa não diz qual"
+
+
+def rotulo_bcb(it):
+    """"Resolução BCB 631", ou o id quando a detecção não traz o tipo."""
+    tipo, n = (it.get("dados") or {}).get("tipo_bcb"), numero_do_id(it["id"])
+    return "%s %d" % (tipo, n) if tipo and n else it["id"]
+
+
+def linha_norma(it, maximo=350):
+    """Item de lista do PR: o nome com link e a ementa (texto de ato oficial, não de julgado)."""
+    assunto = re.sub(r"\s+", " ", (it.get("dados") or {}).get("assunto") or "").strip()
+    if len(assunto) > maximo:
+        assunto = assunto[:maximo].rsplit(" ", 1)[0] + "..."
+    nome = rotulo_bcb(it)
+    return "- %s: %s" % ("[%s](%s)" % (nome, it["url"]) if it.get("url") else nome, assunto or "sem ementa")
+
+
 def triar_crsfn(amb, it, r):
     """Decide o J do CRSFN sem aplicar texto; devolve True se o item já está resolvido."""
     d = it.get("dados") or {}
@@ -1116,10 +1160,15 @@ def aplicar(amb, itens):
         d, c = it.get("dados") or {}, r["classe"]
         if d.get("leitura_falhou"):
             para_diogo(r, "leitura do documento falhou na detecção", O_QUE_SERIA.get(c, "ler e aplicar o item"))
-        elif c == "H-novo" and d.get("perimetro") == "fora":
-            gravar_decisao(amb, it, "fora-do-perimetro", "norma do BCB/CMN fora do perímetro", "H-novo")
-            r["estado"], r["motivo"] = "fora", "H-novo fora do perímetro: decisoes.json"
-            r["esperados"].append("fontes/decisoes.json")
+        elif c == "H-novo":
+            fora, motivo = triar_h_novo(it)
+            r["linha"] = linha_norma(it)
+            if fora:
+                gravar_decisao(amb, it, "fora-do-perimetro", motivo, "H-novo")
+                r["estado"], r["motivo"] = "fora", motivo
+                r["esperados"].append("fontes/decisoes.json")
+            else:
+                para_diogo(r, motivo, O_QUE_SERIA[c])
         elif c in SO_DIOGO:
             para_diogo(r, "classe %s não tem aplicação automática: %s" % (c, it.get("motivo", "")), O_QUE_SERIA[c])
         elif c == "J":
@@ -1380,8 +1429,11 @@ def resumo_md(crit, resultados, adiados, custo, n_logs):
         "PR automático depois do CI verde" if c.get("pr_automatico_antes_do_ci") else "precisa do Diogo"), ""]
     if c["motivos"]:
         md += ["Motivos:", ""] + ["- %s" % m for m in c["motivos"]] + [""]
+    fora = {r["chave"]: r["linha"] for r in resultados.values() if r.get("linha") and r["estado"] == "fora"}
     md += ["| Item | Classe | Estado | Automático | Motivo |", "|---|---|---|---|---|"]
     for x in crit["itens"]:
+        if x["chave"] in fora:
+            continue  # vai na seção das normas fora do foco
         md.append("| %s | %s | %s | %s | %s |" % (x["id"], x["classe"], x["estado"], "sim" if x["automatico"] else
                                                  "aviso e pendente (replay manual)" if x.get("parte_automatica") else "não",
                                                  (x["motivo"] or "").replace("|", "/")))
@@ -1390,6 +1442,12 @@ def resumo_md(crit, resultados, adiados, custo, n_logs):
         md += ["Julgados adiados (acima do teto de %d por execução): %d." % (TETO_JULGADOS, len(adiados)), ""]
     md += ["Julgados novos: %d; normas alteradas: %d." % (c["julgados_novos"], c["normas_alteradas"]),
            "Custo de LLM (stream-json, %d log(s)): US$ %.4f." % (n_logs, custo), ""]
+    linhas = [fora[x["chave"]] for x in crit["itens"] if x["chave"] in fora]
+    if linhas:
+        md += ["## Normas do BCB e do CMN fora do foco (%d)" % len(linhas), "",
+               "Nenhuma altera norma da base nem fala de crédito que não seja o rural. Aceitar este PR registra "
+               "todas em `fontes/decisoes.json`, e elas não voltam. Para ficar com alguma, tire a entrada dela "
+               "desse arquivo antes de aceitar: ela volta na rodada seguinte.", ""] + linhas + [""]
     return "\n".join(md)
 
 
@@ -1428,10 +1486,10 @@ def executar(amb, itens):
     auto += [{"id": r["id"], "chave": r["chave"], "classe": "B1", "parte_de": "C", "estado": "automatico",
               "arquivos": [m for m in mudados if m in r["arquivos"]]}
              for r in resultados.values() if r["chave"] in por_chave and por_chave[r["chave"]]["parte_automatica"]]
-    diogo = [{"id": r["id"], "chave": r["chave"], "classe": r["classe"],
+    diogo = [{"id": r["id"], "chave": r["chave"], "classe": r["classe"], "estado": r["estado"],
               "parte_automatica": por_chave[r["chave"]]["parte_automatica"],
               "motivo": por_chave[r["chave"]]["motivo"] or r["motivo"],
-              "o_que_seria_feito": r["o_que_seria_feito"], "diff": r["diff"],
+              "o_que_seria_feito": r["o_que_seria_feito"], "diff": r["diff"], "linha": r.get("linha", ""),
               "caminhos": sorted({e for e in r["esperados"] if not e.startswith("fontes/")})}
              for r in resultados.values() if r["chave"] in por_chave and not por_chave[r["chave"]]["automatico"]]
     det.gravar_json(amb.s("itens-automaticos.json"), {"execucao_id": amb.execucao_id, "itens": auto})

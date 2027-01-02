@@ -602,6 +602,59 @@ class TestClasses(Base):
         self.assertEqual(r["estado"], "fora")
         self.assertEqual(ler(self.raiz, "fontes/decisoes.json")[0]["classe"], "H-novo")
 
+    def h_novo(self, assunto, perimetro="alteradora", alvos=("bcb-res-80",), na_base=(), temas=(), exclusao=()):
+        return item("H-novo", "bcb-res-999", na_base, url="https://www.bcb.gov.br/x?numero=999", fonte="bcb",
+                    dados={"perimetro": perimetro, "tipo_bcb": "Resolução BCB", "assunto": assunto,
+                           "alvos": list(alvos), "temas": list(temas), "exclusao": list(exclusao)})
+
+    def test_h_novo_que_so_altera_norma_de_fora_da_base_e_registrado(self):
+        _, r = self.um([self.h_novo("Altera a Resolução BCB nº 80, de 25 de março de 2021, sobre contas de pagamento.")])
+        self.assertEqual(r["estado"], "fora")
+        d = ler(self.raiz, "fontes/decisoes.json")[0]
+        self.assertEqual((d["id"], d["decisao"]), ("bcb-res-999", "fora-do-perimetro"))
+        self.assertEqual(d["motivo"], "norma do BCB/CMN fora do perímetro: altera bcb-res-80, sem arquivo na base")
+
+    def test_h_novo_que_pode_interessar_fica_para_decidir(self):
+        casos = {
+            "altera norma da base": self.h_novo("Altera a Resolução BCB nº 102.", alvos=["bcb-res-102"], na_base=["bcb-res-102"]),
+            "fala de crédito": self.h_novo("Altera a Resolução BCB nº 229, com vistas a fortalecer a disciplina na "
+                                           "originação do crédito e em processos estruturados.", alvos=["bcb-res-229"]),
+            "tema de dentro do foco": self.h_novo("Altera a Circular nº 9, sobre fundos de investimento.",
+                                                  alvos=["bcb-circ-9"], temas=["fundos"]),
+            "não diz que norma altera": self.h_novo("Altera atos normativos que especifica.", alvos=[]),
+            "foco duvidoso": self.h_novo("Dispõe sobre a custódia de numerário.", perimetro="duvidosa", alvos=[],
+                                         temas=["instituicoes do mercado"], exclusao=["monetario"]),
+            "norma nova fala de crédito": self.h_novo("Dispõe sobre o registro de dados de risco de crédito.",
+                                                      perimetro="fora", alvos=[], exclusao=["leiaute e documentos"]),
+        }
+        for nome, it in casos.items():
+            with self.subTest(nome):
+                _, r = self.um([it])
+                self.assertEqual(r["estado"], "diogo")
+                self.assertEqual(ler(self.raiz, "fontes/decisoes.json"), [])
+                linha = ler(self.saida, "itens-diogo.json")["itens"][0]["linha"]  # o job a põe no PR
+                self.assertTrue(linha.startswith("- [Resolução BCB 999](https://www.bcb.gov.br/x?numero=999): "), linha)
+
+    def test_h_novo_de_credito_rural_e_registrado(self):
+        _, r = self.um([self.h_novo("Altera a Resolução CMN nº 5.330, sobre linha de crédito rural.",
+                                    alvos=["cmn-res-5330"], exclusao=["rural e programas"])])
+        self.assertEqual(r["estado"], "fora")
+
+    def test_resumo_lista_as_de_fora_do_foco_com_assunto_e_link(self):
+        self.rodar([self.h_novo("Altera a Resolução BCB nº 80, de 25 de março de 2021, sobre contas de pagamento."),
+                    b1()])
+        md = ler(self.saida, "resumo.md")
+        secao = md.split("## Normas do BCB e do CMN fora do foco (1)")[1]
+        self.assertIn("[Resolução BCB 999](https://www.bcb.gov.br/x?numero=999): Altera a Resolução BCB nº 80", secao)
+        self.assertNotIn("| bcb-res-999 |", md)  # sai da tabela geral
+        self.assertIn("| cvm-res-250 |", md)
+
+    def test_resumo_lista_as_de_fora_do_foco_mesmo_com_o_gate_vermelho(self):
+        self.sim.rc["validar_plugin.py"] = 1
+        self.rodar([self.h_novo("Altera a Resolução BCB nº 80, de 25 de março de 2021, sobre contas de pagamento.")])
+        self.assertIn("## Normas do BCB e do CMN fora do foco (1)", ler(self.saida, "resumo.md"))
+        self.assertEqual([x["estado"] for x in ler(self.saida, "itens-diogo.json")["itens"]], ["fora"])
+
 
 # ---------------------------------------------------------------- critério
 

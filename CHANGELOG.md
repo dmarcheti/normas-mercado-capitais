@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## Atualização automática de 2027-01-02
+
+- **Normas novas do BCB e do CMN num resumo por rodada:** as que não dão sinal de interessar ao acervo viram uma lista no pedido da rodada, e as que pedem decisão vão juntas num segundo pedido. Antes, cada norma abria um pedido. Aplicada às rodadas de 2026-11-05 a 2026-12-31, a regra põe 61 das 78 normas na lista e deixa 17 para decidir, entre elas as 12 que entraram no acervo.
+- **Norma alterada citada no plural:** a detecção passa a ler listas como "as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020" e deixa de confundir Resolução Conjunta com resolução do CMN.
+
 ## Dados de 2027-01-01
 
 - Dados até 2027-01-01: 646 atos, 15051 julgados.

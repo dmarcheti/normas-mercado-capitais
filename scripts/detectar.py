@@ -77,8 +77,6 @@ CRSFN_PREFIXOS = {"19957": "CVM", "18600": "BCB", "11893": "COAF", "15414": "SUS
                   "08224": "OUTRO"}  # fase-2d, inventário do CRSFN
 PREFIXO_BCB = {"resolucao-cmn": "cmn-res", "resolucao-bcb": "bcb-res", "resolucao-conjunta": "bcb-resc",
                "circular": "bcb-circ", "carta-circular": "bcb-cc", "instrucao-normativa-bcb": "bcb-in"}
-ALVO_BCB = {"resolucao": "cmn-res", "resolucao cmn": "cmn-res", "resolucao bcb": "bcb-res",
-            "circular": "bcb-circ", "carta circular": "bcb-cc", "instrucao normativa bcb": "bcb-in"}
 PERIMETRO = {"entra": "dentro", "revisar": "duvidosa", "fora": "fora", "alteradora": "alteradora"}
 CATEGORIAS_CVM = {"resolucoes": "resolucoes", "instrucoes": "instrucoes",
                   "pareceres-orientacao": "pareceres", "oficios-circulares": "oficios_circulares"}
@@ -575,13 +573,6 @@ def _contagem_bcb(bcb):
     return base
 
 
-def _alvo_bcb(alvo):
-    m = re.match(r"^(.*) ([\d.]+)$", alvo)
-    if not m or m.group(1) not in ALVO_BCB:
-        return None
-    return "%s-%d" % (ALVO_BCB[m.group(1)], int(m.group(2).replace(".", "")))
-
-
 def bcb_busca(ctx, col, linhas=100):
     """Busca por data (diária): H-novo para norma que não está no acervo da camada 4."""
     desde = ctx.desde or ctx.bcb.get("lido_em") or ctx.hoje
@@ -620,8 +611,8 @@ def bcb_busca(ctx, col, linhas=100):
     for tipo, base in sorted(_contagem_bcb(ctx.bcb).items()):
         col.piso(tipo, total[tipo], base, "busca do BCB (%s, todas as situações)" % tipo)
     for it in novas:
-        dec, temas, fora, alvos = pc.classificar(it)
-        ids_alvo = [a for a in (_alvo_bcb(x) for x in alvos) if a]
+        dec, temas, fora, _ = pc.classificar(it)
+        ids_alvo = [bcb_id(t, n) for t, n in pc.normas_citadas(it["assunto"])]
         id_ = bcb_id(it["tipo"], it["numero"])
         col.item("H-novo", id_, [a for a in ids_alvo if a in ctx.publicados], it["url_pagina"], it["data"], "",
                  "%s %d nova no BCB (perímetro: %s)" % (it["tipo_bcb"], it["numero"], PERIMETRO[dec]),
