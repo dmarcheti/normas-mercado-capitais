@@ -175,6 +175,7 @@ class BaixarItemTest(unittest.TestCase):
     def test_noticia_baixa_pecas_e_extrato_sem_seguir_links(self):
         g = "https://www.gov.br/cvm/pt-br/assuntos/noticias"
         noticia, voto = g + "/2025/cvm-multa", g + "/anexos/2025/voto.pdf"
+        arquivo = voto + "/@@display-file/file"  # no site novo, o endereço do PDF abre uma página
         sei = "https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?id_documento=9"
         outro = g + "/anexos/2025/outro.pdf"
         html = ('<article class="contentTextoGeral"><a href="%s">outro caso</a></article>'
@@ -182,12 +183,17 @@ class BaixarItemTest(unittest.TestCase):
         it = {"id": "cvm-pas-19957-000444-2025-44", "tipo": "pas", "data": "2025-12-09",
               "url": noticia, "titulo": "", "origem": "noticia", "noticia": noticia,
               "pecas": [{"url": voto, "rotulo": "voto"}], "sei_urls": [sei]}
-        cli = Falso({noticia: html, voto: b"%PDF-voto", sei: b"<html>extrato</html>"})
+        cli = Falso({noticia: html, voto: b"<html>visor</html>", arquivo: b"%PDF-voto", sei: b"<html>extrato</html>"})
         reg = self.baixar(it, cli)
         self.assertTrue(reg["completo"])
         self.assertEqual([(a["papel"], a["rotulo"]) for a in reg["arquivos"]],
                          [("noticia", ""), ("pdf", "voto"), ("sei", "extrato de sessão de julgamento")])
         self.assertNotIn(outro, cli.gets)
+        peca = reg["arquivos"][1]
+        self.assertEqual((peca["url"], peca["tamanho"]), (voto, len(b"%PDF-voto")))  # o registro guarda o endereço da notícia
+        cli2 = Falso(cli.mapa)
+        self.baixar(it, cli2)
+        self.assertEqual(cli2.gets, [])  # o tamanho conferido é o do arquivo, não o da página
         # sem notícia, o extrato é a fonte principal
         it2 = dict(it, id="cvm-pas-19957-000333-2025-33", url=sei, noticia="", pecas=[])
         reg2 = self.baixar(it2, Falso({sei: b"<html>extrato</html>"}))

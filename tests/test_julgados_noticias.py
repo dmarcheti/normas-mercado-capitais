@@ -6,6 +6,7 @@ import os
 import sys
 import tempfile
 import unittest
+import urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
@@ -33,6 +34,23 @@ def artigo(url, sub, titulo, publicado, corpo):
             '<div id="parent-fieldname-text">%s</div>'
             '<div id="viewlet-below-content"><a href="%s/anexos/2020/alheio.pdf">alheio</a></div>'
             '</body></html>' % (url, sub, titulo, publicado, corpo, G))
+
+
+def lista_json(itens, total=None):
+    """Resposta do endereço de dados do site novo (desde 2026-12-10): (sub, url, título, effective)."""
+    return json.dumps({"items_total": len(itens) if total is None else total, "items": [
+        {"@id": u, "@type": "News Item", "subtitle": s, "title": t, "effective": e} for s, u, t, e in itens]})
+
+
+def artigo_novo(url, sub, titulo, publicado, corpo):
+    return ('<!doctype html><html><head><meta data-react-helmet="true" property="og:url" content="%s"/></head><body>'
+            '<nav><a href="/cvm/pt-br/assuntos/noticias">Notícias</a></nav><main>'
+            '<div id="page-document" class="ui container view-wrapper newsitem-view">'
+            '<div class="documentSubtitle">%s</div><h1 class="documentFirstHeading">%s</h1>'
+            '<span><span>Publicado em %s 16:53</span></span>%s</div></main>'
+            '<footer id="footer"><a href="/cvm/pt-br/assuntos/noticias/anexos/2020/alheio.pdf">alheio</a></footer>'
+            '<script>window.__data={"x":"PAS CVM 19957.000999/2025-99"}</script></body></html>'
+            % (url, sub, titulo, publicado, corpo))
 
 
 def linha_sei(id_doc, protocolo, serie, data_pub, resumo):
@@ -77,6 +95,63 @@ class LeituraTest(unittest.TestCase):
         por = jn.pecas_por_nup(a)
         self.assertEqual([r for _, r in por[N1]], ["voto", "manifestação de voto"])
         self.assertEqual([r for _, r in por[N2]], ["relatório", "manifestação de voto"])
+
+    def test_busca_do_site_novo(self):
+        j = lista_json([("ATIVIDADE SANCIONADORA", G + "/2026/multa", " CVM multa  acusado ",
+                         "2026-12-30T01:10:00+00:00"),  # 29/12, 22h10 em São Paulo
+                        ("AGENDA", G + "/2026/sessao", "Sessão de Julgamento em 30/12", "2026-12-29T12:26:23+00:00"),
+                        (None, G + "/2026/sem-rotulo", "CVM divulga", None)], total=70)
+        itens = jn.ler_busca(j)
+        self.assertEqual(itens[0], {"sub": "ATIVIDADE SANCIONADORA", "url": G + "/2026/multa",
+                                    "titulo": "CVM multa acusado", "data": "2026-12-29"})
+        self.assertEqual((itens[2]["sub"], itens[2]["data"]), ("", None))
+        self.assertEqual([i["url"] for i in itens if jn.e_resultado(i)], [G + "/2026/multa"])
+        self.assertEqual(jn.proximo_inicio(j, 0), 3)
+        self.assertEqual(jn.proximo_inicio(j, 66), 69)
+        self.assertIsNone(jn.proximo_inicio(j, 67))
+        self.assertIsNone(jn.proximo_inicio(lista_json([], total=70), 60))  # página vazia não entra em laço
+
+    def test_pagina_de_manutencao_nao_tem_noticia(self):
+        h = "<!DOCTYPE html><html><title>Estamos em manutenção</title></html>"
+        self.assertEqual(jn.ler_busca(h), [])
+        self.assertIsNone(jn.proximo_inicio(h, 0))
+
+    def test_endereco_da_busca_cobre_os_dois_dias_inteiros(self):
+        u = urllib.parse.urlsplit(jn.url_busca("01/07/2026", "31/12/2026", 100))
+        q = urllib.parse.parse_qs(u.query)
+        self.assertEqual(u.scheme + "://" + u.netloc + u.path, jn.URL_BUSCA)
+        self.assertEqual(q["effective.query"], ["2026-07-01T00:00:00-03:00", "2026-12-31T23:59:59-03:00"])
+        self.assertEqual((q["effective.range"], q["SearchableText"], q["b_start"]), (["min:max"], ["julgamento"], ["100"]))
+        self.assertEqual(sorted(q["metadata_fields"]), ["effective", "subtitle"])
+
+    def test_artigo_do_site_novo(self):
+        corpo = ('<p>PAS CVM %s: Fulana Auditores Independentes.</p><p>PAS CVM %s</p>'
+                 '<p>1. O PAS CVM %s foi instaurado. Veja mais: '
+                 '<a href="/cvm/pt-br/assuntos/noticias/anexos/2026/20261228-pas-cvm-19957-000111-2025-11-relatorio.pdf/@@display-file/file" target="_blank">relatório</a></p>'
+                 '<p>2. O PAS CVM %s foi instaurado. Veja mais: '
+                 '<a href="%s/2026/20261229-pas-cvm-19957-000222-2024-22-voto.pdf/@@display-file/file">voto</a>'
+                 '<a href="/cvm/pt-br/centrais-de-conteudo/relatorio-de-atividade.pdf/@@display-file/file">outro</a> '
+                 'A íntegra da manifestação de voto consta temporariamente como documentação pendente.</p>'
+                 % (N1, N2, N1, N2, G))
+        a = jn.ler_artigo(artigo_novo(G + "/2026/x", "ATIVIDADE SANCIONADORA", "CVM multa", "31/12/2026", corpo))
+        self.assertEqual((a["url"], a["sub"], a["titulo"], a["data"]),
+                         (G + "/2026/x", "ATIVIDADE SANCIONADORA", "CVM multa", "2026-12-31"))
+        self.assertEqual(a["nups"], [N1, N2])  # o do <script> fica de fora
+        rel = G + "/anexos/2026/20261228-pas-cvm-19957-000111-2025-11-relatorio.pdf"
+        voto = G + "/2026/20261229-pas-cvm-19957-000222-2024-22-voto.pdf"
+        self.assertEqual(a["pecas"], [(rel, "relatório"), (voto, "voto")])
+        self.assertEqual(jn.pecas_por_nup(a), {N1: [(rel, "relatório")], N2: [(voto, "voto")]})
+        self.assertEqual(a["pendentes"], [N2])
+
+    def test_endereco_com_servidor_interno_na_frente(self):
+        # há página em que o og:url sai como http://10.0.0.1:3000https://www.gov.br/...
+        a = jn.ler_artigo(artigo_novo("http://10.0.0.1:3000" + G + "/2026/x", "JULGAMENTO", "CVM multa", "31/12/2026", ""))
+        self.assertEqual(a["url"], G + "/2026/x")
+
+    def test_documentacao_pendente_sem_processo_antes_vale_para_todos(self):
+        corpo = "<p>O voto consta como documentação pendente.</p><p>PAS CVM %s e PAS CVM %s</p>" % (N1, N2)
+        a = jn.ler_artigo(artigo_novo(G + "/2026/x", "JULGAMENTO", "CVM multa", "31/12/2026", corpo))
+        self.assertEqual(a["pendentes"], [N1, N2])
 
     def test_numero_curto_no_nome_do_pdf(self):
         a = {"nups": [N_ANTIGO, N1], "pecas": [(G + "/anexos/2022/SEI_19957_08807_2021_52.pdf",
@@ -137,6 +212,13 @@ class IndiceTest(unittest.TestCase):
         self.assertEqual(idx[N2]["data"], "2025-09-18")
         self.assertEqual(idx[N2]["data_fonte"], "extrato")
 
+    def test_pendencia_e_data_vem_da_noticia_mais_recente(self):
+        def art(slug, data, pendentes):
+            return {"url": G + slug, "titulo": "CVM multa", "data": data, "nups": [N1], "pecas": [], "pendentes": pendentes}
+        for velha, nova in (([N1], []), ([], [N1])):
+            e = jn.indice({"extratos": [], "noticias": [art("/a", "2026-08-25", velha), art("/b", "2026-12-31", nova)]})[N1]
+            self.assertEqual((e["pendente"], e["ultima_noticia"]), (bool(nova), "2026-12-31"))
+
     def test_pecas_de_duas_noticias_do_mesmo_nup(self):
         rel = (G + "/anexos/2022/20220131_PAS_CVM_19957_000111_2025_11_relatorio.pdf", "relatório")
         voto = (G + "/anexos/2022/20220201_PAS_CVM_19957_000111_2025_11_voto.pdf", "voto")
@@ -169,9 +251,8 @@ class BaixarTest(unittest.TestCase):
 
             def get(self, url):
                 self.gets.append(url)
-                if "form.submitted" in url:
-                    b = busca([("JULGAMENTO", u1, "CVM multa", "08/07/2025")]) if "b_start" not in url \
-                        else busca([])
+                if url.startswith(jn.URL_BUSCA):
+                    b = lista_json([("JULGAMENTO", u1, "CVM multa", "2025-07-08T18:00:00+00:00")])
                 else:
                     b = artigo(u1, "JULGAMENTO", "CVM multa", "08/07/2025", "<p>%s</p>" % N1)
                 return b.encode("utf-8"), {"content-type": "text/html; charset=utf-8"}, url
@@ -191,6 +272,7 @@ class BaixarTest(unittest.TestCase):
             self.assertEqual(cli.posts[0]["selSerie"], "919")
             idx = jn.indice(jn.carregar(d, sei))
             self.assertEqual(idx[N1]["noticia"], u1)
+            self.assertTrue(os.path.exists(os.path.join(d, "busca-0000.json")))
             n = len(cli.gets)
             jn.baixar(d, sei, cli, "01/06/2025", "30/10/2026", maximo=20, refazer_busca=False)
             self.assertEqual(len(cli.gets), n)  # tudo no cache: nenhuma requisição nova

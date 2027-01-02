@@ -4,14 +4,19 @@ de julgamento publicados no SEI (série 919).
 A listagem de PAS (conteudo.cvm.gov.br) parou em 2025-05-27 e deixa de fora parte dos julgados de
 2022 a 2025. As duas fontes que cobrem esses casos:
 - a notícia do resultado, publicada no dia do julgamento ou no seguinte, com os PDFs das peças
-  (relatório, voto, manifestações de voto) em /assuntos/noticias/anexos/AAAA/; o nome do PDF não
-  segue padrão, então vale o href da notícia;
+  (relatório, voto, manifestações de voto), quase sempre em /assuntos/noticias/anexos/AAAA/; o nome
+  do PDF não segue padrão, então vale o href da notícia;
 - o extrato da sessão de julgamento no SEI (HTML, com ementa, acusados, relator e decisão), que
   sai uma a duas semanas depois do julgamento.
 
-Cache (dados/, fora do Git): `listagens/noticias/busca-NNNN.html` (páginas da busca por
-"julgamento", 30 itens cada), `listagens/noticias/artigo-<md5[:8]>.html` (a notícia; o nome vem do
-MD5 da URL) e `listagens/sei-extratos/*.html` (páginas da pesquisa do SEI, 20 linhas cada).
+Em 2026-12-10 a CVM trocou o site de notícias: a página da lista passou a ser montada no navegador.
+A lista vem agora do endereço de dados que a própria página usa (`URL_BUSCA`, JSON); a notícia
+continua em HTML, com outra marcação. A leitura aceita os dois formatos, porque o cache tem páginas
+do site antigo.
+
+Cache (dados/, fora do Git): `listagens/noticias/busca-NNNN.json` (páginas da busca por
+"julgamento"; `.html` no site antigo), `listagens/noticias/artigo-<md5[:8]>.html` (a notícia; o nome
+vem do MD5 da URL) e `listagens/sei-extratos/*.html` (páginas da pesquisa do SEI, 20 linhas cada).
 O inventário lê só o cache; `baixar` completa o que falta (1 requisição por segundo).
 
 Uso:
@@ -19,12 +24,14 @@ Uso:
   python3 scripts/julgados_noticias.py          # resumo do que está no cache
 """
 import argparse
+import datetime
 import glob
 import hashlib
 import json
 import os
 import re
 import sys
+import urllib.parse
 from html import unescape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,13 +40,15 @@ import julgados_comum as jc  # noqa: E402
 
 PASTA = os.path.join(jc.RAIZ, "dados", "fase-2d", "listagens", "noticias")
 PASTA_SEI = os.path.join(jc.RAIZ, "dados", "fase-2d", "listagens", "sei-extratos")
-URL_BUSCA = "https://www.gov.br/cvm/pt-br/assuntos/noticias"
+URL_NOTICIAS = "https://www.gov.br/cvm/pt-br/assuntos/noticias"
+URL_BUSCA = "https://www.gov.br/cvm/++api++/pt-br/assuntos/noticias/@search"
 URL_SEI = ("https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?"
            "acao=publicacao_pesquisar&acao_origem=publicacao_pesquisar&id_orgao_publicacao=0")
 URL_EXTRATO = ("https://sei.cvm.gov.br/sei/publicacoes/controlador_publicacoes.php?"
                "acao=publicacao_visualizar&id_documento=%s&id_orgao_publicacao=0")
 SERIE_EXTRATO = "919"
-POR_PAGINA, POR_PAGINA_SEI = 30, 20
+POR_PAGINA, POR_PAGINA_SEI = 100, 20
+FUSO = datetime.timezone(datetime.timedelta(hours=-3))  # São Paulo, sem horário de verão desde 2019
 
 SUBTITULOS_RESULTADO = {"ATIVIDADE SANCIONADORA", "JULGAMENTO"}
 # notícias sancionadoras que não são resultado de julgamento de PAS
@@ -50,6 +59,7 @@ _RESUMO_SESSAO = re.compile(r"sess[ãa]o de julgamento", re.I)
 _NUP = re.compile(r"19957\.\d{6}/\d{4}-\s*\d{2}")
 _NUP_PDF = re.compile(r"19957[_.\-]?(\d{5,6})[_.\-/](\d{4})[_.\-]?(\d{2})(?!\d)")
 _TAG = re.compile(r"<[^>]+>")
+_PENDENTE = re.compile(r"documenta[çc][ãa]o\s+pendente", re.I)
 
 
 def _txt(html):
@@ -63,8 +73,40 @@ def nome_artigo(url):
 # ---------------------------------------------------------------- leitura
 
 
+def url_busca(de, ate, inicio=0):
+    """Endereço de uma página da busca por "julgamento", de `de` a `ate` (dd/mm/aaaa, inclusive)."""
+    return URL_BUSCA + "?" + urllib.parse.urlencode([
+        ("portal_type", "News Item"), ("SearchableText", "julgamento"),
+        ("effective.query", jc.data_br(de) + "T00:00:00-03:00"),
+        ("effective.query", jc.data_br(ate) + "T23:59:59-03:00"), ("effective.range", "min:max"),
+        ("sort_on", "effective"), ("sort_order", "descending"), ("b_size", POR_PAGINA),
+        ("b_start", inicio), ("metadata_fields", "effective"), ("metadata_fields", "subtitle")])
+
+
+def _lista_json(texto):
+    """A resposta do endereço de dados, ou None se o texto não é essa lista (HTML, por exemplo)."""
+    try:
+        d = json.loads(texto)
+    except ValueError:
+        return None
+    return d if isinstance(d, dict) and isinstance(d.get("items"), list) else None
+
+
+def _dia(instante):
+    """AAAA-MM-DD em São Paulo de um instante ISO em UTC, ou None."""
+    try:
+        t = datetime.datetime.fromisoformat((instante or "").replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return (t.astimezone(FUSO) if t.tzinfo else t).date().isoformat()
+
+
 def ler_busca(html):
-    """[{sub, url, titulo, data}] de uma página da busca de notícias."""
+    """[{sub, url, titulo, data}] de uma página da busca: o JSON do site novo ou o HTML do antigo."""
+    d = _lista_json(html)
+    if d is not None:
+        return [{"sub": _txt(i.get("subtitle")), "url": i["@id"], "titulo": _txt(i.get("title")),
+                 "data": _dia(i.get("effective"))} for i in d["items"] if i.get("@id")]
     out = []
     for li in re.findall(r"<li>\s*<div class=\"conteudo\">(.*?)</li>", html, re.S):
         a = re.search(r"<h2 class=\"titulo\">\s*<a href=\"([^\"]+)\">(.*?)</a>", li, re.S)
@@ -79,8 +121,12 @@ def ler_busca(html):
 
 def proximo_inicio(html, inicio):
     """Deslocamento da próxima página da busca, ou None na última."""
-    nums = [int(x) for x in re.findall(r"b_start:int=(\d+)", html)]
-    return inicio + POR_PAGINA if any(n > inicio for n in nums) else None
+    d = _lista_json(html)
+    if d is not None:
+        prox = inicio + len(d["items"])
+        return prox if d["items"] and prox < (d.get("items_total") or 0) else None
+    nums = [int(x) for x in re.findall(r"b_start:int=(\d+)", html)]  # site antigo: 30 por página
+    return inicio + 30 if any(n > inicio for n in nums) else None
 
 
 def e_resultado(item):
@@ -96,29 +142,49 @@ def _nups(texto):
     return vistos
 
 
+def _pendentes(texto, nups):
+    """NUPs com peça que a CVM ainda não publicou ("consta temporariamente como documentação
+    pendente"): o último NUP citado antes de cada aviso; sem nenhum antes, todos os da notícia."""
+    out = []
+    for m in _PENDENTE.finditer(texto):
+        antes = _NUP.findall(texto[:m.start()])
+        for n in ([re.sub(r"\s", "", antes[-1])] if antes else nups):
+            if n not in out:
+                out.append(n)
+    return out
+
+
 def ler_artigo(html):
-    """{url, sub, titulo, data, nups, pecas: [(url do PDF, rótulo)]} da página da notícia.
-    NUPs e PDFs só do corpo (o rodapé tem links de outras notícias)."""
-    url = re.search(r"<meta property=\"og:url\" content=\"([^\"]+)\"", html)
-    sub = re.search(r"class=\"nitfSubtitle\">(.*?)</p>", html, re.S)
+    """{url, sub, titulo, data, nups, pecas: [(url do PDF, rótulo)], pendentes: [NUP]} da página da
+    notícia, no site novo ou no antigo. NUPs e PDFs só do corpo (o rodapé tem links de outras
+    notícias). Título vazio: a página não é uma notícia (manutenção, por exemplo)."""
+    # o site novo às vezes põe o endereço do servidor interno na frente do og:url
+    url = re.search(r"<meta [^>]*property=\"og:url\" content=\"[^\"]*?(https://www\.gov\.br/[^\"]+)\"", html)
+    sub = re.search(r"class=\"(?:nitfSubtitle|documentSubtitle)\">(.*?)</(?:p|div)>", html, re.S)
     tit = re.search(r"class=\"documentFirstHeading\">(.*?)</h1>", html, re.S)
-    pub = re.search(r"documentPublished\">.*?class=\"value\">\s*([\d/]+)", html, re.S)
-    i = html.find('id="parent-fieldname-text"')
+    pub = re.search(r"documentPublished\">.*?class=\"value\">\s*([\d/]+)", html, re.S) or \
+        re.search(r">Publicado em\s+(\d{2}/\d{2}/\d{4})", html)
+    i, fim = html.find('id="parent-fieldname-text"'), 'id="viewlet-below-content"'
+    if i < 0:
+        i, fim = html.find('id="page-document"'), "</main>"  # site novo
     corpo = html[i:] if i >= 0 else html
-    j = corpo.find('id="viewlet-below-content"')
+    j = corpo.find(fim)
     corpo = corpo[:j] if j >= 0 else corpo
     pecas, vistos = [], set()
     for href, rot in re.findall(r"<a\b[^>]*?href=\"([^\"]+)\"[^>]*>(.*?)</a>", corpo, re.S):
-        u = jc.absoluta(unescape(href).strip())
-        if "/noticias/anexos/" not in u or not u.split("?")[0].lower().endswith(".pdf"):
+        u = urllib.parse.urljoin(URL_NOTICIAS + "/", unescape(href).strip())
+        u = re.sub(r"(\.pdf)/(?:@@display-file/|@@download/|view\b).*$", r"\1", u, flags=re.I)
+        if "/assuntos/noticias/" not in u or not u.split("?")[0].lower().endswith(".pdf"):
             continue
         if u not in vistos:
             vistos.add(u)
             pecas.append((u, _txt(rot)))
+    texto = _txt(corpo)
+    nups = _nups(texto)
     return {"url": unescape(url.group(1)) if url else "", "sub": _txt(sub.group(1)) if sub else "",
             "titulo": _txt(tit.group(1)) if tit else "",
             "data": jc.data_br(pub.group(1)) if pub else None,
-            "nups": _nups(_txt(corpo)), "pecas": pecas}
+            "nups": nups, "pecas": pecas, "pendentes": _pendentes(texto, nups)}
 
 
 def _chave_nup(nup):
@@ -167,7 +233,7 @@ def carregar(pasta=PASTA, pasta_sei=PASTA_SEI):
     """{"noticias": [artigos de resultado], "faltam": [URLs de resultado sem artigo no cache],
     "extratos": [linhas do SEI, uma por documento]} do cache."""
     resultado, vistos = [], set()
-    for p in sorted(glob.glob(os.path.join(pasta, "busca-*.html"))):
+    for p in sorted(glob.glob(os.path.join(pasta, "busca-*.*"))):
         for it in ler_busca(_ler(p)):
             if e_resultado(it) and it["url"] not in vistos:
                 vistos.add(it["url"])
@@ -194,7 +260,9 @@ def carregar(pasta=PASTA, pasta_sei=PASTA_SEI):
 
 
 def indice(fonte):
-    """{nup: {nup, noticia, titulo, data, data_fonte, pecas, outras_noticias, extratos}}. As peças
+    """{nup: {nup, noticia, titulo, data, data_fonte, pecas, outras_noticias, ultima_noticia,
+    pendente, extratos}}. `ultima_noticia` é a data da notícia mais recente do NUP, e `pendente` diz
+    se ela avisa de peça ainda não publicada. As peças
     juntam as de todas as notícias do NUP (o resumo da sessão às vezes traz o relatório e a
     notícia do caso, o voto). Notícia principal: a com mais peças desse NUP; no empate, a que
     não é resumo de sessão e, depois, a mais antiga. Sem notícia, a data é a da primeira
@@ -208,6 +276,7 @@ def indice(fonte):
         lista.sort(key=lambda x: (-len(x[1]), bool(_RESUMO_SESSAO.match(x[0]["titulo"])),
                                   x[0]["data"] or "9999"))
         art = lista[0][0]
+        recente = max((a for a, _ in lista), key=lambda a: a["data"] or "")
         pecas, vistos = [], set()
         for _a, ps in lista:
             for u, rot in ps:
@@ -216,13 +285,14 @@ def indice(fonte):
                     pecas.append((u, rot))
         out[n] = {"nup": n, "noticia": art["url"], "titulo": art["titulo"], "data": art["data"],
                   "data_fonte": "noticia", "pecas": pecas,
-                  "outras_noticias": [a["url"] for a, _ in lista[1:]], "extratos": []}
+                  "outras_noticias": [a["url"] for a, _ in lista[1:]], "extratos": [],
+                  "ultima_noticia": recente["data"] or "", "pendente": n in recente.get("pendentes", [])}
     for r in fonte["extratos"]:
         for n in r["nups"]:
             if n not in out:
                 out[n] = {"nup": n, "noticia": "", "titulo": "", "data": r["data_pub"],
                           "data_fonte": "extrato", "pecas": [], "outras_noticias": [],
-                          "extratos": []}
+                          "extratos": [], "ultima_noticia": "", "pendente": False}
             out[n]["extratos"].append({k: r[k] for k in ("id_documento", "protocolo", "serie",
                                                          "data_pub", "resumo", "url")})
     return out
@@ -247,7 +317,6 @@ def baixar(pasta, pasta_sei, cliente, de, ate, maximo=80, refazer_busca=True, lo
     resultado que faltam e páginas da pesquisa do SEI (série 919; `hdnInicio` é deslocamento em
     registros, passo 20). Para em `maximo` requisições. Com `refazer_busca` falso, página de busca
     que já está no cache não é pedida de novo."""
-    import urllib.parse
     feitas = [0]
 
     def contar():
@@ -258,13 +327,10 @@ def baixar(pasta, pasta_sei, cliente, de, ate, maximo=80, refazer_busca=True, lo
     try:
         inicio = 0
         while inicio is not None:
-            p = os.path.join(pasta, "busca-%04d.html" % inicio)
+            p = os.path.join(pasta, "busca-%04d.json" % inicio)
             if refazer_busca or not os.path.exists(p):
-                q = {"form.submitted": "1", "texto": "julgamento", "dt_inicio": de, "dt_fim": ate}
-                if inicio:
-                    q["b_start:int"] = str(inicio)
                 contar()
-                dados, _cab, _u = cliente.get(URL_BUSCA + "?" + urllib.parse.urlencode(q))
+                dados, _cab, _u = cliente.get(url_busca(de, ate, inicio))
                 _gravar(p, dados)
             html = _ler(p)
             inicio = proximo_inicio(html, inicio) if ler_busca(html) else None

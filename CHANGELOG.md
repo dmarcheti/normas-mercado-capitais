@@ -4,6 +4,9 @@
 
 - **Normas novas do BCB e do CMN num resumo por rodada:** as que não dão sinal de interessar ao acervo viram uma lista no pedido da rodada, e as que pedem decisão vão juntas num segundo pedido. Antes, cada norma abria um pedido. Aplicada às rodadas de 2026-11-05 a 2026-12-31, a regra põe 61 das 78 normas na lista e deixa 17 para decidir, entre elas as 12 que entraram no acervo.
 - **Norma alterada citada no plural:** a detecção passa a ler listas como "as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020" e deixa de confundir Resolução Conjunta com resolução do CMN.
+- **Notícias de julgamento da CVM:** a detecção volta a ler a lista de notícias, que a CVM passou a montar no navegador em 2026-12-10, pelo endereço de dados que a própria página usa. Das 158 notícias de julgamento de 2022 a outubro de 2026 lidas no site antigo, 156 aparecem no novo com a mesma data, o mesmo título e a mesma etiqueta; as outras 2 são balanços estatísticos.
+- **Relatório e votos dos processos sancionadores:** os PDFs ligados na notícia passam a entrar no texto do julgado. Antes, a atualização automática lia a notícia, mas só convertia o extrato.
+- **Processo sancionador sem decisão confirmada:** sem o extrato oficial (a sessão pode ter sido suspensa por vista), ou com voto que a CVM avisou que ainda vai publicar, o julgado espera até 90 dias antes de entrar.
 
 ## Dados de 2027-01-01
 

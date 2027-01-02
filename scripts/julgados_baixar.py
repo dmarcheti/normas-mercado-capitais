@@ -109,7 +109,7 @@ def _cache_valido(cliente, pasta, anterior, verificar=True):
     if not verificar:
         return True, ""
     try:
-        cab = cliente.head(anterior["url"])
+        cab = cliente.head(jc.url_arquivo(anterior["url"]))
     except Exception as e:  # rede fora: fica o cache, com aviso
         return True, "HEAD falhou (%s); cache mantido" % type(e).__name__
     tam = cab.get("content-length")
@@ -124,7 +124,7 @@ def _baixar_arquivo(cliente, pasta, papel, rotulo, url, n, anterior, verificar, 
         avisos.append("%s: %s" % (url, aviso))
     if ok:
         return dict(anterior, papel=papel, rotulo=rotulo), False
-    dados, cab, final = cliente.get(url)
+    dados, cab, final = cliente.get(jc.url_arquivo(url))
     ct = cab.get("content-type", "")
     nome = _nome_local(papel, n, url, ct)
     os.makedirs(pasta, exist_ok=True)

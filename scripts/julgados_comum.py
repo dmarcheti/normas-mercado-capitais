@@ -457,6 +457,15 @@ def absoluta(url):
     return url
 
 
+_PDF_GOVBR = re.compile(r"https://www\.gov\.br/cvm/[^?#]+\.pdf", re.I)
+
+
+def url_arquivo(url):
+    """Endereço que devolve o arquivo. No site novo da CVM no gov.br (desde 2026-12-10), o endereço
+    do PDF abre uma página com o visor; o arquivo fica em /@@display-file/file."""
+    return url + "/@@display-file/file" if _PDF_GOVBR.fullmatch(url or "") else url
+
+
 def caminho_url(url):
     """Chave de comparação de URL da CVM: caminho sem domínio, sem barra dupla."""
     url = (url or "").strip()

@@ -1037,15 +1037,9 @@ def pas(ctx, col, maximo_paginas=60):
     de, ate = _br(ini), _br(datetime.date.fromisoformat(ctx.hoje))
     resultado, inicio, paginas = collections.OrderedDict(), 0, 0
     while inicio is not None and paginas < maximo_paginas:
-        q = {"form.submitted": "1", "texto": "julgamento", "dt_inicio": de, "dt_fim": ate}
-        if inicio:
-            q["b_start:int"] = str(inicio)
-        r = col.exigir(ctx.rede.get(jn.URL_BUSCA + "?" + urllib.parse.urlencode(q), ua=jc.USER_AGENT),
-                       "busca de notícias da CVM")
+        r = col.exigir(ctx.rede.get(jn.url_busca(de, ate, inicio), ua=jc.USER_AGENT), "busca de notícias da CVM")
         html = r.texto()
         achados = jn.ler_busca(html)
-        if not achados and not inicio and 'class="noticias"' not in html:  # lista vazia é outra coisa
-            col.aviso("busca de notícias da CVM sem nenhum resultado: a página mudou? Só os extratos do SEI foram lidos")
         for it in achados:
             if jn.e_resultado(it):
                 resultado.setdefault(it["url"], it)
@@ -1053,6 +1047,8 @@ def pas(ctx, col, maximo_paginas=60):
         paginas += 1
     if inicio is not None:
         col.aviso("busca de notícias cortada em %d páginas (resultados mais antigos não lidos)" % maximo_paginas)
+    if not resultado:  # em seis meses ou mais sempre há notícia de julgamento
+        col.aviso("busca de notícias da CVM sem nenhum resultado: a página mudou? Só os extratos do SEI foram lidos")
     artigos, falhas = [], []
     for url, it in resultado.items():
         cache = os.path.join(ctx.pasta_noticias, jn.nome_artigo(url)) if ctx.pasta_noticias else ""
@@ -1066,6 +1062,11 @@ def pas(ctx, col, maximo_paginas=60):
                 continue
             html = r.texto()
         art = jn.ler_artigo(html)
+        if not art["titulo"]:  # respondeu 200 com outra página (manutenção)
+            r = Resposta(0, url=url, erro="página sem a notícia")
+            col.erro(r, url)
+            falhas.append((url, it, r))
+            continue
         art["url"] = art["url"] or url
         art["data"] = it["data"] or art["data"]
         art["titulo"] = art["titulo"] or it["titulo"]
@@ -1113,7 +1114,9 @@ def pas(ctx, col, maximo_paginas=60):
         col.item("J", jc.id_pas(n), [], url, ent["data"], "", "PAS julgado novo (%s)" % (
             "notícia" if ent["noticia"] else "extrato do SEI"),
                  {"tipo": "pas", "processo": k, "url": url, "data": ent["data"],
-                  "origem": "noticia" if ent["noticia"] else "extrato", "sei_urls": [e["url"] for e in ext[-1:]]})
+                  "origem": "noticia" if ent["noticia"] else "extrato", "sei_urls": [e["url"] for e in ext[-1:]],
+                  "pecas": [{"url": u, "rotulo": rot} for u, rot in ent["pecas"]], "pendente": ent["pendente"],
+                  "ultima_noticia": ent["ultima_noticia"]})
 
 
 def ler_sessao_crsfn(html, url_sessao):

@@ -9,6 +9,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+import urllib.parse
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "scripts"))
@@ -486,7 +487,8 @@ class TestPAS(Cenarios, unittest.TestCase):
     FONTE, CLASSE = "pas", "J"
 
     def c(self, julgados, status=200, **kw):
-        return ctx([(jn.URL_BUSCA, ok(fx("noticias-busca.html")) if status == 200 else erro(status)),
+        antigo = self.artigo(PAS_ANTIGO["url"], "<p>PAS CVM %s</p>" % PAS_ANTIGO["processo"])
+        return ctx([(PAS_ANTIGO["url"], ok(antigo)), (jn.URL_BUSCA, ok(self.lista(PAS_ANTIGO["url"])) if status == 200 else erro(status)),
                     ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=julgados, **kw)
 
     def nada(self):
@@ -501,11 +503,53 @@ class TestPAS(Cenarios, unittest.TestCase):
     def http(self):
         return self.c([PAS_ANTIGO], status=500)
 
-    def busca_com(self, url):
-        sub = sorted(jn.SUBTITULOS_RESULTADO)[0].title()
-        return ('<html><body><ul class="noticias"><li><div class="conteudo"><span class="subtitulo-noticia">%s</span>'
-                '<h2 class="titulo"><a href="%s">CVM julga caso</a></h2><span class="data">20/10/2026</span>'
-                '</div></li></ul></body></html>' % (sub, url))
+    @staticmethod
+    def lista(*urls, **kw):
+        itens = [{"@id": u, "@type": "News Item", "subtitle": kw.get("sub", "ATIVIDADE SANCIONADORA"),
+                  "title": "CVM julga caso", "effective": "2026-10-20T19:00:00+00:00"} for u in urls]
+        return json.dumps({"items_total": kw.get("total", len(itens)), "items": itens})
+
+    @staticmethod
+    def artigo(url, corpo, data="20/10/2026"):
+        return ('<html><head><meta property="og:url" content="%s"/></head><body><main><div id="page-document">'
+                '<div class="documentSubtitle">ATIVIDADE SANCIONADORA</div><h1 class="documentFirstHeading">CVM julga caso</h1>'
+                '<span>Publicado em %s 16:00</span>%s</div></main></body></html>' % (url, data, corpo))
+
+    def noticia(self, corpo, julgados=(PAS_ANTIGO, PAS_NOVO)):
+        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/caso-b"
+        c = ctx([(url, ok(self.artigo(url, corpo))), (jn.URL_BUSCA, ok(self.lista(url))),
+                 ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=list(julgados))
+        s, cod = self.rodar(c)
+        self.assertEqual(cod, 0)
+        return url, s
+
+    def test_pas_da_noticia_leva_as_pecas(self):
+        pdf = "/cvm/pt-br/assuntos/noticias/anexos/2026/20261020-pas-cvm-19957-000777-2025-77-voto.pdf"
+        url, s = self.noticia('<p>PAS CVM 19957.000777/2025-77: veja o <a href="%s/@@display-file/file">voto</a>. '
+                              'O relatório consta como documentação pendente.</p>' % pdf)
+        self.assertEqual([i["id"] for i in s["itens"]], ["cvm-pas-19957-000777-2025-77"])
+        d = s["itens"][0]["dados"]
+        self.assertEqual((d["origem"], d["url"], d["sei_urls"]), ("noticia", url, []))
+        self.assertEqual(d["pecas"], [{"url": "https://www.gov.br" + pdf, "rotulo": "voto"}])
+        self.assertEqual((d["pendente"], d["ultima_noticia"]), (True, "2026-10-20"))
+
+    def test_pagina_sem_a_noticia_vira_j_com_leitura_falhou(self):
+        # o site novo responde 200 com a página de manutenção
+        url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/caso-b"
+        c = ctx([(url, ok("<html><title>Estamos em manutenção</title></html>")), (jn.URL_BUSCA, ok(self.lista(url))),
+                 ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
+        s, cod = self.rodar(c)
+        self.assertEqual(cod, 0)
+        self.assertEqual([(i["id"], i["dados"]["leitura_falhou"], i["dados"]["erro"]) for i in s["itens"]],
+                         [("cvm-pas-noticia-caso-b", True, "página sem a notícia")])
+
+    def test_lista_sem_noticia_de_julgamento_gera_aviso(self):
+        # lista vazia, ou com o rótulo trocado: em seis meses sempre há notícia de julgamento
+        for corpo in (self.lista(), self.lista("https://www.gov.br/cvm/x", sub="")):
+            c = ctx([(jn.URL_BUSCA, ok(corpo)), ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))],
+                    julgados=[PAS_ANTIGO, PAS_NOVO])
+            s, _ = self.rodar(c)
+            self.assertIn("busca de notícias da CVM sem nenhum resultado", s["fontes"]["pas"]["motivo"])
 
     def test_busca_de_noticias_vazia_gera_aviso_e_os_extratos_seguem(self):
         # em 2026-12-10 a CVM passou a montar a lista por JavaScript: a página responde 200 sem notícia
@@ -517,7 +561,7 @@ class TestPAS(Cenarios, unittest.TestCase):
 
     def test_noticia_nao_lida_vira_j_com_leitura_falhou(self):
         url = "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/caso-b"
-        c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.busca_com(url))),
+        c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.lista(url))),
                  ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
         s, cod = self.rodar(c)
         self.assertEqual(cod, 0)
@@ -527,23 +571,21 @@ class TestPAS(Cenarios, unittest.TestCase):
 
     def test_noticia_conhecida_que_falha_nao_volta(self):
         url = PAS_ANTIGO["url"]
-        c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.busca_com(url))),
+        c = ctx([(url, erro(500)), (jn.URL_BUSCA, ok(self.lista(url))),
                  ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
         s, _ = self.rodar(c)
         self.assertEqual(s["itens"], [])
 
     def test_corte_da_busca_vira_aviso(self):
         col = dt.Coleta("pas")
-        c = ctx([(jn.URL_BUSCA, ok(self.busca_com("https://www.gov.br/cvm/x") + '<a class="proximo" href="?b_start:int=20">')),
+        c = ctx([(jn.URL_BUSCA, ok(self.lista("https://www.gov.br/cvm/x", total=50))),
                  ("controlador_publicacoes.php", ok(fx("sei-extratos.html")))], julgados=[PAS_ANTIGO, PAS_NOVO])
-        orig = jn.proximo_inicio
-        jn.proximo_inicio = lambda html, inicio: (inicio or 0) + 20
         try:
             dt.pas(c, col, maximo_paginas=2)
         except dt.Falha:
             pass
-        finally:
-            jn.proximo_inicio = orig
+        self.assertEqual([urllib.parse.parse_qs(urllib.parse.urlsplit(u).query)["b_start"]
+                          for _, u in c.rede.pedidos if u.startswith(jn.URL_BUSCA)], [["0"], ["1"]])
         self.assertTrue(any("cortada em 2 páginas" in a for a in col.avisos))
 
     def test_id_do_pas_novo(self):
